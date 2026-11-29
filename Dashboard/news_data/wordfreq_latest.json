@@ -1,103 +1,129 @@
 {
-  "date": "2026-11-29",
-  "article_count": 45,
-  "updated_at": "2026-11-29 16:46:58",
+  "date": "2026-11-30",
+  "article_count": 42,
+  "updated_at": "2026-11-29 23:46:48",
   "method": "tfidf",
   "note": "คำในข้อมูลนี้ผ่านการคัดกรองด้วย TF-IDF และเพิ่มน้ำหนักคำกลุ่มเฝ้าระวังน้ำท่วม",
   "word_categories": {
     "ฝนตกหนัก": "monitoring",
     "ระดับน้ำ": "monitoring",
     "ยกของขึ้นที่สูง": "relief",
-    "จังหวัดเสี่ยงน้ำท่วม": "general",
     "สุราษฎร์ธานี": "general",
     "กรมอุตุฯ": "general",
+    "จังหวัดเสี่ยงน้ำท่วม": "general",
+    "ผู้ประสบอุทกภัย": "relief",
     "น้ำท่วมหลายจุด": "general",
-    "ฉบับ": "general",
-    "พุนพิน": "general",
-    "ระวังน้ำท่วมฉับพลัน": "general",
-    "เกาะสมุย": "general",
     "น้ำป่าไหลหลาก": "general",
-    "ภาคใต้": "general",
-    "เฝ้าระวังน้ำท่วมฉับพลัน": "general"
+    "ระวังน้ำท่วมฉับพลัน": "general",
+    "พุนพิน": "general",
+    "เกาะสมุย": "general",
+    "ด่วน": "general",
+    "แจ้งเตือน": "general",
+    "เฝ้าระวังน้ำท่วมฉับพลัน": "general",
+    "ดินสไลด์": "general"
   },
   "word_freq": {
     "th": {
-      "ฝนตกหนัก": 22,
+      "ฝนตกหนัก": 21,
       "ระดับน้ำ": 3,
-      "ยกของขึ้นที่สูง": 4,
-      "จังหวัดเสี่ยงน้ำท่วม": 2,
-      "สุราษฎร์ธานี": 4,
+      "ยกของขึ้นที่สูง": 3,
+      "สุราษฎร์ธานี": 5,
       "กรมอุตุฯ": 2,
+      "จังหวัดเสี่ยงน้ำท่วม": 2,
+      "ผู้ประสบอุทกภัย": 3,
       "น้ำท่วมหลายจุด": 2,
-      "ฉบับ": 3,
-      "พุนพิน": 2,
+      "น้ำป่าไหลหลาก": 4,
       "ระวังน้ำท่วมฉับพลัน": 3,
+      "พุนพิน": 2,
       "เกาะสมุย": 2,
-      "น้ำป่าไหลหลาก": 3,
-      "ภาคใต้": 3,
-      "เฝ้าระวังน้ำท่วมฉับพลัน": 3
+      "ด่วน": 2,
+      "แจ้งเตือน": 2,
+      "เฝ้าระวังน้ำท่วมฉับพลัน": 2,
+      "ดินสไลด์": 2
     },
     "en": {
-      "vietnam": 10,
+      "vietnam": 7,
       "trueid": 2
     },
     "combined": {
       "ฝนตกหนัก": 100,
       "ระดับน้ำ": 14,
-      "ยกของขึ้นที่สูง": 18,
-      "จังหวัดเสี่ยงน้ำท่วม": 9,
-      "สุราษฎร์ธานี": 18,
-      "กรมอุตุฯ": 9,
-      "น้ำท่วมหลายจุด": 9,
-      "ฉบับ": 14,
-      "พุนพิน": 9,
+      "ยกของขึ้นที่สูง": 14,
+      "สุราษฎร์ธานี": 24,
+      "กรมอุตุฯ": 10,
+      "จังหวัดเสี่ยงน้ำท่วม": 10,
+      "ผู้ประสบอุทกภัย": 14,
+      "น้ำท่วมหลายจุด": 10,
+      "น้ำป่าไหลหลาก": 19,
       "ระวังน้ำท่วมฉับพลัน": 14,
-      "เกาะสมุย": 9,
-      "น้ำป่าไหลหลาก": 14,
-      "ภาคใต้": 14,
-      "เฝ้าระวังน้ำท่วมฉับพลัน": 14,
+      "พุนพิน": 10,
+      "เกาะสมุย": 10,
+      "ด่วน": 10,
+      "แจ้งเตือน": 10,
+      "เฝ้าระวังน้ำท่วมฉับพลัน": 10,
+      "ดินสไลด์": 10,
       "vietnam": 60,
-      "trueid": 12
+      "trueid": 17
     }
   },
   "tfidf_scores": {
     "th": {
-      "ฝนตกหนัก": 13.6517,
-      "ระดับน้ำ": 2.7198,
-      "ยกของขึ้นที่สูง": 2.6924,
-      "จังหวัดเสี่ยงน้ำท่วม": 1.865,
-      "สุราษฎร์ธานี": 1.7949,
-      "กรมอุตุฯ": 1.6785,
-      "น้ำท่วมหลายจุด": 1.5542,
-      "ฉบับ": 1.2716,
-      "พุนพิน": 1.2433,
-      "ระวังน้ำท่วมฉับพลัน": 1.2433,
-      "เกาะสมุย": 1.0879,
-      "น้ำป่าไหลหลาก": 0.8881,
-      "ภาคใต้": 0.6782,
-      "เฝ้าระวังน้ำท่วมฉับพลัน": 0.6055
+      "ฝนตกหนัก": 13.0055,
+      "ระดับน้ำ": 2.6706,
+      "ยกของขึ้นที่สูง": 2.4722,
+      "สุราษฎร์ธานี": 2.1537,
+      "กรมอุตุฯ": 1.8313,
+      "จังหวัดเสี่ยงน้ำท่วม": 1.8313,
+      "ผู้ประสบอุทกภัย": 1.7005,
+      "น้ำท่วมหลายจุด": 1.5261,
+      "น้ำป่าไหลหลาก": 1.35,
+      "ระวังน้ำท่วมฉับพลัน": 1.2209,
+      "พุนพิน": 1.2209,
+      "เกาะสมุย": 1.0683,
+      "ด่วน": 0.8546,
+      "แจ้งเตือน": 0.8546,
+      "เฝ้าระวังน้ำท่วมฉับพลัน": 0.8546,
+      "ดินสไลด์": 0.8546
     },
     "en": {
-      "vietnam": 24.3075,
-      "trueid": 7.4601
+      "vietnam": 18.7723,
+      "trueid": 7.3252
     }
   },
   "articles_preview": [
     {
-      "title": "รองผู้ว่าฯ ลงพื้นที่ เกาะสมุย ติดตามสถานการณ์น้ำท่วม แนวโน้มคลี่คลาย ระดับน้ำลดลง นักท่องเที่ยวสามารถเดินทางท่องเที่ยวได้ตามปกติ | สวพ.FM91 - LINE TODAY",
+      "title": "ผู้ว่าราชการจังหวัดตรัง ลงพื้นที่เร่งช่วยเหลือผู้ประสบอุทกภัย อำเภอห้วยยอด หลังฝนตกหนักต่อเนื่อง พร้อมสั่งการเฝ้าระวังสถานการณ์ 24 ชั่วโมง | สวพ.FM91 - LINE TODAY",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIeWNiazVkMEpyVXhELUlZNjBtSjlKaFpjWm1VUTBtUFFKbzdUU3dmaUJKQWM3REt4Q0F1cnVveXgzX0tnZ1RoMFo2T2VwNEVPeWNselVR?oc=5",
-      "published_at": "2026-11-29 21:25",
-      "age_hours": 2.4,
-      "urgency": "recovery",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51TkxPMXluUjVrNGIyT0RGTGp3X0lNdFRtUGpBUXUtc3NaSDg5XzZyQVRzTktmV2RTX2lzWDRMSHB1ZHR2eWsydjYwSmtzcXp3ZjhtcExB?oc=5",
+      "published_at": "2026-11-30 05:35",
+      "age_hours": 1.2,
+      "urgency": "warning",
+      "province": "ตรัง"
+    },
+    {
+      "title": "สภาพอากาศวันนี้ ใต้ฝนถล่มต่อเนื่อง เช็ก 4 จังหวัดระวังน้ำท่วมฉับพลัน - Thai PBS",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94VTl4Sk00aWZqVzZmOVJDeVdIeDdpVjcydVF5ZC1FbmVOTVFuTG5RTVdRb0Y2VmNWcTVRTVhsQnNvb1N4RUZNMWdUOGNMRFNRbjdENmdGMjA?oc=5",
+      "published_at": "2026-11-30 06:16",
+      "age_hours": 0.5,
+      "urgency": "critical",
+      "province": "สุราษฎร์ธานี"
+    },
+    {
+      "title": "หนุ่ม คงกระพัน รับโอนช่วยน้ำท่วม 5 หมื่นให้ บุ๋ม ปนัดดา มอบทนายแก้วแจ้งความ ลั่นเสียใจ - thairath.co.th",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxMU9kSG5RRlpCWHJHWDdDaWRyMHB1Nnl6Y2dzTzU1VEFjNnFSRFZ0ZW5NaF8xZ2RZck54eDlpTVl0c1Q5MnMwT2V1b2F1UEtoWnVVaW5QdVJrQW9RSHc?oc=5",
+      "published_at": "2026-11-29 20:32",
+      "age_hours": 10.2,
+      "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
     {
-      "title": "อุตุฯ ฉบับ 12 เตือนพื้นที่ฝนตกหนักภาคใต้ เฝ้าระวังน้ำท่วมฉับพลัน-น้ำป่าหลาก - thairath.co.th",
+      "title": "เกาะสุมยฝนตกแช่ น้ำป่าหลากแรงท่วมสูง รถจมลงไปทั้งคัน - อมรินทร์ทีวี ช่อง 34",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92bFpENnRhOTRjcnEwNThfUzJ4czdrTzU3UmdkVUh1N19UZDJyMlNLck5FNnRMTjhUNVdpbDNRREdlYVN3TERTUWluaWVnV1NKbk5rb3BtUHI?oc=5",
-      "published_at": "2026-11-29 21:27",
-      "age_hours": 2.3,
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbWh3QXo4Nmg1dDFOODdPeUtuR2tINkl3cHcwQXdnLUx0LVFCUWlZblE1b0xQQjF4eGdZUDBCRVJudEYyb0pYNFRXMkRPRWhtU0gtUFpDR1RTWmJtWkEwVFJzWjNiU085T2x1NVFqc3hpWEtwanB4eGNVTEVjMTJJWjdMS0J4aHFvLWJ5ejlyTm9mOHIyOXlvMFRhdW0xdGs2N0lLYnRFNUt3dHJHMmF3VUYtUENGelJYZ0ZZVENnQTBRNVZQVnljZGtoa1BPbU9uN0lyT3haeTczdw?oc=5",
+      "published_at": "2026-11-29 21:52",
+      "age_hours": 8.9,
       "urgency": "critical",
       "province": "ภาพรวมประเทศ"
     },
@@ -106,34 +132,16 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wVDQ5R09LMUsxak9fT2lzX1kyU25xRXhlVjVUdDdsUGg2N0FwcU16RlBCMG8xRVI5OXgyYlFYVXhyWGlkS0Y2X0dyd19Mc3NERmJzZkRCR3dwQkFvYnJjVm9n?oc=5",
       "published_at": "2026-11-29 14:37",
-      "age_hours": 9.2,
+      "age_hours": 16.2,
       "urgency": "warning",
       "province": "ปัตตานี"
-    },
-    {
-      "title": "แจงดรามา หอพักขอแบ่งเงินเยียวยาน้ำท่วม จ.ฉะเชิงเทรา - ช่อง 7",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Cbi15VE5BSWpBYWp4Z3NJTEZUWVBMcDRYeUpqSmhSd25RdkltU2V1Mmt5NERFd1lNT0h6SFhEZFlqT01ubDdXMHdZUQ?oc=5",
-      "published_at": "2026-11-28 22:49",
-      "age_hours": 25.0,
-      "urgency": "recovery",
-      "province": "ฉะเชิงเทรา"
-    },
-    {
-      "title": "น้ำท่วมทำยอดขายรถต.ค.โตเบาๆ - เดลินิวส์",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Nc3RZbHpkRWFpWmQtY3dEUEozNnN4SXVqM3dtYjZ1VUw4Rzk0c3RGM0lHMXA0c1lMa19iZEw5dDJlTGthaEtQRzVRS1N6NENGT09B?oc=5",
-      "published_at": "2026-11-29 03:42",
-      "age_hours": 20.1,
-      "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
     },
     {
       "title": "เอลนีโญทำไทยหนาวน้อย จับตาภัยแล้งก่อนเสี่ยงน้ำท่วมปีหน้า - TrueID",
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjRlZJMUtjTHNiTU5vU3Z0bUFMYWRqYUkxNkpzbUJIQ2x3bEx0S2Q0QUdHYmRRb1E4UTJMNWdUbEhlZXdMZlZENVltSE91MTFWZGY0eEx3?oc=5",
       "published_at": "2026-11-29 11:43",
-      "age_hours": 12.1,
+      "age_hours": 19.1,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
@@ -142,7 +150,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9veUNDMzJGRDluYkduQmhsNUNxbDVmUWtDa0Y0cWJQcjVWTElFcWpkUWctUWF3VEFrN2dNQlRtZEJoakpiX0lPNkF5ckowd1MzYThIV3Z3?oc=5",
       "published_at": "2026-11-29 12:31",
-      "age_hours": 11.3,
+      "age_hours": 18.3,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
@@ -151,16 +159,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5OY2lBZTdkRGtRcmtIOXZnb19YTXRNYVVoZFU4YTBnQkZVZ0RaaUJmem9GXzk3SnlCNzVweGcxUmRHXzBjVklQVWZMaWlHRjA?oc=5",
       "published_at": "2026-11-29 19:33",
-      "age_hours": 4.2,
-      "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "น้ำในเขื่อนภาคใต้ 2 เขื่อนหลักยังรับได้ แต่ 14 อ่างน่าห่วง! - bangkokbiznews",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrODI1SHF3VWtyOE51VmZlRWtDTThxdTc2eVdIN2pUcmpRUUR2SUZ2c2lGUHVqZ3ZCLWZPR1cxZXZrRTExYkRYX3NZVi1hc0FIV0JFVWFjV3EyZEtWOTZJc0hYNjFUQQ?oc=5",
-      "published_at": "2026-11-29 19:36",
-      "age_hours": 4.2,
+      "age_hours": 11.2,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
@@ -169,7 +168,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMizAZBVV95cUxPZG1fRTNKNk82VjNITHlSc0FoNnZFVHJnWHd5RGt3cHZHQmp6Mmc4M283dW5zaXhEM1RJM1QxT0xwSXNEQjZXRnVmM01LdC15ZkhFWFU1cFJMT0RlTDNwX3RmOHhVRXRGdTZlMFBBR1NkZGM2YnI0ejEwN1pJMVpPV1dSRDI5aGt5MjdNVmVLbFdURDBleWYzYXgzUzgtTkVHd2ItN2ptdGhSUjQ2ZVlqc2RDdGc4bFBxSUZZMWFLbUZrNnpfQkRwWF9Ga0RtYmhqVXM5OTc0cEFRNlA2ZzhtX3VBRlkzek5ZclI3SlRfRnZlSkV1TGtrdVJhSnp3YjZZeUR4eHBLdHVac0xPaUEtck05aTg5WlNyZFhnLV9JWm53Y3BNRFljQWpTN18zZDhHMmFRLXI5c25HbWNEUFBlTDVjeThuaGVGQTFvM0ltQXZ5Zkx0R01PRmloUlZmZGQzdllPQnprRUNRMnBKSU5pMUtlN3FfdFFVaVNMcThQS05mMG9Tb1dzVi1EOUEzQm1zYlRxZDBwdVRuaGFMaWZhUk51SEY5a19HMElBenhwMXczektTTVkwS3ctWHdUNk14VUxDVndyblFaQUF3Z0Y1Q1ZZZ3BJTXpYRnhqemt2T0xWYU5Gc21oa0gxV1hFNWphRzZtZjhYT1c4VUVyLUdVNW5ROHJJTnFjaDN5QUhQNmo4YVFfQTllYU1CU0JpbEVRVkdjdmVYcThEZENaRVFzeV9Obkp1ZG1Vd1RKT3NfRTNoR2lhN2hLUWJQaS1aV0JNWWJmNE1tZEYxYmRWb2FEbWRtTTY3QURmVVMxNjhlVDM2NVF6ZlZtcEQzMjhOdk0yUXRoT0lGSVUxLVlQam9sOUJDOGF2NDFyejd4cXZNaTh3UHdIaUdzeUtLc09IU0JrT0paZGpSR0JDYmZLeUpLODNydlY0TlZ3RTZOT2xzaVFNUlBRZFRYQTMxeVl0QndKWVJGSFAyUDl3SkZxa3RwVHk4N0w5blBNOHU5V3JDMXVMdEs4VWpUUTRnTVNpSEtMT1NLQS01TzJ4UkRfbDZ5OEwyM3lMY1BTSFJSaWN4WlM5aTh4LUdJMHRFQXFkblJxUWlEbFpBUWlEQzdo?oc=5",
       "published_at": "2026-11-29 22:26",
-      "age_hours": 1.3,
+      "age_hours": 8.3,
       "urgency": "warning",
       "province": "นครศรีธรรมราช"
     },
@@ -178,25 +177,97 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GcThETTdqT1RURkMwczIyenFqMzJjekJqb3BSSjhYRVdTOU5id0RycnhfYXFtSlZEVG5sc2hQZzB4VWNTMHpCOGJtMFJhNWk2aW5OS1pSR21YYVN4VjN3dA?oc=5",
       "published_at": "2026-11-29 16:48",
-      "age_hours": 7.0,
+      "age_hours": 14.0,
       "urgency": "warning",
       "province": "สุราษฎร์ธานี"
+    },
+    {
+      "title": "รองผู้ว่าฯ ลงพื้นที่ เกาะสมุย ติดตามสถานการณ์น้ำท่วม แนวโน้มคลี่คลาย ระดับน้ำลดลง นักท่องเที่ยวสามารถเดินทางท่องเที่ยวได้ตามปกติ | สวพ.FM91 - LINE TODAY",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIeWNiazVkMEpyVXhELUlZNjBtSjlKaFpjWm1VUTBtUFFKbzdUU3dmaUJKQWM3REt4Q0F1cnVveXgzX0tnZ1RoMFo2T2VwNEVPeWNselVR?oc=5",
+      "published_at": "2026-11-29 21:25",
+      "age_hours": 9.4,
+      "urgency": "recovery",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "อุตุฯ เตือน 'เหนือ-อีสาน' อากาศเย็นถึงหนาว ใต้ฝนตกหนัก รับมือน้ำท่วม - thaipost.net",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJUzhjeXk3amw4SkRIaUVoT0k1QkotTURaY1ZjYWRGQ3VURHk3X1Z6QmdUclNZNGdvLVplanU1Ukw2cXhIc0NoakhzWjZCanNiYTRZV1d6M2VIdw?oc=5",
+      "published_at": "2026-11-30 06:33",
+      "age_hours": 0.2,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "หนุ่มขายนมดวงดับ เดินข้ามเกาะกลางถนนน้ำท่วม กระแสไฟฟ้ารั่วชอร์ตเสียชีวิต - ข่าวสด",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9RMmU3ZXRldVJFY1BOYlBHc1c1Z3NNanBKdHJueTc5MFhxQUFYMVhGdWdPM0FaTUFaRURHSXV2cV8tT2hMWUFxNVBOdUIxR0QwcjBIOXpjUjlGdjFRNEdYcnkwM2F4Zw?oc=5",
+      "published_at": "2026-11-29 17:49",
+      "age_hours": 13.0,
+      "urgency": "critical",
+      "province": "ภาพรวมประเทศ"
     },
     {
       "title": "กรมอุตุฯ เตือนใต้ฝนหนัก 12 จังหวัดเสี่ยงน้ำท่วม - ททบ. 5",
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMizARBVV95cUxNVkwwc2R3ZHdQSElITWc1clI3eVF5WW1neDlfaFh1N3BwR216a2VzczA1RXloamZtWEJIS0ZCZUtFQ3l1c0hJaUZiem5VY09tdjVtQ0hWdWdvd0JTcVFQUldvYVVlOUZpRkNubF9SRElPWW02di1qTGNuRVJlakhWSzVBOUlHLUUtMmQzcmduSFIzeUo1VjNuNXlUeGxpUFhWSnFJUDB0cE1Cb0hYWnIyYTBMZ1RkYUNmYnNrNDJEVTNZZS1yTlEyNFhNU19fNld0cmhUeU1RUnVnM3QzOFRZUnRIYktmYmZKa1pPcnc2SmR1WWotZV85OVFBU0N5LVFXaEhlNEt3Z2xrOGVuQ2hnVmk2VGxWWHZmNmxiY21RZzBUbXcxVS1xU3ZHYUZqbHBvV2xXbEd4NWh5cGVXdWNheUktUEo4cGdWTGdyNWNRUWx1ZE92TEtLVzQwU3R5MG1aakZURnFPTFFxcW5uX2pYLVlEa1duUVNrZFJ4YjlzUXhTSWZDQ2s0QlM3SHp0ZjBCOVUxVXhoWkJQcHFEajZ3SjhkY3dyNGVoYVJBb1BsRnZXZm1mMTBwOUJZSFJVczhSTFRwTGNJSUFZN09nZzlWZGVYN1ZIT0RmNjh1dkpWVWx1LUE4bXZOUm5nclFOc1pJd0NCLWdKblNuRGdMcmRfU19BdDhLVEs3a29lUE45ZlhQSTZqLWt3UXNUNUNmWm1OZ1RmU1lmbGotNHN1eTQ4cE5FeWR0Rk9XV1gyN1M0MmN1SUhOUnRva2xNQlQ?oc=5",
       "published_at": "2026-11-29 09:01",
-      "age_hours": 14.8,
+      "age_hours": 21.8,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
     {
-      "title": "กรมอุตุฯ เตือนใต้ฝนถล่มหนัก! เสี่ยงน้ำท่วมฉับพลัน มวลอากาศเย็นปกคลุมไทยตอนบน - ข่าวหุ้นธุรกิจออนไลน์",
+      "title": "📣 พรุ่งนี้วันสุดท้าย! อย่าลืมยื่นขอรับเงินช่วยเหลือผู้ประสบอุทกภัย 📝 ผู้ประสบอุทกภัยในพื้นที่กรุงเทพฯ ที่ยังไม่ได้ยื่นขอรับเงินช่วยเหลือ รีบดำเนินการให้เรียบร้อย ภายในวันที่ 30 พฤศ",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1SNEJYUWdpRldYUEs1OE9uTlp4NHdHakE3MzdRSU1ZNnRyakd1ZXB5dVhqcjVRdHNNNmpOU3ZFNVZjQndyTVJtMV92RQ?oc=5",
-      "published_at": "2026-11-29 09:47",
-      "age_hours": 14.0,
+      "url": "https://news.google.com/rss/articles/CBMilwhBVV95cUxNd3QyM3puX21aTkhJek5kTE1EUk9EMGp6LTA3VWNGRHBSVDBRQ3hFbFQyQjRvcklCNHBfcFA5bmFQWm1tUU5MaWdMa1JyT3pQTXZ1cTdKczlONkgzWG5weWdxVjhyU0Ezd3lHZFhJeXI3TGlldHBhMVJsd2JieTBYX1k1MlVMRGVYdEc5dnpMcDJ1bUtmUnd0amFvWHdrUEtBamhlcTB6QW5oNjR2NzFTQlRkVDNOMzhXVmNwSE1yNVRzTzd2elRVaFl6dWNFUmZLX3M2RzlpcWoyMmhrald0MUh6REdNc0FGWDhCNUFzNlQ3bHo4Y3A5RHFqTVN0TkwwOHNFV0FWazFiUEhDR0JPNWJLbkpwQ25Id3ZwblkwVF9LMWRRQU82MUp4UGM1Z3p4Q3J1dWdIWGhqdHFJblViVDhrOUdKbnQ3bGpnQVFkb3F6bVQwR1ZDTkw1LVIzdzVpNnBkX3hmUUNYcTJ6ajBkZi02U3RwNDNNbVl4UURZRVlOWkRTZ1ozU3B1dnAxZWEtNV93Rk5ScURINlk0cmxJdTZCWVNNaV8tdlpmODFzR0lmZUVyZkZoa0NJWlJnbUs2Zy1Oa0lfTmZOZVZOeUlfQ3Z6RFhEZE15UzFLV1JuN0JvR2FpTlRuanhFSFdLZ0xYVXJkVkZ5b1V1cmU3Qm9yX19lYlByelZaemVvOE9XVjRrSzVqZ3k4dDdNcEZOVVhneGdUYTZfMGxGVTF4c2dSNmhMcXg0c3VWcmRpbHpJVjVWZm1iUWVpbzFyN29Ka0UtUWxWbEFEMDM3Mm9OQms5eHd4ZVdCZ1NCc1N6aUtqajRTNnF4VzhvLUhBSk5pdkRMLV9HQkhMaVVJdXItVzJKUTVVZlRKT3JMSzlnaXJ3T1BPX0VRTHNNZVdndDMyMUhhNjctVHBFYnBiMlBpbldGVzFLcElXX0FRZ3BfR2tTeUZOeG9EVHgyMHgwd0dWQU5CakQwNWRZVWR4eU5MTS0yMGxfaXYwU1VEdEdxaUVGQkJxSGdObGRGUVcxeFJud19LcVBDMFh1VjQwV0p6ZVRzX01zaVRydUhPM2tqbEp4UmdXMDRZbE05U3Z0aUNsbnY5SHpDUC1LQXdtZTlTemZVZm55aHpvazVMR0VSbkZBTGU3clh1V0VuZy1qVEloX0FnZnlDU0ZUTHQ1ZFdQQWlzLUVVT1V0LWpsLUpZR0xaVEJ1TDBaVmtpNWt1YnJCYXpQQlRIN1l4WG1EY1RzNHBnT0NCX0FRVUh3MEZKdTJDcjdEWXp6QkhWUFFMQklWelo2VFM2LW8wWnp2SW9VV3RwMkdNNjlFdmtjQnZPVHpMelN0bXBxSk1yUjl3VjRfM1VSLXZMYlo1R2VIZDBxQ0ZiVnM0Z1g1NTQ?oc=5",
+      "published_at": "2026-11-30 05:27",
+      "age_hours": 1.3,
+      "urgency": "recovery",
+      "province": "กรุงเทพฯ"
+    },
+    {
+      "title": "“กรมอุตุ” เตือนใต้ฝนตกหนัก 28-30 พ.ย. นี้ ระวังน้ำท่วมฉับพลัน-ป่าไหลหลาก | ข่าวหุ้นธุรกิจ - LINE TODAY",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GSEhOWURQVDUteTdFN2llZEZsV2RvVkNycFIwanE2WE1zZWlUQURhdzZYckxxeGhzcU5zc1pueFg2VGY4cGVhMTZPcjZWV3FOUGNOeFd3?oc=5",
+      "published_at": "2026-11-30 01:15",
+      "age_hours": 5.5,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "ด่วน! ปภ. แจ้งเตือน จ.สุราษฎร์ธานี เฝ้าระวังน้ำท่วมฉับพลัน น้ำป่าไหลหลาก ดินสไลด์ ช่วง 29 – 30 พ.ย. 69 - สวพ.FM91",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4dWVpazhOVmp5TFgySFhDZ2s1eUdvS3JXbXAzcDJTbDJNb3ZNald3OTBmSDY0MmpxQXJFRmxtb28yQ1J0alg0ajU3YXVHUQ?oc=5",
+      "published_at": "2026-11-29 13:27",
+      "age_hours": 17.3,
+      "urgency": "critical",
+      "province": "สุราษฎร์ธานี"
+    },
+    {
+      "title": "ฝนถล่มเมืองสุราษฯ พุนพิน น้ำท่วมหลายจุด ล่าสุดฝนเริ่มซา แต่ยังต้องเฝ้าระวังไปจนถึงค่ำ พร้อมเยียวยาครอบครัวผู้เสียชีวิตเหตุถูกไฟฟ้าดูด - สวพ.FM91",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10Rmd6U2s3T3ZNaURDTmdrWkJLRlBObjdha2tuLUN4c19XWURLbUVrWXUzb1lVUENqWnRHNllOb3RWQ3dVWmItMDQ4MHFkYkFydE9V?oc=5",
+      "published_at": "2026-11-29 14:57",
+      "age_hours": 15.8,
+      "urgency": "critical",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "‘ชัชชาติ’ ลุยผู้ว่าฯสัญจรบางกอกใหญ่ รับฟังปัญหาชุมชนเก่า เร่งแก้น้ำท่วม–ทางเท้า เพิ่มความปลอดภัย ดันเศรษฐกิจท่องเที่ยวพื้นที่ | THE ROOM 44 CHANNEL - LINE TODAY",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnZkw5WG5wLUdCRDBLdllhSktRd3RrWGlJVnF3M2xRZVAxbjV4b3pjaGM1TVg4YnZnY0RydFRqdkxKbzlMQ21YZTZaOVA4LUN4VXljZ3pn?oc=5",
+      "published_at": "2026-11-30 06:27",
+      "age_hours": 0.3,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "กรมอุตุฯ เตือนใต้ฝนถล่มหนัก! เสี่ยงน้ำท่วมฉับพลัน มวลอากาศเย็นปกคลุมไทยตอนบน - LINE TODAY",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15aHcxZGN0cmwwaE5jOTNocEpubjlibWs1Z2Q3NnNaQkN1Wk52dldwQTRLb1lkQ0U2YzJieVZUV3lfeFJLWWUwbldndlplVTBIVmpMU0Rn?oc=5",
+      "published_at": "2026-11-29 09:54",
+      "age_hours": 20.9,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
@@ -205,61 +276,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94T0xvWG1xSGx6UUw4Nm1pNzJDLXZ4Mkk0WFNKNTRwUmxFMHVmcW1JbmIyVXlwSTFaY0NNZFNhdk8wcmgwZG5aQnVoSlc1eDlHS0stYlpzejFCazkt?oc=5",
       "published_at": "2026-11-29 16:00",
-      "age_hours": 7.8,
-      "urgency": "critical",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "🚨 ด่วน! ปภ. แจ้งเตือน จ.สุราษฎร์ธานี เฝ้าระวังน้ำท่วมฉับพลัน น้ำป่าไหลหลาก ดินสไลด์ ช่วง 29 – 30 พ.ย. 69 ขอให้ประชาชนในพื้นที่เสี่ยง ที่ลุ่มต่ำ และที่ลาดเชิงเขา เตรียมยกของขึ้นที่ส",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMi8wdBVV95cUxOUm1MYmZtX0VOckp1MndXNDVLeENEeUg5U0dFaXJvRm5JZDJPaEQwQVFTc0tVSUVIcGZjM3FXRGx4Zng4WWtRclViTHd4VHpyekZmejFOSkxHN1hIVEo1NE1oaERmektfaklYd2hpZTFITTNMSG5MVGgyVkNvc3RWYnYtS1MwTENmT0xESGhWN3c5bzlpUDBSelRYVmk3ejl2RGdicGpIby1CSTJJblJ4bXVkb0htZGV0Yi1vdkxRRHdxV1R2YkdaR3Fkb2d2Tjk5NGIyZGVlMU92bGlfTS1ESXJGVmE2NmtjVEhqVndRQ3BhTWktaXNudkE3QjBRRHdEdlQtZ3RNaHVENE52a0hDdTh0SU9uQUxqZXJxQnVldnZlcXBVb25Xazh5dmthWV9lakExbnh0eGNTSi1NZkZNZ1NBQ2tUaHN5b081UUo0cENxaUd6bDY3MHdqdXluQnZkb1ZwUFN1R2hRWFZpSmRBSWhWVWVYLUVGR1JDU3hidC1hOTNpX1ZKbmJheFR5UmtCRU4zeW0xejVkR1k5VlIxekktVllfbW1MaEJkVGQwVWxsRXFQcndLYmlmWjlYQlJQTGJESDlvYjFrSWp6Q3lhTnZ0MWJDdXpzRWl1VHNfTGtwX19nV0FGRjdYZnRGbVJZeUtYY0hPa0ozMnFIdV8yc2VvOGcxX3MycG04RW1oLUFFTEtGZzdpRWY4WXlGU1lWUEdCTkRONXVkWm9YMl9NY0tpOWZrb0Y0WmxNeFJHbWZxVU8xd3l6OUZEQlBnN09zeUpiWWswTXdtR2I5M0hnSVlFb3Z6aU5Val9fTFBZc2Y1OG1fSlNFMk5HVlRpNDB1bTczck55My0wVWphcTBxZjNwU2ZUYm5VTWFEZko0bFl5UEkwcHNWUEJHZ3ZDOE9ldHJ5NzRIc3FZSWRQM2w5SW9BMjMxbExyRnVmUDEwd3Q5SEVValNuUWtRWXF1dmtMeks1bVowREpaVk5OVU1ZQWJWVGRuMG14cmpIc3lwamNUV2VHeU5waWdVQnpZd0lnN2piNjVGcFRNdFNhdXU2cEJuZkx3YTFNSjl2N2otdVY2eWdZYjQyTTJOdDFZWlNuOUU0ejgwQWlwck0tMTdCUlFRRGNXOVA5MkFrQ29PU1QySjVkc0lZVmxGZ2NlaDdub1d1WnR1OVRNWVgxY2hPRW5hSGIwX1BMbzZDM0M2dlRCclZEZEhrVzZrdHNLNlA0bFZWb2pIcmxvVm0wWERVZ3l4a3VZbkkzUVZTUnNIcFp5eF9Ca1JIc3JJMEp0Q2ZjOGdsZzlLb213Qm5feTNvTWRvMTFPVnZyWS1BX1hMR3loOGc?oc=5",
-      "published_at": "2026-11-29 13:16",
-      "age_hours": 10.5,
-      "urgency": "critical",
-      "province": "สุราษฎร์ธานี"
-    },
-    {
-      "title": "ฝนถล่มเมืองสุราษฯ พุนพิน น้ำท่วมหลายจุด ล่าสุดฝนเริ่มซา แต่ยังต้องเฝ้าระวังไปจนถึงค่ำ พร้อมเยียวยาครอบครัวผู้เสียชีวิตเหตุถูกไฟฟ้าดูด | สวพ.FM91 - LINE TODAY",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sX0pzWW94OG5LS1ZHVGhaTUVSUkduaWNERXBaMnQxVXVWXzFrQ1J4bTduUTgtdkhFTkNqQXlhTEp4UkpTc2x2bjlVdmZWR0JRYVR3Zk93?oc=5",
-      "published_at": "2026-11-29 15:19",
-      "age_hours": 8.5,
-      "urgency": "critical",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "หนุ่ม คงกระพัน รับโอนช่วยน้ำท่วม 5 หมื่นให้ บุ๋ม ปนัดดา มอบทนายแก้วแจ้งความ ลั่นเสียใจ - thairath.co.th",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxMU9kSG5RRlpCWHJHWDdDaWRyMHB1Nnl6Y2dzTzU1VEFjNnFSRFZ0ZW5NaF8xZ2RZck54eDlpTVl0c1Q5MnMwT2V1b2F1UEtoWnVVaW5QdVJrQW9RSHc?oc=5",
-      "published_at": "2026-11-29 20:32",
-      "age_hours": 3.2,
-      "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "“กรมอุตุ” เตือนใต้ฝนตกหนัก 28-30 พ.ย. นี้ ระวังน้ำท่วมฉับพลัน-ป่าไหลหลาก | ข่าวหุ้นธุรกิจ - LINE TODAY",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GSEhOWURQVDUteTdFN2llZEZsV2RvVkNycFIwanE2WE1zZWlUQURhdzZYckxxeGhzcU5zc1pueFg2VGY4cGVhMTZPcjZWV3FOUGNOeFd3?oc=5",
-      "published_at": "2026-11-29 19:15",
-      "age_hours": 4.5,
-      "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "📌อัปเดตข้อมูล ณ วันที่ 29 พ.ย. 69 เวลา 05.00 น. 📌พื้นที่เสี่ยงฝนตกหนัก - หนัก มาก วันที่ 29 - 30 พ.ย. 69 ⛈️ 📢 ประกาศกรมอุตุนิยมวิทยา ฉ.11 | 29 พ.ย. 2569 เวลา 05.00 น. ⛈️ ฝนตกหนักถึ",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMi1gZBVV95cUxPeGRUaDhYZkFrVHF3TGYtNlVSQkEtclB4NlExYk5LMWRZZE41aUphaFBpcVZ3Z1BLUFBwU2tpVVA0Z01Md2UyT01jU0R2RTljbjRtUjlZVE1qbDVhWHJZSl9DWVZxbzBLZFdHM1BST3BjUmhqN3V6VklDX3ZfT2pwSlZoSkhGRkVPbGFUaXJzT0xuZG82aEVzSVJxTXZaMFd5SHc0WVg3Q0Z6Q3Fnd3JPdXhmQzktNUpuR0kyTFhGemkzUFVIdkg3NVVhSktvRnd3MDFKRUdlR0lvVlhSZk5HdHRVZHJzYV9DaXVLd3hCUTNUeFVrT0d2VHRPUS1VckRPS1U1YmRBR090cTgyNVV1TUR6dDY2Mnl4eHlNUWItTlZKWU8xc2lfNlVSMFdoUXJQOVN6ZC1vQXJOU2s2Q3ZIVmE2X1NSQTFzbmJxQnBpRUs1ZUtoeHhRVVBRUWVHdUF2QVRhSmVpQ2dyNzZiaWdXbmRkdjRWcmxidFh3ZjZzemE3eDV6LVg1UjhBS0poVTRDeGM3M3cxM0VtYU8xSUQ5azhPbFdrRUxsM3RRN3JtdE4zczlhV1N3M3ltcURhdmdONWZBVllwSjdUZjU4REJJY3dkZy1nRVprZ0Vtb0NUZWFFdGhLNnlONGVMSmkyVUZtRlJlUUgyZU9Lb2k4aEVRQlBUa2ZTbzUxRElLdF9tS09jbVpZbTNzMVAwRlRxZFpJMzBGWFp2Vzl1bUZnNlUzRVRQbE16aGluc1huUGlBRzZYTml5WnFhX0FGSG5kV2xhMHBqYXo5VFJHODI2RDl2NXB2U2N1c3NLUENVVWhZcG1nbHRCd2xSZi0yT0tRaTFzSmphYjBzVG5xeUFid09XNF90SVVqSlZSd3dKU0Y3MFJrQ3huSWlXZGtDWmlDU2twYzg3WGZMcEJURFl1VWtvQjlYaGlZUTZaMzNHWlRjZU1mS1lCQnREWnhQR3ZFbEw1U2N0VmxMNkJucktlWWNoY0NBX2lMbzBoZFZJbm5VTWswb1Q0a1VEd2kwYkFJd2gxSWNWY2NTelMzdjRQVUlJVmpsRnpUVmtIZmZvejdUMnpoeGYwRjNJQW9aelFyM0Ryd2RXamtUODM0SU9TVUE3dEZNQWQwdw?oc=5",
-      "published_at": "2026-11-29 06:02",
-      "age_hours": 17.7,
-      "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "“เกาะสมุย” อ่วมหลังฝนตกหนักน้ำไหลทะลักท่วมถนน เร่งเดินเครื่องระบายน้ำ เตือนชาวบ้านเฝ้าระวัง - ผู้จัดการออนไลน์",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PTXFZVllrLVNSZi1qS3ZTTmRPRmx3SGxLVjhkSHJFa01YRHJrbHl2MVVGNFZydlJ3ZkNKd0liZDMyX1Bsd3g0UEc3dC1VN0xBWWNVVnJ2eGdvRHNK?oc=5",
-      "published_at": "2026-11-29 20:18",
-      "age_hours": 3.5,
+      "age_hours": 14.8,
       "urgency": "critical",
       "province": "ภาพรวมประเทศ"
     },
@@ -268,8 +285,17 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPd3kzejV6SnVsNHh0a3lxZXM2cllqRlhTUGhIUFJTUVZrYkNrYWNqNGp0QUU2SzFOcXRjbkdsdEZBU0NKSVB0U1pVN2tOd2JnSG1DdGFzN1Y?oc=5",
       "published_at": "2026-11-29 17:15",
-      "age_hours": 6.5,
+      "age_hours": 13.5,
       "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "“เกาะสมุย” อ่วมหลังฝนตกหนักน้ำไหลทะลักท่วมถนน เร่งเดินเครื่องระบายน้ำ เตือนชาวบ้านเฝ้าระวัง - ผู้จัดการออนไลน์",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PTXFZVllrLVNSZi1qS3ZTTmRPRmx3SGxLVjhkSHJFa01YRHJrbHl2MVVGNFZydlJ3ZkNKd0liZDMyX1Bsd3g0UEc3dC1VN0xBWWNVVnJ2eGdvRHNK?oc=5",
+      "published_at": "2026-11-29 20:18",
+      "age_hours": 10.5,
+      "urgency": "critical",
       "province": "ภาพรวมประเทศ"
     },
     {
@@ -277,44 +303,35 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE05RExaN1dTQlZ4OGNZRjhVLXZEbXNBNEprRW1iV3IyWGRVdVphalRTQ2JzbUFhbXZFdWN5ZWRKUXNsc0JTelhTS3VnWnpTS3k2QVh3?oc=5",
       "published_at": "2026-11-29 14:03",
-      "age_hours": 9.7,
+      "age_hours": 16.7,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
     {
-      "title": "▶ ชาวสวนบางคล้าทุกข์ใจ น้ำท่วมทำมะม่วงยืนต้นตายยกสวน ▶ ชาวหนองไผ่ สระแก้ว สุดจะทน ขยะพิษซึมลงดิน หวั่นน้ำบาดาลปนเปื้อน 📍#7สีช่วยชาวบ้าน สัปดาห์นี้ #ปอยภานุรัจน์ #บอยธนพัต 📺ทุกวันจั",
+      "title": "น้ำในเขื่อนภาคใต้ 2 เขื่อนหลักยังรับได้ แต่ 14 อ่างน่าห่วง! - bangkokbiznews",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMi5wdBVV95cUxQZDJmYm82cGNKeU14YzVBUTd4NjBvcmhKRmhmbWpVUzh3UU1TekpoOXpYd3VDMXhHR0xFU3VUWDd5Zno0RktQWFYydEFuZXJxTzZNUjF6aUhZQkppSHFydEpVX3g5LWg5eGhyY2Q2SUpfMzdRM1pGQ2t3Sk02MkFDV3B3YmlfcGh4cEROZ0NwZVJiWHlvSUtjeWxHY1I5Sjd5dkgyNFJiUWwwV2p3TUVmano1MWZhNGRKZC01N1pQNFdVZEFHWUdoVHM4ZXMzbjZTeExfZ0NUYmg1LUtldEpYbHJRdm1xc2wydG9QV0c0V05RTlVzR0o2ajFoM2MySHdfSzVlaEh0ZlBKVy00c2JtSDJ3amFsSkdYUWpWaFByZXJwVUoyOTlfeFdLX2tBR3VPMy14ZlY0U0VCZVlTSUZ4aXRFWUVEbTlpQWVlbDh1dTRKNzNfeGc3Q28yZUFOR3hXQWxvQVFxN0Z6UEg5V1c0S0xHdnFDMldoUjJsMlZIV0ZzMnVDM0p3ai1TNVlsVWlZU3BodHh3Qk4wV3FFQkdYSDBTZC1KMmVmRzd5R3lZeDJwWi1meXhtX0NYbnMyMmE0OGd6MmdrWTg1VzhMa0RMQ0I4dHBOWGd3c0dscXZCcEVFU2RvRmxjWHR4Tnp1R0NVT2tWekxnQXo0V2xuSWtCLWVSUWVhRjl4NVI0eGUta25oenA5bERpbWVtRnBvcHFpWFBZQURFNzBFNmpUS1JWWS12R0FHV25GX1N1OGMzVU1OZXlZaXJ3N0stZS0yd280S1lEbW5WZ3MydWhLRTBSeW1NZXd6QVhvdzBvVEY0LVFPcWpLck5GODFlYVdYdFNJNkRGVU9ucUFEZ2N2TEcyelpVeGZPQjh3MHE4N1BicnAySXBMZUUtQ3VFTkdTS0JFLTBCX0piNy1KX2g2MG1YRkoydXVlM3RFWWxtcFZ6RlVuMElZRUVqMVdsUUl3SUNYNWgyeE96a0tpLTdyUXdYX2NHUzgxT0JBQWhralZUZkhqS0YwY1JScFVIQ2tSaS1rdkRtMXVvd3lxRTJ3YVBzS1E1RDRnMU5DbTdpRk5ENHVkVk1aZUxUMXh2MGhEQlFiX3hLd3N2Ny01bzRJa0RGZHBpRjdYR25YWTM5QmJTaUhZdGh2bXM3ZnRHSHItYTFhYVVfNEdFVklDU1lYcV9oUXIyT2dZVS1DQko4cHZyeE1QakVaeXlUMWoteWQyNHJKT3Z4TUphMXFKd2prQWo2X3hTQU5tcFlQRF9xV1pUWEpMSjc0X1JORllKbkZoUjZDNkpuUXRYTG9yZk1aQkFuV0tDYkI0NTQ?oc=5",
-      "published_at": "2026-11-28 19:00",
-      "age_hours": 28.8,
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrODI1SHF3VWtyOE51VmZlRWtDTThxdTc2eVdIN2pUcmpRUUR2SUZ2c2lGUHVqZ3ZCLWZPR1cxZXZrRTExYkRYX3NZVi1hc0FIV0JFVWFjV3EyZEtWOTZJc0hYNjFUQQ?oc=5",
+      "published_at": "2026-11-29 19:36",
+      "age_hours": 11.2,
       "urgency": "warning",
-      "province": "สระแก้ว"
+      "province": "ภาพรวมประเทศ"
     },
     {
-      "title": "รับมือ 29-30 พ.ย. 69 สุราษฎร์ธานี ฝนตกหนัก ปภ. ย้ำยกของขึ้นที่สูง - bangkokbiznews",
+      "title": "📌อัปเดตข้อมูล ณ วันที่ 29 พ.ย. 69 เวลา 05.00 น. 📌พื้นที่เสี่ยงฝนตกหนัก - หนัก มาก วันที่ 29 - 30 พ.ย. 69 ⛈️ 📢 ประกาศกรมอุตุนิยมวิทยา ฉ.11 | 29 พ.ย. 2569 เวลา 05.00 น. ⛈️ ฝนตกหนักถึ",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtaWdPTWlrMDdrQUdveEF5LWRoTlhaYjhhaV9KX0pLZDExendhS3BSUXlha1ZLM2FsMHk5NjRTN0YwNmZuelpnS2JTLWdVSTdsMUlxWVc2US1RQmpMTmdkRVUzTTl6UQ?oc=5",
-      "published_at": "2026-11-29 17:49",
-      "age_hours": 6.0,
+      "url": "https://news.google.com/rss/articles/CBMi1gZBVV95cUxPeGRUaDhYZkFrVHF3TGYtNlVSQkEtclB4NlExYk5LMWRZZE41aUphaFBpcVZ3Z1BLUFBwU2tpVVA0Z01Md2UyT01jU0R2RTljbjRtUjlZVE1qbDVhWHJZSl9DWVZxbzBLZFdHM1BST3BjUmhqN3V6VklDX3ZfT2pwSlZoSkhGRkVPbGFUaXJzT0xuZG82aEVzSVJxTXZaMFd5SHc0WVg3Q0Z6Q3Fnd3JPdXhmQzktNUpuR0kyTFhGemkzUFVIdkg3NVVhSktvRnd3MDFKRUdlR0lvVlhSZk5HdHRVZHJzYV9DaXVLd3hCUTNUeFVrT0d2VHRPUS1VckRPS1U1YmRBR090cTgyNVV1TUR6dDY2Mnl4eHlNUWItTlZKWU8xc2lfNlVSMFdoUXJQOVN6ZC1vQXJOU2s2Q3ZIVmE2X1NSQTFzbmJxQnBpRUs1ZUtoeHhRVVBRUWVHdUF2QVRhSmVpQ2dyNzZiaWdXbmRkdjRWcmxidFh3ZjZzemE3eDV6LVg1UjhBS0poVTRDeGM3M3cxM0VtYU8xSUQ5azhPbFdrRUxsM3RRN3JtdE4zczlhV1N3M3ltcURhdmdONWZBVllwSjdUZjU4REJJY3dkZy1nRVprZ0Vtb0NUZWFFdGhLNnlONGVMSmkyVUZtRlJlUUgyZU9Lb2k4aEVRQlBUa2ZTbzUxRElLdF9tS09jbVpZbTNzMVAwRlRxZFpJMzBGWFp2Vzl1bUZnNlUzRVRQbE16aGluc1huUGlBRzZYTml5WnFhX0FGSG5kV2xhMHBqYXo5VFJHODI2RDl2NXB2U2N1c3NLUENVVWhZcG1nbHRCd2xSZi0yT0tRaTFzSmphYjBzVG5xeUFid09XNF90SVVqSlZSd3dKU0Y3MFJrQ3huSWlXZGtDWmlDU2twYzg3WGZMcEJURFl1VWtvQjlYaGlZUTZaMzNHWlRjZU1mS1lCQnREWnhQR3ZFbEw1U2N0VmxMNkJucktlWWNoY0NBX2lMbzBoZFZJbm5VTWswb1Q0a1VEd2kwYkFJd2gxSWNWY2NTelMzdjRQVUlJVmpsRnpUVmtIZmZvejdUMnpoeGYwRjNJQW9aelFyM0Ryd2RXamtUODM0SU9TVUE3dEZNQWQwdw?oc=5",
+      "published_at": "2026-11-29 06:02",
+      "age_hours": 24.7,
       "urgency": "warning",
-      "province": "สุราษฎร์ธานี"
+      "province": "ภาพรวมประเทศ"
     },
     {
       "title": "ฝนตก น้ำท่วม หนุ่มเดินข้ามถนนถูกไฟดูดดับ - ช่อง 7",
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1TcVFwTnhPYjlHcVBTWmZzMnB3c1hOM18wX0U3V1dtTHlDQndlOVA0T1lSNDVlYlVMb01oWm5JeUhsR09zQkxiUHpVWQ?oc=5",
       "published_at": "2026-11-29 17:43",
-      "age_hours": 6.1,
+      "age_hours": 13.1,
       "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "กรมทรัพยากรธรณี แจ้งเฝ้าระวัง! แผ่นดินถล่ม 29-30 พฤศจิกายน 2569 | สวพ.FM91 - LINE TODAY",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1taXRUR2ZjSjlGZnlQSDVDRHM2blBVSTNFLVVPb2pKX2g2MG1QTGZ4aTl0dzU5Q09HZ0ZfblF5c0EwTWJiTUE1TTgtazlNYWRaOThtNDln?oc=5",
-      "published_at": "2026-11-29 18:52",
-      "age_hours": 4.9,
-      "urgency": "critical",
       "province": "ภาพรวมประเทศ"
     },
     {
@@ -322,7 +339,16 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JbTFBZWR0bmNHZ25tbUhtUUNXc0lBNmE3aGtMUDduaEdrNzVuWG5od2ZyUzdhZFdoWUtwdVZxbUY0NnFqdG9hajVXOFIwVDA2Y1ctcXR2OWlxSVE?oc=5",
       "published_at": "2026-11-29 16:41",
-      "age_hours": 7.1,
+      "age_hours": 14.1,
+      "urgency": "warning",
+      "province": "สุราษฎร์ธานี"
+    },
+    {
+      "title": "รับมือ 29-30 พ.ย. 69 สุราษฎร์ธานี ฝนตกหนัก ปภ. ย้ำยกของขึ้นที่สูง - bangkokbiznews",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtaWdPTWlrMDdrQUdveEF5LWRoTlhaYjhhaV9KX0pLZDExendhS3BSUXlha1ZLM2FsMHk5NjRTN0YwNmZuelpnS2JTLWdVSTdsMUlxWVc2US1RQmpMTmdkRVUzTTl6UQ?oc=5",
+      "published_at": "2026-11-29 17:49",
+      "age_hours": 13.0,
       "urgency": "warning",
       "province": "สุราษฎร์ธานี"
     },
@@ -331,26 +357,26 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSWhmT0hFM3VTTnAxbXZZRF9IZ0tCV1B0MElIYkVPVnNBcGhuSkJQdjdFQ2ZNbl9Vb21zWWpJTFg5ZENKaE1ZRHZzX3RsSmhZbzVZbEhpVjEzenpMZVNuU2U1OEtrQWRLMTBtYmEzdHZkV2hmV1otNVRKVmx4M2QyZVdyeC1WMHA1WUlKamNvQ0VkekRGYTA5X3RVTzl0dUxGNWZN?oc=5",
       "published_at": "2026-11-29 17:44",
-      "age_hours": 6.0,
+      "age_hours": 13.0,
       "urgency": "critical",
       "province": "ตรัง"
+    },
+    {
+      "title": "กรมทรัพยากรธรณี แจ้งเฝ้าระวัง! แผ่นดินถล่ม 29-30 พฤศจิกายน 2569 | สวพ.FM91 - LINE TODAY",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1taXRUR2ZjSjlGZnlQSDVDRHM2blBVSTNFLVVPb2pKX2g2MG1QTGZ4aTl0dzU5Q09HZ0ZfblF5c0EwTWJiTUE1TTgtazlNYWRaOThtNDln?oc=5",
+      "published_at": "2026-11-29 18:52",
+      "age_hours": 11.9,
+      "urgency": "critical",
+      "province": "ภาพรวมประเทศ"
     },
     {
       "title": "ฝนมาอีกระลอก ประกาศกรมอุตุ ฉบับ 11 เตือน 14 จังหวัดเสี่ยงน้ำท่วม - bangkokbiznews",
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83Nl84dGJjbTRsT1hqcWt3LUNodU9LNTJLck9JaEtiZVJ4TVVkVWtoVVFQUnh3LWxwb2JVYmJqODFBeXVhZ0NoM1RNZXlHazNERTN1YjhEMER2LU8xWFBxUTY0c2N5dw?oc=5",
       "published_at": "2026-11-29 10:18",
-      "age_hours": 13.5,
+      "age_hours": 20.5,
       "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "สลดอินโดนีเซีย! ฝนถล่มน้ำท่วมเหมืองเถื่อน ลึก 100 เมตร พบคนเสียชีวิตอีกมาก | มุมข่าว - LINE TODAY",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTUi13c1czUG9XTkRXNlVfOURzYXRDbnFHWTFWZ1RzWXh4ZFNwU0k1M0RncHFvdThKZVhPbDBTM0t3Um45QzRmb3M3dFo3TWQ2c2hPY3F3?oc=5",
-      "published_at": "2026-11-29 07:25",
-      "age_hours": 16.4,
-      "urgency": "critical",
       "province": "ภาพรวมประเทศ"
     },
     {
@@ -358,43 +384,16 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0RmxYcE5KVjFjR2w3YXE2SENPY1J5dmdJT05zWGJXcm82UUZmMkxXX1I0WUhHWUhyXzN2eTBpT3NYQVN1SlZCNkJXT2ROY21lZklQeTlLTlZtenFSVTMzV003cm1weU1INXM1dlBIQVlUN3FKdzBkTS1reE4?oc=5",
       "published_at": "2026-11-29 17:08",
-      "age_hours": 6.6,
+      "age_hours": 13.6,
       "urgency": "critical",
       "province": "ภาพรวมประเทศ"
     },
     {
-      "title": "เกาะสุมยฝนตกแช่ น้ำป่าหลากแรงท่วมสูง รถจมลงไปทั้งคัน - อมรินทร์ทีวี ช่อง 34",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbWh3QXo4Nmg1dDFOODdPeUtuR2tINkl3cHcwQXdnLUx0LVFCUWlZblE1b0xQQjF4eGdZUDBCRVJudEYyb0pYNFRXMkRPRWhtU0gtUFpDR1RTWmJtWkEwVFJzWjNiU085T2x1NVFqc3hpWEtwanB4eGNVTEVjMTJJWjdMS0J4aHFvLWJ5ejlyTm9mOHIyOXlvMFRhdW0xdGs2N0lLYnRFNUt3dHJHMmF3VUYtUENGelJYZ0ZZVENnQTBRNVZQVnljZGtoa1BPbU9uN0lyT3haeTczdw?oc=5",
-      "published_at": "2026-11-29 21:52",
-      "age_hours": 1.9,
-      "urgency": "critical",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "ฝนตกหนักทำให้เกิดน้ำท่วมและดินถล่ม ส่งผลให้มีผู้เสียชีวิต 4 ราย และสูญหาย 2 รายในอินโดนีเซีย - Vietnam.vn",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ3NYN1JrSHo0OHE1N3ZOU2Fhd3lqQ1BHRUFpd01Eb0RNWHdWcEplUW1SdVlSVXpvcGtTU0RkQ2prT1BZWHNJb0JuUm9yWGVZa2thRjF6TlZhOW4wSUUxZVRFVWd0M3Bja19UaEtqR1pRdmlRMGdEakhzUGhzVDBYbDFPY3F2LUpDQVcxQlZlZDh3ZTJEbnY3Wmp6eGljalBxZDFfM3A2U2JNTGs2?oc=5",
-      "published_at": "2026-11-29 21:42",
-      "age_hours": 2.1,
-      "urgency": "critical",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "“เอลนีโญพลัสวัน” คืออะไร? ดร.เสรี ชี้ความเสี่ยงปี 70 ครึ่งปีแรกร้อน-แล้ง ครึ่งปีหลังน้ำท่วม - TNN Thailand",
-      "source": "\"หลังน้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoQk8xaUhNQ0VoMDNPaVpNa1JXZHlMYVdlaFVxTGY1S3c3Z1h0YmE5Z1hOZjVqODNVWWtLbUtMZFZUZlJIdmx5djVOWGZ1Wk9Hd1dZ?oc=5",
-      "published_at": "2026-11-28 19:20",
-      "age_hours": 28.4,
-      "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "‘บทเรียนจากมหาอุทกภัยและน้ำเน่าเสีย’ THE STANDARD ลงพื้นที่สวนมะม่วงบางคล้า กับการนับหนึ่งใหม่ในวัยย่าง 80 ปี - thestandard.co",
+      "title": "การหาแนวทางแก้ไขปัญหาอุทกภัยในตำบลหนองคง - Vietnam.vn",
       "source": "\"อุทกภัย\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhWmdUVGNyMHU5MW9zM2tuNm5tMXRaUlg1NFNWT0lFemdnb3QxV0k2bGNSQV82T0xCVlVDX245b3FYX3FBbWNIM3hjbVRsNGtzZ2hITkEzMVEwNkxGTHMtbnFMTQ?oc=5",
-      "published_at": "2026-11-28 20:57",
-      "age_hours": 26.8,
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZXpNY05jamllS1kxTGRVamdscnp5Ry1yMFQ1Vy13Y3ZqQkRPb3lWWlNRQmUyRl9TeXROOS1sNTlHR1VrcXNReGx1X184eGdEWTBwSUxncUh1dU9SVjRHcWloMmtpVWg1UXJfcmZaVUR4aFA2YXExX2FCMm5vVUpOWDJKcUxwTzNYVF81aXJYdw?oc=5",
+      "published_at": "2026-11-29 19:53",
+      "age_hours": 10.9,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
@@ -403,8 +402,17 @@
       "source": "\"อุทกภัย\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ3pOSk8wY2xNQ2Z0R0haSXdUSG13bkFoNjgxZDNCUnNiaTN0c1B0a0RlbUxTSE8tM1lHOEE2VmVvNlZLZkJGTWNicWRuYkZtblhxdkpwdktSVmZ5VkpVNzlvUGc5WUdmYnIwUVRNSjJTZHdIT0hERWZXUGExX05tejRUQ1VtdkxSTTRtSkYtY08zQnlVX2ZEaGtOaw?oc=5",
       "published_at": "2026-11-29 16:37",
-      "age_hours": 7.2,
+      "age_hours": 14.2,
       "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "ข่าวเด่นประจำวันนี้: ปฏิบัติการช่วยเหลือผู้ประสบภัยน้ำท่วมและเหตุการณ์สำคัญอื่นๆ - Vietnam.vn",
+      "source": "\"อุทกภัย\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZFB5cGd5RzVLTlFBVmY5a0dDVzFnYWNjLTdLckY4eUJMTm4xb0pRVVdHaGNaZU10dlU3Sml5c1JsbGtYdlhDc1g5M0VCY0MxWkNZNmxJQ2ZKRGJKZ0Y2ZkNwMUo5Ylh3YXgzWkZ1bmNUNVVOdnFRUFlLc0JCUXFuV1BSNmFtcWhndnhBZ29wVHZzNXdLNXc?oc=5",
+      "published_at": "2026-11-29 21:42",
+      "age_hours": 9.1,
+      "urgency": "recovery",
       "province": "ภาพรวมประเทศ"
     },
     {
@@ -412,7 +420,7 @@
       "source": "\"อุทกภัย\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSFJiSU0zbE9qM2pkaG5VUXFyM1JBQmxPVTNTeC1hQlhxUThNM0VLWDhxZExzblJkMWx5RVJmYVZqdDRrS2ppbjJ0V2txRTJMMzMyalREN0k2MHJhVm1KeVhFdkpOcC1uNWMxcHJ0RUJIdEtzaVllQ1FQcEtQZDRPMTVtbTZEczhIUlk4WGFjSzh1UTRWa1owRll5b3Jxd0Q0?oc=5",
       "published_at": "2026-11-29 12:53",
-      "age_hours": 10.9,
+      "age_hours": 17.9,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
@@ -421,7 +429,7 @@
       "source": "\"อุทกภัย\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdU1vNURxR3p0dEZJMnJINDJnb3ZYaUw4WnYtZFBYR1VlLUZrd2FRRmdLbUxDMWVSMDY1MDVqS3JIZkxCVjFSZExDWld5MldkTGVjYTdBYjE3TTkzWFVrSHJfbUNWaDVYRUpGb3M4OHFJWnd2cDA3Z1pUWTk1TEtqd1VFbVR2SE1rTWFfY3diXzItVGhtQXNPdEw5by1ubTBhekxTN2hLaDRYck1lV1JhSDlBOFlFSG9D?oc=5",
       "published_at": "2026-11-29 19:01",
-      "age_hours": 4.8,
+      "age_hours": 11.7,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
@@ -430,44 +438,8 @@
       "source": "\"อุทกภัย\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV3VXcG1IdGhSNE53X2FlZk52VVZEWlluNXZhQ05DeTBIOUhUanlDdWNtRi1WOTJDOU5fZmZfTTQ3R3lFdzZVZE5ZU18weC11RUUzTTFGcVR5SEV6UVJxdVY5eDhfLTV2LU82MkRIVHB6azN6SndfbzJwRjNGeWNtUlFsbHpmdXozSUhtellWLXhMQmlvaXpFdVJrUzFaTGpfWDBZbGN3UQ?oc=5",
       "published_at": "2026-11-29 17:39",
-      "age_hours": 6.1,
+      "age_hours": 13.1,
       "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "ชุมชนตันดินห์ดำเนินการตรวจสอบพื้นที่เสี่ยงต่ออุทกภัยและดินถล่มอย่างสม่ำเสมอ - Vietnam.vn",
-      "source": "\"อุทกภัย\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbWlhNDRLQ1M3Zm1SbUZ4dmNVd0dOWmNiZlNpbzlxekJXeDY4ekR2N05SUUo0MnYyR05yODFqLTZHX1V2UnVFa0Z1dlNPTGQ5RGRsT3EzU1dHRzRRZVM1TW9lcFF4bkVheW91X3BmTWdyNEFLY0xLTjB1X2xJODl6NEk2N3FyZmhjRUJNZ1gwUUs3U0ZCVGc?oc=5",
-      "published_at": "2026-11-28 19:25",
-      "age_hours": 28.4,
-      "urgency": "critical",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "จังหวัดต่างๆ ในเขตที่ราบสูงตอนกลางกำลังรับมือกับสถานการณ์น้ำท่วมและเตรียมอพยพประชาชนไปยังพื้นที่ปลอดภัย - Vietnam.vn",
-      "source": "\"อุทกภัย\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYTMtQVlnbXJ5U3g5SmZpckZFLTZYUm5OYkJwcFNIelpBMTNwSEhBalYwOUhLT2U2SG5mSDRiTHpvUHYtaVhFLS1GckdmQkF2MW00c3htNWxyUWFpMmhmR3ZIZ3dDSVVrcXFaS0tKYVF3MnVvOVRub1R5V21fd2dNdmdCdlZpTVl4ckNwVjhPTTk0V2FNb1NiX1JrcDRIYU8wX0E?oc=5",
-      "published_at": "2026-11-29 22:26",
-      "age_hours": 1.3,
-      "urgency": "critical",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "เจ้าหน้าที่รักษาชายแดนในจังหวัดดักลักให้ความช่วยเหลือผู้ประสบภัยน้ำท่วม - Vietnam.vn",
-      "source": "\"อุทกภัย\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZkhsMVBRMHgyNHpIbGNqbmIyeUJ4V3pjRURKbDV5bGdVdy1CVXkwRDZpWDJMdkdmV3poSDR6amNzZUh2Y1EtSzBOTUs3b3ZTMHRSaGtqaUFsNFR2SGhiSnBiVTJreDBDbGNlMEhzLVlTRHRpcndGMElvY3ZISFA3eg?oc=5",
-      "published_at": "2026-11-29 20:26",
-      "age_hours": 3.3,
-      "urgency": "recovery",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "รองประธานสภาประชาชนจังหวัด ดวง มาห์ เทียป ตรวจสอบและสั่งการให้ดำเนินการบรรเทาผลกระทบจากอุทกภัย - Vietnam.vn",
-      "source": "\"อุทกภัย\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdUxOTnZvd2FDLXhBS0JrLXhoZkhtQmdOX2ZmRldRb3lleXR0d3ZDNWVrcUxZanNQVXZYWllSVTRUZVhjN1RfLWIxLThJN1Q5VlBJajRNSGp2ZTQ0MndjeXAySm5IQ1l4bjRUY3IzdTRpUXloQzlURnQ2SkoxU0Y5MUtZLTZDY2I5WFFMNWFfemJzUmJLT1E0S1pDc0s2RUIycEtkcVEtcTQ?oc=5",
-      "published_at": "2026-11-29 14:50",
-      "age_hours": 8.9,
-      "urgency": "recovery",
       "province": "ภาพรวมประเทศ"
     },
     {
@@ -475,7 +447,16 @@
       "source": "\"flood Thailand\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OY1NRWHJrT1h1QWdRWnRQQWNyNzJHbGtmWXN0T2Z1Q05hdnBrMndhT0FTcUItN0VBYXR3VXRZSzVEQkwwNnkxQ0NIeGpfT0M4eEJINW95RDhYLUdrVTZYTFNB?oc=5",
       "published_at": "2026-11-29 17:21",
-      "age_hours": 6.4,
+      "age_hours": 13.4,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "Dead fish and rainbow slicks surface in Thailand floods as locals blame recycling plants - The Cool Down",
+      "source": "\"flood Thailand\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWdNMmdvT09meUp6cE1IZTNmS2VkS3VLYlNFZFdNZXppT1d5R1B2eW9oS0FXTEVyc3dDbnRlMm5Sb0VvZUFwMDdycVA3U29YUWhLQ3ZFQjU2bHE3LVB2aTEteEo4bmFWLW5aRkZFWUVIUTBhZGFXcEU2dHVlQmZNZGRRbk5wMDg?oc=5",
+      "published_at": "2026-11-30 01:36",
+      "age_hours": 5.2,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
@@ -484,7 +465,7 @@
       "source": "มติชนออนไลน์",
       "url": "https://www.matichon.co.th/local/news_5995398",
       "published_at": "2026-11-29 20:39",
-      "age_hours": 3.1,
+      "age_hours": 10.1,
       "urgency": "critical",
       "province": "ภาพรวมประเทศ"
     }
