@@ -1,161 +1,104 @@
 {
   "date": "2026-12-05",
-  "article_count": 24,
-  "updated_at": "2026-12-05 02:18:43",
+  "article_count": 21,
+  "updated_at": "2026-12-05 13:00:32",
   "method": "tfidf",
   "note": "คำในข้อมูลนี้ผ่านการคัดกรองด้วย TF-IDF และเพิ่มน้ำหนักคำกลุ่มเฝ้าระวังน้ำท่วม",
   "word_categories": {
     "ฝนตกหนัก": "monitoring",
-    "ล้นตลิ่ง": "monitoring",
-    "เยียวยาน้ำท่วม": "general",
-    "ล้านบาท": "general",
-    "ระวังน้ำท่วมฉับพลัน": "general",
+    "เครื่องสูบน้ำ": "monitoring",
+    "พัทลุง": "general",
     "นราธิวาส": "general",
-    "ดินถล่ม": "general",
-    "ปัตตานี": "general",
-    "ยะลา": "general"
+    "ครัวเรือน": "general",
+    "จังหวัดภาคใต้": "general"
   },
   "word_freq": {
     "th": {
       "ฝนตกหนัก": 4,
-      "ล้นตลิ่ง": 2,
-      "เยียวยาน้ำท่วม": 3,
-      "ล้านบาท": 3,
-      "ระวังน้ำท่วมฉับพลัน": 4,
-      "นราธิวาส": 3,
-      "ดินถล่ม": 3,
-      "ปัตตานี": 3,
-      "ยะลา": 3
+      "เครื่องสูบน้ำ": 2,
+      "พัทลุง": 3,
+      "นราธิวาส": 4,
+      "ครัวเรือน": 3,
+      "จังหวัดภาคใต้": 2
     },
     "en": {
       "banmuang": 2
     },
     "combined": {
       "ฝนตกหนัก": 100,
-      "ล้นตลิ่ง": 50,
-      "เยียวยาน้ำท่วม": 75,
-      "ล้านบาท": 75,
-      "ระวังน้ำท่วมฉับพลัน": 100,
-      "นราธิวาส": 75,
-      "ดินถล่ม": 75,
-      "ปัตตานี": 75,
-      "ยะลา": 75,
+      "เครื่องสูบน้ำ": 50,
+      "พัทลุง": 75,
+      "นราธิวาส": 100,
+      "ครัวเรือน": 75,
+      "จังหวัดภาคใต้": 50,
       "banmuang": 60
     }
   },
   "tfidf_scores": {
     "th": {
-      "ฝนตกหนัก": 2.8445,
-      "ล้นตลิ่ง": 2.019,
-      "เยียวยาน้ำท่วม": 1.5601,
-      "ล้านบาท": 1.4041,
-      "ระวังน้ำท่วมฉับพลัน": 1.1378,
-      "นราธิวาส": 0.8915,
-      "ดินถล่ม": 0.6293,
-      "ปัตตานี": 0.6293,
-      "ยะลา": 0.6293
+      "ฝนตกหนัก": 4.0088,
+      "เครื่องสูบน้ำ": 2.7431,
+      "พัทลุง": 1.7456,
+      "นราธิวาส": 1.449,
+      "ครัวเรือน": 1.3466,
+      "จังหวัดภาคใต้": 1.0972
     },
     "en": {
-      "banmuang": 6.2405
+      "banmuang": 5.9849
     }
   },
   "articles_preview": [
-    {
-      "title": "พลิกแฟ้มพระราชดำริ นํ้าท่วมต้องมีที่ให้อยู่-ออก - thairath.co.th",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5GTUtKZHVvTlM4U255SGw0dnpVNVZ4MUJUTnpoc2lla0dLdFhCbFhUSmxJRDdMNDRPOXlFb3JQVDlvNHIwZ1dZRU1MRlNma2Vab2gxMVctVQ?oc=5",
-      "published_at": "2026-12-05 04:45",
-      "age_hours": 4.6,
-      "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
-    },
     {
       "title": "ผู้ว่าฯ นราธิวาส มอบหมาย ปภ. และนายอำเภอบาเจาะ ลงพื้นที่กลางดึก เร่งเปิดทางระบายน้ำ ลดน้ำท่วมขังถนนสาย 42 - LINE TODAY",
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11QXJfODhsSG9uOXM2OWJQR0dLT1Y2ZURERDRPWXo5WlFCZ2tBbUZELU5kb2JmOHY0aUxjSkJKWlFPa19mNmJkdUE2WkxrSkdFdFVLWk93?oc=5",
       "published_at": "2026-12-05 03:40",
-      "age_hours": 5.6,
+      "age_hours": 16.3,
       "urgency": "warning",
       "province": "นราธิวาส"
     },
     {
-      "title": "7 จังหวัด รับเงินเยียวยาน้ำท่วมสูงสุด 9,000 บาท รัฐโอนเข้าบัญชี 4 ธ.ค. 69 - Sanook",
+      "title": "พลิกแฟ้มพระราชดำริ นํ้าท่วมต้องมีที่ให้อยู่-ออก - thairath.co.th",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oOURFVUd0RkJRSmdBRVQ2WVZYMktzTlIxMF9Qd1ZHUFZVd1J0ZnNIWkNOVGdqekdvOE5pNUJ3U2tIWXJmaGstNGl0enk?oc=5",
-      "published_at": "2026-12-04 17:08",
-      "age_hours": 16.2,
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5GTUtKZHVvTlM4U255SGw0dnpVNVZ4MUJUTnpoc2lla0dLdFhCbFhUSmxJRDdMNDRPOXlFb3JQVDlvNHIwZ1dZRU1MRlNma2Vab2gxMVctVQ?oc=5",
+      "published_at": "2026-12-05 04:45",
+      "age_hours": 15.3,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "พายุถล่ม “กาซา” ทำฝนตกหนัก-น้ำท่วม ซ้ำเติมผู้พลัดถิ่นนับหมื่นคน - TNN Thailand",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE91WDBZX184QlJ4Z2xxOVc1UDZEM214Z3Uyclc5aHgzM181OS1xZ0xUaGNvN1FxZGh4bG44bXZyT19Bd2hzanZhRlYteG9jUVY5UlNV?oc=5",
+      "published_at": "2026-12-05 11:13",
+      "age_hours": 8.8,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "พื้นที่ลุ่ม อ.ปากพะยูน บ้านเรือนกว่า 100 หลังคา น้ำท่วมขัง - ช่อง 7",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5OV3VodnRCM0FjcW1ieVdmR3FzMUc2elBueUtaODZTcG1vcG1ieDVfUmlwUDMtLTZ3Q2lEdTI2eEtxZTVyajdoeTNmOA?oc=5",
+      "published_at": "2026-12-05 15:35",
+      "age_hours": 4.4,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "ปภ.พัทลุงเตือน 4 อำเภอเตรียมรับมือน้ำท่วม ฝายคลองท่าเชียดขึ้นธงแดงระดับน้ำเข้าเกณฑ์วิกฤต - ข่าวสด",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxZE0xV3ZDd2tBLUd3YzJnOW5CVzlDV09VMWlUUzIzNzNiRU01R1ZMcFNhS3VZM2QtSUJLVUlwOHRNTEdlYnV0QnRIMW9GLURPLWVrNFUyNklmSnItTDYzMjk5Q1dMZw?oc=5",
+      "published_at": "2026-12-04 19:53",
+      "age_hours": 24.1,
       "urgency": "critical",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "สภาพอากาศวันนี้ 7 จังหวัดภาคใต้ ฝนตกหนักบางแห่ง ระวังน้ำท่วมฉับพลัน - Thai PBS",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1renRCODNXaTlRZEFaa0xwTFVVVkxrZHZhSFZ3UEUzclVMa0xYcU91VVJxOVkwZC1sREwtaGk2dkhVOE1jd0cxcDQyYkFRZ01sZ3UwWVBuTHI?oc=5",
-      "published_at": "2026-12-04 06:02",
-      "age_hours": 27.3,
-      "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "ฝนตก น้ำท่วม อ.ป่าบอน จ.พัทลุง - ช่อง 7",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5yTDVEMkNCZDh3aXFWcl9NMmFtRVdBTTRBWjZSUkhlMW9DWmkyaU9xQUg0TXM5aVBBaC1keTRqZDZ0SFVINkRRSHdLZw?oc=5",
-      "published_at": "2026-12-05 09:03",
-      "age_hours": 0.3,
-      "urgency": "warning",
       "province": "พัทลุง"
     },
     {
-      "title": "เอลนีโญโหดสุด ในรอบ 76 ปี! โลกเสี่ยงร้อนจัด น้ำท่วม-ภัยแล้งข้ามปี - TNN Thailand",
+      "title": "'กรมน้ำ' ระดม 46 เครื่องสูบน้ำ ปูพรม 7 จังหวัดภาคใต้ รับมือฝนหนัก-น้ำท่วม - แนวหน้า",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CYngtMU14ZUtydmNOek11MXd3QkhsTHlCa09NcTd1ekYtaG1ldlpDMFlNOHV5N1VzNkJKMWI0VTlvOHNnS2pjVkZPSmJtaDFsMkxV?oc=5",
-      "published_at": "2026-12-04 11:30",
-      "age_hours": 21.8,
-      "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "เช็กเลย! ปภ. โอนเงินเพิ่ม 7 จังหวัด 10 ล้านบาท เยียวยาน้ำท่วม - Thaipost.net",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xQWxkVVFsckpwNHo4YU1qWW85SlR4ZXpCTjFuUkpQcE40d043SDlvN2diREJpV3pvWVBmcE4waEkzQnNLNzdiend3VHFZMkU2a01mdlBzSXlfUQ?oc=5",
-      "published_at": "2026-12-04 12:27",
-      "age_hours": 20.9,
-      "urgency": "recovery",
-      "province": "เลย"
-    },
-    {
-      "title": "พัทลุงฝนหนักต่อเนื่อง น้ำป่าหลากท่วม 2 อำเภอ - INN News",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBDSXo3d2F6Ums0NFNnYzZXTGpTUzhEX2NTdUh1WkRKc1BJeDNtNHFCRjlCaHdWcWNjRkFiZjdmVk1oUlpkVkVtWUdydThfSlNmWVVWZVJ3dw?oc=5",
-      "published_at": "2026-12-04 10:47",
-      "age_hours": 22.5,
-      "urgency": "warning",
-      "province": "พัทลุง"
-    },
-    {
-      "title": "⚠️ คืนนี้ภาคใต้ตอนล่างยังน่าห่วง! ฝนหนักต่อเนื่อง ระวังน้ำท่วม–ดินถล่ม 🌧️ เฝ้าระวังฝนตกหนักต่อเนื่องในพื้นที่ จ.ปัตตานี ยะลา และนราธิวาส ⚠️ ระวังน้ำท่วมฉับพลัน น้ำป่าไหลหลาก น้ำล้น",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMijAhBVV95cUxPVTRiUGF0TkFfaFEyY0lSc0VFM1d2dFVGVlRZQnNVbEVRRDdGZWE1cE1uZnlVWTQtR1hrRGxsdVFBamNrX3ZIeDRUZ005STE3UC1ZSTdUM0g3bDFRanlnbUJ3U1RYR0RPRkxfS1JUb1BaZmo2U0VNeFl2SzFjVlR0SGpRWjRqYk5WYzhGN1ZQel9Fdms5XzVtN3pUVDYybEx0VnQ0SDU0YVpnRXpNbnRsaG9fZlpPV0EyM256a3g1Qk04LUdldHFoVUpQV2NWT2h6UGRuQ2cwS2lRYUNGSEltUkhRR1hoZ2R6X0pQMF8yQVBDYmQyNXQydEdrSE1Jem9WUTlpeVFSYVdFZkdvMGV6Z0g1ZF9SQlJ0M2x3bVdSMWs5SFB5QjJxWWFQQ084ZkJjMFRFV3NVWVMwZDFRM2wtdjRoZ2Mtd0taak1pX0w3SjdaS1M0NTdhaHJQYW9Xd3hlZ1YwX2EtLUZ6RjZnRzB1eEZCZVlWSlprSlptUlNzMW5Zc2NVRkk3UmVoOXNGV0JFOV80Y2JRTlF2VUpRNnMwNjVsOFFfYUFFSERueEdfQTh0QURaU1ZJZGQ5aU5aaWc4VG1PaDZYUmZqeV9yWEZRWnFCT19VcGZoclFOOHdzSXFzemJEM1F6OWhkWm5mT09JdldfWml1QVpSMGVIU3R4T1c1QXFHZ1NQdUNzYjFucHktRE1WY3dGZUtpZG5zU1ptVTg3T2k1VnZfN19PVl9oQk1JOS1VZkZpOFQyXzJpZlhsSVNnRWVjRGVaZEFfMlk3d2t3T0pXTGV6Si1PYXczcF9FNlJMNTRSZXczRi1fcnl2czk3MElVbXdlbkh5NTVNMWY4N3dOUEM4U1BiYUl1Yl9xYkVYRXc3MG1IbEl1Uk9DTVN0Z1BTLVpnTmQtelJXOHZTcENwMTBHNTVvOWlnZmtGVGNBTTU4OE9DZC1ab193YkRCNnhoOGNndkxjU09pRHAtYkc0a2Uya0Jja0lnWmhleFItZnFGSVVkb0pQUVgtT2ItZTU5akRGb3NHcmQ3SFBYcXBWd01IU3ZmXzhDZk1zR2N3azJua2V3SGpwMmY1Z1NfTllHS1otQTRVMS1oNWM5SjJzNVhqRFdzdHhhaHYzQmFVNjR6Q2F6NTQxb05GeUFJTFRDSWt3akxGeU1sazNVWERZUzRKRDh5MzRmcHJCUWVFV3pTdUpCZGxWdUhHc1djYVdJUGFDcl9zRjhkWXRPYmNCWHdSQ3BFdEwtV2JQbzV5d2VtczlDbEEzczlRNjE2b1RoN01FWDBTNGl3bmNrSTF0Ums2cThuTi1rUTJ3LUtKOXVkazZobHhybXAtdmpWYk9DUjFVejFrQ1ZnNVFIN0FwSnZtSHU1?oc=5",
-      "published_at": "2026-12-04 20:25",
-      "age_hours": 12.9,
-      "urgency": "critical",
-      "province": "ปัตตานี"
-    },
-    {
-      "title": "นราธิวาสน้ำท่วม บาเจาะอ่วม 345 ครัวเรือน เตือนคลองตันหยงมัสล้นตลิ่ง - bangkokbiznews",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hR2hDYUFpOTl2SGc1d0JzX1dEUzYwQldFa0Z1akxEUEVEN29VTkViLWRqR2NJT2Z6VmFwT2NhakVuWWlxaDZneW8waWU0Ykc4RzZpZmx5R253VHJTakpfZDdSR1U1UQ?oc=5",
-      "published_at": "2026-12-05 09:02",
-      "age_hours": 0.3,
-      "urgency": "warning",
-      "province": "นราธิวาส"
-    },
-    {
-      "title": "บราซิลน้ำท่วมหนัก! แม่น้ำมิรันดาพุ่งเกือบ 7 เมตร - Workpoint TV",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xdUJFQzF6MVZ4T082ZzBUckNkRzFrdF9UZlpYRF9QX0thbU9QX0hNU0w1bkRkcnMtcHJOVFpmT3NxamYzZGZUejQ2eUZsYUZYUVEtR1JZQQ?oc=5",
-      "published_at": "2026-12-04 16:30",
-      "age_hours": 16.8,
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45cDRJYkRHcTFUQnlqYzZoWXdNZTJobUZyaDkxZmNiSi1idXY4aEI2bXU1REl0V2txZVIwTlp1andGcWhhNnJnUzdITHdqWGJpVkREWUdCcDJpWHVNX0VWR2NwZzlpeUJ0c2ViUXcwOEM?oc=5",
+      "published_at": "2026-12-05 12:22",
+      "age_hours": 7.6,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
@@ -164,25 +107,106 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qVGpIMFkxbHBNWkFFd0NQZUh3WGJHNE5pN1VNRVI5V3ZxdTR6NnJyai1sdWtVR2U1bEtpYTZyTURzNzJPSVVMRG5Ic2JBVkxBS1FDTUh4T2dyZFk?oc=5",
       "published_at": "2026-12-04 22:04",
-      "age_hours": 11.2,
+      "age_hours": 21.9,
       "urgency": "critical",
       "province": "ปัตตานี"
     },
     {
-      "title": "ปภ.พัทลุงเตือน 4 อำเภอเตรียมรับมือน้ำท่วม ฝายคลองท่าเชียดขึ้นธงแดงระดับน้ำเข้าเกณฑ์วิกฤต - ข่าวสด",
+      "title": "“พาณิชย์” ผนึก OR เปิดพื้นที่ปันสุข 20 จังหวัด ฟื้นรายได้ SME หลังน้ำท่วม คาดสะพัด 3 ล้าน - ข่าวหุ้นธุรกิจออนไลน์",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxZE0xV3ZDd2tBLUd3YzJnOW5CVzlDV09VMWlUUzIzNzNiRU01R1ZMcFNhS3VZM2QtSUJLVUlwOHRNTEdlYnV0QnRIMW9GLURPLWVrNFUyNklmSnItTDYzMjk5Q1dMZw?oc=5",
-      "published_at": "2026-12-04 19:53",
-      "age_hours": 13.4,
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1jM0FxOE83UnRsX3N2WVlmQUFVQXM3blNPZEtxWGxMSFQ4ZTVHU2EyRzNvZTFZYXV4ZllLUWZRN2oxTG9HUEI2aQ?oc=5",
+      "published_at": "2026-12-05 19:32",
+      "age_hours": 0.5,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "ฝนถล่มนราธิวาสข้ามคืน น้ำทะลักท่วมบ้านเรือน 151 ครัวเรือน ผู้ว่าฯ เร่งช่วยเหลือ - thairath.co.th",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1odFZ3RWR0Z010enVXczVPNnRRUzdVanJMU1NiNFlMYm9EZjBOWTAxSTVCOGNMTXpTZG1YZElldzNXWkR2TW1BcTM1dzc4YjNJR0gwaWtfNzlNOGU4U0hHag?oc=5",
+      "published_at": "2026-12-05 14:30",
+      "age_hours": 5.5,
       "urgency": "critical",
+      "province": "นราธิวาส"
+    },
+    {
+      "title": "นราธิวาสน้ำท่วม บาเจาะอ่วม 345 ครัวเรือน เตือนคลองตันหยงมัสล้นตลิ่ง - bangkokbiznews",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hR2hDYUFpOTl2SGc1d0JzX1dEUzYwQldFa0Z1akxEUEVEN29VTkViLWRqR2NJT2Z6VmFwT2NhakVuWWlxaDZneW8waWU0Ykc4RzZpZmx5R253VHJTakpfZDdSR1U1UQ?oc=5",
+      "published_at": "2026-12-05 09:02",
+      "age_hours": 11.0,
+      "urgency": "warning",
+      "province": "นราธิวาส"
+    },
+    {
+      "title": "กรมน้ำระดม 46 เครื่องสูบน้ำ รับมือ 7 จังหวัดภาคใต้ ฝนตกหนักเสี่ยงน้ำท่วมฉับพลัน - Matichon Online",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iMm5mMWxlcERCNk9ZRWIzclg0dFRPWWpyc3pQM2ZQUGxqZ0EwazQwY1dvTnhQVGdjQjdPdk4xV2R2OVFiYTJ2b0pEQWp3ZDVocnYwYXAtaUg?oc=5",
+      "published_at": "2026-12-05 16:06",
+      "age_hours": 3.9,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "คืนแสงสว่างให้น้อง! อาชีวะอาสากว่า 30 ชีวิต ฟื้นฟูระบบไฟฟ้าโรงเรียนหลังเผชิญน้ำท่วม - www.topnews.co.th",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE03S09Ud3kyVEMxQVp6WEVzSFJqZWo2Tm5OdmdCeW9vNmplTi12YVUtbkU1WnZBbmFYUGpOMjk2YThpa0cxUkhseW81OVlVa3c?oc=5",
+      "published_at": "2026-12-05 16:37",
+      "age_hours": 3.4,
+      "urgency": "recovery",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "น้ำท่วมปากพะยูน พัทลุง ชาวบ้านเกือบ 100 ครัวเรือนอ่วม - banmuang.co.th",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwWUExeF9uY2xLdG53X29qNXJBS0Q0cXM1RkRwNF8tUENJZ0wtd1d1LUpDNkNyQW90MkM5M3FDdVgzZ2x2VlZHdDAzRldXVjJLYWtXRlRfNTk?oc=5",
+      "published_at": "2026-12-05 19:17",
+      "age_hours": 0.7,
+      "urgency": "warning",
       "province": "พัทลุง"
     },
     {
-      "title": "WMO เตือนเอลนีโญรุนแรงสุดเป็นประวัติการณ์ ลากยาวถึงปี 2027 เสี่ยงโลกเผชิญภัยแล้ง-น้ำท่วม-ร้อนจัด - แนวหน้า",
+      "title": "ฝนถล่มกลางดึก น้ำทะเลหนุนท่วมเมือง จ.นราธิวาส - ช่อง 7",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5qZldoUTdNZHVYUm84OXYtdVNmNW8yNmRDcTM1cmlYNTRHZ1cyVHlsRS1DelJvbTZXV3pVbjJHbUxpdGhFeGU3Wnd6SllBREw2anEzM3gtZw?oc=5",
-      "published_at": "2026-12-04 19:53",
-      "age_hours": 13.4,
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE85OFlLWTNTclNvZGQ2WVY2M0tTUlQ4djRWWFRTbEd0ajFzYThGalJKQ1RhWkRWazByb1FINnRySFJFMkNzNUx1RWFOSQ?oc=5",
+      "published_at": "2026-12-05 16:53",
+      "age_hours": 3.1,
+      "urgency": "warning",
+      "province": "นราธิวาส"
+    },
+    {
+      "title": "บราซิลน้ำท่วมหนัก! แม่น้ำมิรันดาพุ่งเกือบ 7 เมตร - Workpoint TV",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xdUJFQzF6MVZ4T082ZzBUckNkRzFrdF9UZlpYRF9QX0thbU9QX0hNU0w1bkRkcnMtcHJOVFpmT3NxamYzZGZUejQ2eUZsYUZYUVEtR1JZQQ?oc=5",
+      "published_at": "2026-12-04 16:30",
+      "age_hours": 27.5,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "ฝนตก น้ำท่วม อ.ป่าบอน จ.พัทลุง - ช่อง 7",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5yTDVEMkNCZDh3aXFWcl9NMmFtRVdBTTRBWjZSUkhlMW9DWmkyaU9xQUg0TXM5aVBBaC1keTRqZDZ0SFVINkRRSHdLZw?oc=5",
+      "published_at": "2026-12-05 09:03",
+      "age_hours": 11.0,
+      "urgency": "warning",
+      "province": "พัทลุง"
+    },
+    {
+      "title": "7 จังหวัด รับเงินเยียวยาน้ำท่วมสูงสุด 9,000 บาท รัฐโอนเข้าบัญชี 4 ธ.ค. 69 - Sanook",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oOURFVUd0RkJRSmdBRVQ2WVZYMktzTlIxMF9Qd1ZHUFZVd1J0ZnNIWkNOVGdqekdvOE5pNUJ3U2tIWXJmaGstNGl0enk?oc=5",
+      "published_at": "2026-12-04 17:08",
+      "age_hours": 26.9,
+      "urgency": "critical",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "พลังของอาสาสมัครเยาวชนเมื่อเกิดภัยพิบัติ - Unicef",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxOMFI5UjhHbmtUSmJEalIzdTY1b2x5Q1B4SUl4bDZjcE5lcVdCblhMMVlMa09ZYnEwQ0hYbmR6azJFOFFpM3R1dzdjLU9uOGl5R2ktM09PaWFqVVFHZ041ZEQwMDlUUGdHUHRkcFhCMlNwNVdpeHhCYjdnN0YyQmg4STZIS1RKbndMUm8tVDFlZEg1RmMtYWxiQXpuU2hLeE1kT2dmd3I1M2M3ejlNNW9qR1A1cWl4b2hyeEVVV2xkcXVPbnA0Y0syZ0tjZV9QWlJiWlVFWlZLV21DNDNiYUxtVUFkeUJDNC1OdmVOZG5Ta3MybUMxZTVaSVRpNlNGYWVDdndudFRPYzBLZk90bkZQNjdCYnNjR0s5U0w5Z1dIc3JZcUtmWkZKeGVOOHF3UTFTR1hVekN0VGZ0d29XUFhQTGdfa1ZTRkhnRndQakVMUjNWV1l4ZE1qQXhkYzluZXRtM1hUWGhLSjROcXZIWHpMSHNKcEFTa1NUUFZRS2dIb1FLTlZXYnUtemQ2dDZ6aWNibXpsVUs3TENUdmN0ZDZWNzRLZWFyMmhEWG9icUVoX25zQnJLZU56MGEtaEk0Y1ZxMTIwcU9Pd2lFb0d0N21MSFFRemlUV0NnV2d3czJLOHUyRzJkWXNlTzAyOGFBbGlGSTMtU3A3UGVsSXptQVVrNjd6aVpkTlNPU1p2V1B3cnBpMmZlMzhIbWU2dUlmYU54Z0ZHQ3oxUXFXZmVEX2s2STRYR2xzZw?oc=5",
+      "published_at": "2026-12-04 16:09",
+      "age_hours": 27.9,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
@@ -191,90 +215,27 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JaWpwY0pNT2VJcElzTHFaMHJFTFJVNjZfOHpCd0x3WThOR0c1X2JvT3gtc25vYkhvNkxtS0hpUzZjbWJ1QzFCWm1QQ0hFcjdyb2VmcWs2WTk?oc=5",
       "published_at": "2026-12-04 19:13",
-      "age_hours": 14.1,
+      "age_hours": 24.8,
       "urgency": "warning",
       "province": "พัทลุง"
     },
     {
-      "title": "OR เปิด “พื้นที่ปันสุข” ช่วย SMEs ฟื้นธุรกิจน้ำท่วม ช้อปของดีท้องถิ่น 5-6 ธ.ค. นี้ - pptvhd36",
+      "title": "ด้วยโครงการสร้างเขื่อนกั้นน้ำขึ้นน้ำลง ทำให้ชาวบ้านโล่งใจที่รอดพ้นจากน้ำท่วม สามารถรื้อกำแพงอิฐและวางแผนซ่อมแซมบ้านได้ - Vietnam.vn",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1vNGw3eUROaXJHYzFkRFJ4TFMzS3ZBaTloc1ZkWmdQdnNjREROQ0FQekV4MXRpS2U4THNHZHdQQUJJZEFMbllINFEyazJPWGZsXzBIanVKdGRNNGpORHBJ?oc=5",
-      "published_at": "2026-12-04 18:21",
-      "age_hours": 15.0,
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS2dCel9XOWpaTVNGMDdTMUdSdU9KY2c0VHlfM1gzWlNkNGZmR3ZOcXVrcVRySGhNVTJUcVUzc1BwejlocVB5Y2ZPSG53UVRpS3VvWVBsZ25fQi0yLUhxWWtYbzFkUS1WajFlZ0lmY09CV2RjdFVfV0tpSDRfQlFLMm1IUUpvT2xWcDBkc2JEQ3N5dC1BU19xQjVTV2EyZmIwUmpRejR5c3E?oc=5",
+      "published_at": "2026-12-05 12:43",
+      "age_hours": 7.3,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
     {
-      "title": "แจกเงิน 9,000 กับ 5,000 วันนี้โอนอีก เยียวยาน้ำท่วม 1.4 หมื่นล้าน - bangkokbiznews",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53amZ1VHlXNGxwMEQ5RkxnR0xPNThZNlRzc2RYTTkzNGlQZkU2d09jS1pZSkwwa3h6eGJsSndHVnJ2OUJZSFVGeFY0dnRac1hmajAxaGdyWXU4NzBpTlhNS20yUTlMQQ?oc=5",
-      "published_at": "2026-12-04 13:18",
-      "age_hours": 20.0,
-      "urgency": "recovery",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "เหยื่อ “น้ำท่วมใหญ่เนปาล” พุ่ง 5.3 พันราย หลังยืนยัน 4 พันคนสูญหายเสียชีวิตแล้ว - ข่าวสด",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9UbFVodDdqM2NKdElFdDlIV1RoRjVXa2pkOTk2LTUtMTdHYTRZQlFvUVNBWXdoLTRiWm9hSHJBVHdQTElEVTMxTEU3RXI3MXQ4M1RhX1h3UEp2VVVIR2MyVGpVa0l4SjFCUjkzeVBR?oc=5",
-      "published_at": "2026-12-04 07:30",
-      "age_hours": 25.8,
-      "urgency": "critical",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "'เอลนีโญ' จ่อลากยาวถึงมีนาคม 2027 จับตาภัยแล้ง-น้ำท่วม-ร้อนสุดขั้ว - จส. 100",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mTnFlbUFQVHFqWjhHSDRaWWJPT3BlUDNPTFlKVG5ncWFzODVwMTVWOGY0el9fTWFBRkdFSWoxTkJpblZCRHN1V242QjR2dVgxSFJIQjBkWENrUQ?oc=5",
-      "published_at": "2026-12-04 15:06",
-      "age_hours": 18.2,
+      "title": "ล่าหมอคางดำเขื่อนลำปาว สกัดไม่ให้ลุกลาม ยอดพบสะสมพุ่ง 732 ตัว",
+      "source": "มติชนออนไลน์",
+      "url": "https://www.matichon.co.th/region/news_6004012",
+      "published_at": "2026-12-05 16:37",
+      "age_hours": 3.4,
       "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "พัทลุงขึ้นธงแดงฝายคลองท่าเชียด เตือนน้ำวิกฤต ปภ.แจ้ง 4 อำเภอเฝ้าระวังน้ำท่วม - banmuang.co.th",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDOFVHOTJVUG1nWHl2bUdUMXBuY19qQ2NJOUNlaVNDRXVRWE9yVUVBcGhsb3M5dy1GWGJmZnJIbDdTUzUzeDlDSkYzU1ZzNVQyRkw3NjNITW8?oc=5",
-      "published_at": "2026-12-04 20:27",
-      "age_hours": 12.9,
-      "urgency": "critical",
-      "province": "พัทลุง"
-    },
-    {
-      "title": "ประกันภัยพิบัติฯ ตั้งศูนย์รับเคลมน้ำท่วม 4 อำเภอนครศรีธรรมราช - วารสารการเงินธนาคาร",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9IZjhCWnljOWVyOE9ST3lyS3BhdWZwQTQwRXphRFF4N1RBWVgxdThROHJKT25LQW1sSG0zSjZlZTMtdnNBR3pGRkRGLXRCdnJpOEw4eA?oc=5",
-      "published_at": "2026-12-04 09:55",
-      "age_hours": 23.4,
-      "urgency": "warning",
-      "province": "นครศรีธรรมราช"
-    },
-    {
-      "title": "ปภ. โอนอีก 7 จังหวัด รวมกว่า 10 ล้านบาท วันนี้ เยียวยาผู้ประสบอุทกภัยปี 2569 - จส. 100",
-      "source": "\"อุทกภัย\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aNkhVUG1qc2twN3ZYcFVGTGdhLVpqbm9FWUgxUVVtNk9yQ05RbVQ2QW9HeFA2VGt4WmxkSjFHRDllZkJreWRZN19zTFdnX1p1U0FHbml2dVZTQQ?oc=5",
-      "published_at": "2026-12-04 12:10",
-      "age_hours": 21.1,
-      "urgency": "recovery",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "มูลนิธิอุบลรัตน์ฯ ชวนชม “แสงทิพย์แห่งรักใต้ร่มพระบารมี” คอนเสิร์ตการกุศลรายได้เพื่อช่วยเหลือโรงเรียนประสบอุทกภัย - แนวหน้า",
-      "source": "\"อุทกภัย\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40a0JCbXhWbXgyQ1V4LWhrdEwwZHFzSjNzV2RTYzZxMzNOZDBqTUo2dlZJTkxHc29zblhGS3JpMDdWNEZWRU5faXFQUllwV3c?oc=5",
-      "published_at": "2026-12-04 16:51",
-      "age_hours": 16.4,
-      "urgency": "recovery",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "WMO คาดซูเปอร์เอลนีโญจะคงอยู่ต่อไปจนถึงปีหน้า เตือนรับมือคลื่นความร้อนรุนแรง-อุทกภัย-ภัยแล้งทั่วโลก - ช่อง3",
-      "source": "\"อุทกภัย\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE14dW1ic0JlbmdoWElHclF3ZFlieUpzeWJKT1RwSDg3SDRDTXY1WjdabE9nUDJDbFUtcGM0dUNMd0hSdUs4V1JVajFNeDJoQXJ0WUFDeHlWcmI1YUJ0R1dmd1BaVQ?oc=5",
-      "published_at": "2026-12-04 11:53",
-      "age_hours": 21.4,
-      "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
+      "province": "กาฬสินธุ์"
     }
   ]
 }
