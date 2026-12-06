@@ -1,43 +1,30 @@
 {
-  "date": "2026-12-06",
-  "article_count": 14,
-  "updated_at": "2026-12-06 12:57:20",
+  "date": "2026-12-07",
+  "article_count": 10,
+  "updated_at": "2026-12-06 21:39:07",
   "method": "tfidf",
   "note": "คำในข้อมูลนี้ผ่านการคัดกรองด้วย TF-IDF และเพิ่มน้ำหนักคำกลุ่มเฝ้าระวังน้ำท่วม",
   "word_categories": {
-    "ฝนตกหนัก": "monitoring",
-    "ครัวเรือน": "general",
-    "นราธิวาส": "general",
-    "จังหวัดภาคใต้": "general"
+    "ไทยรัฐนิวส์โชว์": "general",
+    "ครัวเรือน": "general"
   },
   "word_freq": {
     "th": {
-      "ฝนตกหนัก": 4,
-      "ครัวเรือน": 3,
-      "นราธิวาส": 2,
-      "จังหวัดภาคใต้": 3
+      "ไทยรัฐนิวส์โชว์": 4,
+      "ครัวเรือน": 3
     },
-    "en": {
-      "topnews": 3
-    },
+    "en": {},
     "combined": {
-      "ฝนตกหนัก": 100,
-      "ครัวเรือน": 75,
-      "นราธิวาส": 50,
-      "จังหวัดภาคใต้": 75,
-      "topnews": 60
+      "ไทยรัฐนิวส์โชว์": 100,
+      "ครัวเรือน": 75
     }
   },
   "tfidf_scores": {
     "th": {
-      "ฝนตกหนัก": 3.7406,
-      "ครัวเรือน": 1.1742,
-      "นราธิวาส": 1.0873,
-      "จังหวัดภาคใต้": 0.8118
+      "ไทยรัฐนิวส์โชว์": 1.1496,
+      "ครัวเรือน": 1.0347
     },
-    "en": {
-      "topnews": 5.2189
-    }
+    "en": {}
   },
   "articles_preview": [
     {
@@ -45,25 +32,25 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3NEw5eTUxNjNkN2hsLTRIZDJVSUR3alI0QWxrak1FTUxWdUxOZnduUmMtZVBBNTEzNzBZWUh1MnNGcTNjNTY5RlBXcHFVOUNNVWg1VC13TXp3b3I1QlhpaEowd2s?oc=5",
       "published_at": "2026-12-06 10:23",
-      "age_hours": 9.6,
+      "age_hours": 18.3,
       "urgency": "critical",
       "province": "นราธิวาส"
+    },
+    {
+      "title": "พายุถล่ม-น้ำท่วม ซ้ำเติมค่ายผู้ลี้ภัยกาซา | เข้มข่าวค่ำ | 6 ธ.ค.69 - pptvhd36",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnQVRQTHNOUTQwZTlYY0JCQzV0dWYxODE1OExTaDVFNXR6RVRORl9jamFmNVJSQ3V3U0tkNjAyN3BTTkl6U0ZQYkFWYzhHaHNIcGpGaA?oc=5",
+      "published_at": "2026-12-06 21:30",
+      "age_hours": 7.2,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
     },
     {
       "title": "ชาวบางโตนดร่วมประชาคม ดันโครงการแก้ท่วมซ้ำซาก เสนอสร้างประตูน้ำ-สถานีสูบน้ำ ป้องกันตลิ่งพัง 890 เมตร - ผู้จัดการออนไลน์",
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hTVp4VTlYZ2F2cXNaYXVTSVRJSllNN3VNNEgwUjRlbHFLYWRNMHZvVmlHTlg5ZzBWX0lKS0JxZFVwUWJBM3NCXzR5aENoZWpIU2dSRktuMmR4T2NO?oc=5",
       "published_at": "2026-12-06 18:52",
-      "age_hours": 1.1,
-      "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "“พาณิชย์” ผนึก OR เปิดพื้นที่ปันสุข 20 จังหวัด ฟื้นรายได้ SME หลังน้ำท่วม คาดสะพัด 3 ล้าน - LINE TODAY",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41dzRnQ1JCTFFia2RsMlpRdldWc3FoYzNmRS05RzV0QjIwZFB1bjRCcmh6NFRvYWEwY0UtN1BwcFJHaFBWQ2dGak0tMDQ5dEplNVNXVkx3?oc=5",
-      "published_at": "2026-12-05 19:47",
-      "age_hours": 24.2,
+      "age_hours": 9.8,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
@@ -72,25 +59,16 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlY01XR3VxLVBLWGs4TEJhanFpZjJoTG9fc2F0d0E3enRwYkhfaWxfV0pkVEdWRXdiYUlsVHpEWmxwR2ZaV29kQWs0UQ?oc=5",
       "published_at": "2026-12-06 09:59",
-      "age_hours": 10.0,
+      "age_hours": 18.7,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "ภาคใต้อ่วมหนัก! นราธิวาส-สงขลา ฝนซัดทั้งคืน พัทลุงน้ำป่าทะลักท่วม - อมรินทร์ทีวี ช่อง 34",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNS2NPTVFlY3hJOGl5cm5MQlA0V1RoU1JwWTFTU2F3VEVocWt1YnhFeFR6SW03eHJyMEZGNlgtdWk2N2Z5ckhYU0pRdDRuMDlKYjhBSmFVVm4zaEl4dlJKS1hyQld2X1FuQm5QY2tEdGtyMGNvZ2RCbXpROEVfdEpsZG83eVlYQ3VleFI4TEZub3o4WVJvZUpET1hYR1hwb21IUjFyd3dVWHRaZmtEOHBSRFVaY0lxRkZaUUlnNUd4NHRIaXU4S20wV1JJamJ5TkZpSFExLThUQUgtUQ?oc=5",
-      "published_at": "2026-12-05 20:12",
-      "age_hours": 23.8,
-      "urgency": "critical",
-      "province": "สงขลา"
     },
     {
       "title": "โปรตุเกสอ่วม! น้ำป่าทะลักท่วมเกาะเซามิเกล รถยนต์ถูกพัดกองขวางถนน - แนวหน้า",
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IcHEwV29tZG9wSm1ISjRWQzlBa285YzhzRkh5emhkWnVzQzA4N0pNNkhYNTdyU1lEZG03b3BSSUkzdHdDbjZ1MkxtbFZNWUpDeVh2QWtzQQ?oc=5",
       "published_at": "2026-12-06 11:30",
-      "age_hours": 8.5,
+      "age_hours": 17.1,
       "urgency": "critical",
       "province": "ภาพรวมประเทศ"
     },
@@ -99,7 +77,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1tYU5qV2djd01IVHV1NzN1Y3N3aTNfSHNvZUJHeVdsN2wzNEw4RG1hS1VPX1hyZkp6NWpCdVRsdjBtMW5jdm1LT3VxS3BycDA?oc=5",
       "published_at": "2026-12-06 18:46",
-      "age_hours": 1.2,
+      "age_hours": 9.9,
       "urgency": "recovery",
       "province": "สงขลา"
     },
@@ -108,7 +86,25 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB0QUdZc0kzbmZ5MTVtZjdwUnBWTUMxdWhIOU9PckIwQzM1RVhnMDFIelFSNVFHeldCYlFkWXdjdzB5eEdWdHJQMDhxMkVHVF9vT0Z0M0xkNA?oc=5",
       "published_at": "2026-12-06 11:32",
-      "age_hours": 8.4,
+      "age_hours": 17.1,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "'เนปาล' ยืนยัน 'ผู้สูญหาย' ในมหาอุทกภัย 4,000 คน เสียชีวิตแล้ว รวมต่างชาติ 623 ราย - bangkokbiznews",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZYTdlZUtLbGZhZTRtTFZrZ1VZSVI2VmFLR1NaNkJPUm5zazNBRGRzaHdQYV9DZ3BfYzVuUDNpYnpDb0JVbGZ6YmVVSTl4WWRmSnZ0eG5NRUZxd0lZWTZiUjZxYWYxelk?oc=5",
+      "published_at": "2026-12-06 15:53",
+      "age_hours": 12.8,
+      "urgency": "critical",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "หนุ่มหลอนฆ่าตายายป่วยติดเตียง พบหลอนกัญชา-น้ำท่วม ยาฆ่าเห็บผสมยาแก้ปวด | 6 ธ.ค. 69 | ไทยรัฐนิวส์โชว์ - thairath.co.th",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBwbzdXVTNGUmhvOFdKYW1qbldmRldQTGRpaEVqTnp5aUNZRThRb1JJRzJEaDJPSXgtcDBmTUwtMVlGSS1PelRVYjMzMm42RFptQjhfZjVGUlIyS2RTbm1ScTY0V183UXYtQ3dJUjJ5cFVOZw?oc=5",
+      "published_at": "2026-12-06 21:21",
+      "age_hours": 7.3,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
@@ -117,54 +113,9 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE14SzZCb2dRXzM4RldPZEJxX1lQNXpaQ0lpQ0R5cGR0UGZySm9WaTBNVElpV1FrUkIwOVkzYVdPWGhNVEhwVUo4Rlhaaw?oc=5",
       "published_at": "2026-12-06 09:54",
-      "age_hours": 10.1,
+      "age_hours": 18.7,
       "urgency": "warning",
       "province": "นราธิวาส"
-    },
-    {
-      "title": "น้ำลดแต่ทุกข์ไม่จบ“เงินเยียวยาน้ำท่วม”ถึงมือประชาชนช้า - Thansettakij",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JaGstTFF2VjRfV2IxNV9oWm4tdDZGZXhyRFhuNVEtdWdqUFBKWGtUV3VBWWoxQWVkRUZiNkdiNzQzUHhzVE5qbXFPQUxweHBsazFyM2FMTkNDWHJ1YWM0SC1EMFlwYVliRlE?oc=5",
-      "published_at": "2026-12-05 19:41",
-      "age_hours": 24.3,
-      "urgency": "recovery",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "\"กรมอุตุฯ\" เผย ไทยตอนบนอากาศนาว เตือน 7 จังหวัดภาคใต้ ฝนตกหนักบางแห่ง ระวังน้ำท่วม-น้ำป่า กทม.มีฝนเล็กน้อย เผชิญฝุ่นละอองเริ่มมาก - topnews.co.th",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aYVJoOTV3dXQ1RFRkUjZvVWZUVXFfdHBSZ3oyb3R5VHAzdm9hTk9ndzJKOUdSdzg1M3pCV2hnaXZ0S2w5c3l6Z09vLWhhMVk?oc=5",
-      "published_at": "2026-12-06 08:54",
-      "age_hours": 11.0,
-      "urgency": "warning",
-      "province": "กรุงเทพฯ"
-    },
-    {
-      "title": "ดอกเบญจมาศในเมืองเว้รอดพ้นจากน้ำท่วม แต่ยังไม่รอดพ้นจากเจ้าตัวแสบเหล่านั้น - Vietnam.vn",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWlI1c1R5UzUwU2h2MEtaSkM0eXROZ09DSXd3QkNDX2Z0dkFocks1cF9uXzl4S3ZqTlBYQUxkMnNua29tQ0tIX0pHc2xROHpraDk1Sks0Zlo5V1VtYldNb0tkTEU2aXRfRk1tOEtmWndQclBTalVOMWR3VVl4LUtMZE1XbGpuQQ?oc=5",
-      "published_at": "2026-12-06 13:47",
-      "age_hours": 6.2,
-      "urgency": "critical",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "สตรีมเมอร์ Kick พายเรือฝ่าน้ำท่วมลอสแอนเจลิส ป่วนกู้ภัยกว่า 100 นาย ก่อนถูก ICE รวบฐานอยู่เกินวีซ่า - สำนักข่าวบริคอินโฟ",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9hdk83VFlXcnEyTkxDMlB4TDM1UDVHS1NGenBhV3A1azYwbEFOcUgzT1hfZDVabHMzdDFzTXJUR2p4dXh1aS1XNGVXQQ?oc=5",
-      "published_at": "2026-12-06 08:13",
-      "age_hours": 11.7,
-      "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "กรมน้ำระดม 46 เครื่องสูบน้ำ รับมือ 7 จังหวัดภาคใต้ ฝนตกหนักเสี่ยงน้ำท่วมฉับพลัน - Matichon Online",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iMm5mMWxlcERCNk9ZRWIzclg0dFRPWWpyc3pQM2ZQUGxqZ0EwazQwY1dvTnhQVGdjQjdPdk4xV2R2OVFiYTJ2b0pEQWp3ZDVocnYwYXAtaUg?oc=5",
-      "published_at": "2026-12-05 16:06",
-      "age_hours": 27.8,
-      "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
     }
   ]
 }
