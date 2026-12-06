@@ -1,45 +1,25 @@
 {
   "date": "2026-12-06",
-  "count": 17,
+  "count": 20,
   "articles": [
     {
-      "title": "ผู้ว่าฯ นราธิวาส มอบหมาย ปภ. และนายอำเภอบาเจาะ ลงพื้นที่กลางดึก เร่งเปิดทางระบายน้ำ ลดน้ำท่วมขังถนนสาย 42 - LINE TODAY",
-      "title_clean": "ผู้ว่าฯ นราธิวาส มอบหมาย ปภ และนายอำเภอบาเจาะ ลงพื้นที่กลางดึก เร่งเปิดทางระบายน้ำ ลดน้ำท่วมขังถนนสาย",
-      "text_clean": "ผู้ว่าฯ นราธิวาส มอบหมาย ปภ และนายอำเภอบาเจาะ ลงพื้นที่กลางดึก เร่งเปิดทางระบายน้ำ ลดน้ำท่วมขังถนนสาย",
+      "title": "“พาณิชย์” ผนึก OR เปิดพื้นที่ปันสุข 20 จังหวัด ฟื้นรายได้ SME หลังน้ำท่วม คาดสะพัด 3 ล้าน - LINE TODAY",
+      "title_clean": "พาณิชย์ ผนึก OR เปิดพื้นที่ปันสุข จังหวัด ฟื้นรายได้ SME หลังน้ำท่วม คาดสะพัด ล้าน",
+      "text_clean": "พาณิชย์ ผนึก OR เปิดพื้นที่ปันสุข จังหวัด ฟื้นรายได้ SME หลังน้ำท่วม คาดสะพัด ล้าน",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11QXJfODhsSG9uOXM2OWJQR0dLT1Y2ZURERDRPWXo5WlFCZ2tBbUZELU5kb2JmOHY0aUxjSkJKWlFPa19mNmJkdUE2WkxrSkdFdFVLWk93?oc=5",
-      "published_at": "2026-12-05 03:40",
-      "age_hours": 25.1,
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41dzRnQ1JCTFFia2RsMlpRdldWc3FoYzNmRS05RzV0QjIwZFB1bjRCcmh6NFRvYWEwY0UtN1BwcFJHaFBWQ2dGak0tMDQ5dEplNVNXVkx3?oc=5",
+      "published_at": "2026-12-05 19:47",
+      "age_hours": 14.2,
       "date": "2026-12-06"
     },
     {
-      "title": "เมืองนราฯอ่วม! ฝนตกหนัก-น้ำทะเลหนุน น้ำทะลักท่วมบ้านบือราแง-ชูโว | 5 ธ.ค. 69 | ไทยรัฐนิวส์โชว์ - thairath.co.th",
-      "title_clean": "เมืองนราฯอ่วม ฝนตกหนัก น้ำทะเลหนุน น้ำทะลักท่วมบ้านบือราแง ชูโว ธ ค ไทยรัฐนิวส์โชว์ co th",
-      "text_clean": "เมืองนราฯอ่วม ฝนตกหนัก น้ำทะเลหนุน น้ำทะลักท่วมบ้านบือราแง ชูโว ธ ค ไทยรัฐนิวส์โชว์ co th เมืองนราฯอ่วม ฝนตกหนัก น้ำทะเลหนุน น้ำทะลักท่วมบ้านบือราแง ชูโว ธ ค ไทยรัฐนิวส์โชว์",
+      "title": "ภาคใต้ ฝนตกหนัก เฝ้าระวังน้ำท่วมซ้ำ - www.ch7.com",
+      "title_clean": "ภาคใต้ ฝนตกหนัก เฝ้าระวังน้ำท่วมซ้ำ ch com",
+      "text_clean": "ภาคใต้ ฝนตกหนัก เฝ้าระวังน้ำท่วมซ้ำ ch com ภาคใต้ ฝนตกหนัก เฝ้าระวังน้ำท่วมซ้ำ www ch com",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBteTFtQW92V3VXeU85RF9VZTBQSUJScF9QbEFrV3JnNFp6aGk5c1E1ZVpNaU5RZWh6QXRvemNEVGNnQ1NNTWdvWmdTR1R2VjdNcHhLUE1IRjVTa3Y3RWFjMDlZZl8?oc=5",
-      "published_at": "2026-12-05 20:19",
-      "age_hours": 8.4,
-      "date": "2026-12-06"
-    },
-    {
-      "title": "พายุถล่ม “กาซา” ทำฝนตกหนัก-น้ำท่วม ซ้ำเติมผู้พลัดถิ่นนับหมื่นคน - TNN Thailand",
-      "title_clean": "พายุถล่ม กาซา ทำฝนตกหนัก น้ำท่วม ซ้ำเติมผู้พลัดถิ่นนับหมื่นคน TNN Thailand",
-      "text_clean": "พายุถล่ม กาซา ทำฝนตกหนัก น้ำท่วม ซ้ำเติมผู้พลัดถิ่นนับหมื่นคน TNN Thailand",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE91WDBZX184QlJ4Z2xxOVc1UDZEM214Z3Uyclc5aHgzM181OS1xZ0xUaGNvN1FxZGh4bG44bXZyT19Bd2hzanZhRlYteG9jUVY5UlNV?oc=5",
-      "published_at": "2026-12-05 11:13",
-      "age_hours": 17.5,
-      "date": "2026-12-06"
-    },
-    {
-      "title": "พื้นที่ลุ่ม อ.ปากพะยูน บ้านเรือนกว่า 100 หลังคา น้ำท่วมขัง - ช่อง 7",
-      "title_clean": "พื้นที่ลุ่ม อ ปากพะยูน บ้านเรือนกว่า หลังคา น้ำท่วมขัง ช่อง",
-      "text_clean": "พื้นที่ลุ่ม อ ปากพะยูน บ้านเรือนกว่า หลังคา น้ำท่วมขัง ช่อง",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5OV3VodnRCM0FjcW1ieVdmR3FzMUc2elBueUtaODZTcG1vcG1ieDVfUmlwUDMtLTZ3Q2lEdTI2eEtxZTVyajdoeTNmOA?oc=5",
-      "published_at": "2026-12-05 15:35",
-      "age_hours": 13.2,
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1mRkdnZEhGc1NDLUFHQlNrRklPRm1uMFlwSzJBSk1VdExScXBoZEZPdjlEZ0lEWnJ1UkRrQ3dlZDRXcEZNeVE?oc=5",
+      "published_at": "2026-12-06 09:58",
+      "age_hours": 0.0,
       "date": "2026-12-06"
     },
     {
@@ -49,7 +29,17 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNS2NPTVFlY3hJOGl5cm5MQlA0V1RoU1JwWTFTU2F3VEVocWt1YnhFeFR6SW03eHJyMEZGNlgtdWk2N2Z5ckhYU0pRdDRuMDlKYjhBSmFVVm4zaEl4dlJKS1hyQld2X1FuQm5QY2tEdGtyMGNvZ2RCbXpROEVfdEpsZG83eVlYQ3VleFI4TEZub3o4WVJvZUpET1hYR1hwb21IUjFyd3dVWHRaZmtEOHBSRFVaY0lxRkZaUUlnNUd4NHRIaXU4S20wV1JJamJ5TkZpSFExLThUQUgtUQ?oc=5",
       "published_at": "2026-12-05 20:12",
-      "age_hours": 8.6,
+      "age_hours": 13.8,
+      "date": "2026-12-06"
+    },
+    {
+      "title": "พายุถล่ม “กาซา” ทำฝนตกหนัก-น้ำท่วม ซ้ำเติมผู้พลัดถิ่นนับหมื่นคน - TrueID",
+      "title_clean": "พายุถล่ม กาซา ทำฝนตกหนัก น้ำท่วม ซ้ำเติมผู้พลัดถิ่นนับหมื่นคน TrueID",
+      "text_clean": "พายุถล่ม กาซา ทำฝนตกหนัก น้ำท่วม ซ้ำเติมผู้พลัดถิ่นนับหมื่นคน TrueID",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52SmQxMDVycTNCUnFQbDREUXVGaS1JUUNxcXNxMUlLWVp6YnN1T1ZlcGNWTTR4eVRkT0RKS3B0SEZxcVgtTk5rSlAzQkRaSnpqa2J5NHZ3?oc=5",
+      "published_at": "2026-12-05 11:00",
+      "age_hours": 23.0,
       "date": "2026-12-06"
     },
     {
@@ -59,37 +49,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45cDRJYkRHcTFUQnlqYzZoWXdNZTJobUZyaDkxZmNiSi1idXY4aEI2bXU1REl0V2txZVIwTlp1andGcWhhNnJnUzdITHdqWGJpVkREWUdCcDJpWHVNX0VWR2NwZzlpeUJ0c2ViUXcwOEM?oc=5",
       "published_at": "2026-12-05 12:22",
-      "age_hours": 16.4,
-      "date": "2026-12-06"
-    },
-    {
-      "title": "“พาณิชย์” ผนึก OR เปิดพื้นที่ปันสุข 20 จังหวัด ฟื้นรายได้ SME หลังน้ำท่วม คาดสะพัด 3 ล้าน - LINE TODAY",
-      "title_clean": "พาณิชย์ ผนึก OR เปิดพื้นที่ปันสุข จังหวัด ฟื้นรายได้ SME หลังน้ำท่วม คาดสะพัด ล้าน",
-      "text_clean": "พาณิชย์ ผนึก OR เปิดพื้นที่ปันสุข จังหวัด ฟื้นรายได้ SME หลังน้ำท่วม คาดสะพัด ล้าน",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41dzRnQ1JCTFFia2RsMlpRdldWc3FoYzNmRS05RzV0QjIwZFB1bjRCcmh6NFRvYWEwY0UtN1BwcFJHaFBWQ2dGak0tMDQ5dEplNVNXVkx3?oc=5",
-      "published_at": "2026-12-05 19:47",
-      "age_hours": 9.0,
-      "date": "2026-12-06"
-    },
-    {
-      "title": "น้ำท่วม ทำฝีแตก ขยะพิษฝังเต็มชาติ จี้ \"รบ.\"ปราบขั้นเด็ดขาด เร่งปิดช่องโหว่ แก้กม. - www.topnews.co.th",
-      "title_clean": "น้ำท่วม ทำฝีแตก ขยะพิษฝังเต็มชาติ จี้ รบ ปราบขั้นเด็ดขาด เร่งปิดช่องโหว่ แก้กม topnews co th",
-      "text_clean": "น้ำท่วม ทำฝีแตก ขยะพิษฝังเต็มชาติ จี้ รบ ปราบขั้นเด็ดขาด เร่งปิดช่องโหว่ แก้กม topnews co th น้ำท่วม ทำฝีแตก ขยะพิษฝังเต็มชาติ จี้ รบ ปราบขั้นเด็ดขาด เร่งปิดช่องโหว่ แก้กม www topnews co th",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hLWNBMy04ZnBYTWpRTkw3UDJLNnE3eGVCaHM5cENHMlNNcDkxbFQ5VHEyTXFaTXZkOS1KTjVYVmhxV1I4WmRZQm9SRE03aXVucWlXS1pB?oc=5",
-      "published_at": "2026-12-05 19:31",
-      "age_hours": 9.2,
-      "date": "2026-12-06"
-    },
-    {
-      "title": "นราธิวาสน้ำท่วม บาเจาะอ่วม 345 ครัวเรือน เตือนคลองตันหยงมัสล้นตลิ่ง - bangkokbiznews",
-      "title_clean": "นราธิวาสน้ำท่วม บาเจาะอ่วม ครัวเรือน เตือนคลองตันหยงมัสล้นตลิ่ง bangkokbiznews",
-      "text_clean": "นราธิวาสน้ำท่วม บาเจาะอ่วม ครัวเรือน เตือนคลองตันหยงมัสล้นตลิ่ง bangkokbiznews",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hR2hDYUFpOTl2SGc1d0JzX1dEUzYwQldFa0Z1akxEUEVEN29VTkViLWRqR2NJT2Z6VmFwT2NhakVuWWlxaDZneW8waWU0Ykc4RzZpZmx5R253VHJTakpfZDdSR1U1UQ?oc=5",
-      "published_at": "2026-12-05 09:02",
-      "age_hours": 19.7,
+      "age_hours": 21.6,
       "date": "2026-12-06"
     },
     {
@@ -99,37 +59,97 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1odFZ3RWR0Z010enVXczVPNnRRUzdVanJMU1NiNFlMYm9EZjBOWTAxSTVCOGNMTXpTZG1YZElldzNXWkR2TW1BcTM1dzc4YjNJR0gwaWtfNzlNOGU4U0hHag?oc=5",
       "published_at": "2026-12-05 14:30",
-      "age_hours": 14.2,
+      "age_hours": 19.5,
       "date": "2026-12-06"
     },
     {
-      "title": "[FULL EP.] ไทยรัฐนิวส์โชว์ | 5 ธ.ค. 69 | นราธิวาสอ่วมข้ามคืน! ฝนถล่มหนักน้ำทะลักท่วมบ้านบือราแง–ชูโว - thairath.co.th",
-      "title_clean": "FULL EP ไทยรัฐนิวส์โชว์ ธ ค นราธิวาสอ่วมข้ามคืน ฝนถล่มหนักน้ำทะลักท่วมบ้านบือราแง ชูโว co th",
-      "text_clean": "FULL EP ไทยรัฐนิวส์โชว์ ธ ค นราธิวาสอ่วมข้ามคืน ฝนถล่มหนักน้ำทะลักท่วมบ้านบือราแง ชูโว co th FULL EP ไทยรัฐนิวส์โชว์ ธ ค นราธิวาสอ่วมข้ามคืน ฝนถล่มหนักน้ำทะลักท่วมบ้านบือราแง ชูโว",
+      "title": "\"กรมอุตุฯ\" เผย ไทยตอนบนอากาศนาว เตือน 7 จังหวัดภาคใต้ ฝนตกหนักบางแห่ง ระวังน้ำท่วม-น้ำป่า กทม.มีฝนเล็กน้อย เผชิญฝุ่นละอองเริ่มมาก - topnews.co.th",
+      "title_clean": "กรมอุตุฯ เผย ไทยตอนบนอากาศนาว เตือน จังหวัดภาคใต้ ฝนตกหนักบางแห่ง ระวังน้ำท่วม น้ำป่า กทม มีฝนเล็กน้อย เผชิญฝุ่นละอองเริ่มมาก co th",
+      "text_clean": "กรมอุตุฯ เผย ไทยตอนบนอากาศนาว เตือน จังหวัดภาคใต้ ฝนตกหนักบางแห่ง ระวังน้ำท่วม น้ำป่า กทม มีฝนเล็กน้อย เผชิญฝุ่นละอองเริ่มมาก co th กรมอุตุฯ เผย ไทยตอนบนอากาศนาว เตือน จังหวัดภาคใต้ ฝนตกหนักบางแห่ง ระวังน้ำท่วม น้ำป่า กทม มีฝนเล็กน้อย เผชิญฝุ่นละอองเริ่มมาก topnews co th",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5uOFR4azVnTEhWSTNFWWZ2R1A1T1FhUl91aU1GRnlnMVk2UjRaNTNpeVZkaWpfc1FHMWVVcGk2ai1Ma0pkeks4ZWhsb3NqN2l2VHpHZXdVcEhTS2RXTGs5MjZENmNDTUdSTU41ODhIbUdFQQ?oc=5",
-      "published_at": "2026-12-05 23:16",
-      "age_hours": 5.5,
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aYVJoOTV3dXQ1RFRkUjZvVWZUVXFfdHBSZ3oyb3R5VHAzdm9hTk9ndzJKOUdSdzg1M3pCV2hnaXZ0S2w5c3l6Z09vLWhhMVk?oc=5",
+      "published_at": "2026-12-06 08:54",
+      "age_hours": 1.1,
       "date": "2026-12-06"
     },
     {
-      "title": "กรมน้ำระดม 46 เครื่องสูบน้ำ รับมือ 7 จังหวัดภาคใต้ ฝนตกหนักเสี่ยงน้ำท่วมฉับพลัน - Matichon Online",
-      "title_clean": "กรมน้ำระดม เครื่องสูบน้ำ รับมือ จังหวัดภาคใต้ ฝนตกหนักเสี่ยงน้ำท่วมฉับพลัน Matichon Online",
-      "text_clean": "กรมน้ำระดม เครื่องสูบน้ำ รับมือ จังหวัดภาคใต้ ฝนตกหนักเสี่ยงน้ำท่วมฉับพลัน Matichon Online",
+      "title": "กรมน้ำระดม 46 เครื่องสูบน้ำ รับมือ 7 จังหวัดภาคใต้ ฝนตกหนักเสี่ยงน้ำท่วมฉับพลัน - มติชนออนไลน์",
+      "title_clean": "กรมน้ำระดม เครื่องสูบน้ำ รับมือ จังหวัดภาคใต้ ฝนตกหนักเสี่ยงน้ำท่วมฉับพลัน มติชนออนไลน์",
+      "text_clean": "กรมน้ำระดม เครื่องสูบน้ำ รับมือ จังหวัดภาคใต้ ฝนตกหนักเสี่ยงน้ำท่วมฉับพลัน มติชนออนไลน์",
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iMm5mMWxlcERCNk9ZRWIzclg0dFRPWWpyc3pQM2ZQUGxqZ0EwazQwY1dvTnhQVGdjQjdPdk4xV2R2OVFiYTJ2b0pEQWp3ZDVocnYwYXAtaUg?oc=5",
       "published_at": "2026-12-05 16:06",
-      "age_hours": 12.7,
+      "age_hours": 17.9,
       "date": "2026-12-06"
     },
     {
-      "title": "คืนแสงสว่างให้น้อง! อาชีวะอาสากว่า 30 ชีวิต ฟื้นฟูระบบไฟฟ้าโรงเรียนหลังเผชิญน้ำท่วม - www.topnews.co.th",
-      "title_clean": "คืนแสงสว่างให้น้อง อาชีวะอาสากว่า ชีวิต ฟื้นฟูระบบไฟฟ้าโรงเรียนหลังเผชิญน้ำท่วม topnews co th",
-      "text_clean": "คืนแสงสว่างให้น้อง อาชีวะอาสากว่า ชีวิต ฟื้นฟูระบบไฟฟ้าโรงเรียนหลังเผชิญน้ำท่วม topnews co th คืนแสงสว่างให้น้อง อาชีวะอาสากว่า ชีวิต ฟื้นฟูระบบไฟฟ้าโรงเรียนหลังเผชิญน้ำท่วม www topnews co th",
+      "title": "น้ำไหลท่วมบ้านเรือนประชาชน เสียหาย 151 ครัวเรือน จ.นราธิวาส - ช่อง 7",
+      "title_clean": "น้ำไหลท่วมบ้านเรือนประชาชน เสียหาย ครัวเรือน จ นราธิวาส ช่อง",
+      "text_clean": "น้ำไหลท่วมบ้านเรือนประชาชน เสียหาย ครัวเรือน จ นราธิวาส ช่อง",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE03S09Ud3kyVEMxQVp6WEVzSFJqZWo2Tm5OdmdCeW9vNmplTi12YVUtbkU1WnZBbmFYUGpOMjk2YThpa0cxUkhseW81OVlVa3c?oc=5",
-      "published_at": "2026-12-05 16:37",
-      "age_hours": 12.1,
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE14SzZCb2dRXzM4RldPZEJxX1lQNXpaQ0lpQ0R5cGR0UGZySm9WaTBNVElpV1FrUkIwOVkzYVdPWGhNVEhwVUo4Rlhaaw?oc=5",
+      "published_at": "2026-12-06 09:52",
+      "age_hours": 0.1,
+      "date": "2026-12-06"
+    },
+    {
+      "title": "น้ำท่วม ทำฝีแตก ขยะพิษฝังเต็มชาติ จี้ \"รบ.\"ปราบขั้นเด็ดขาด เร่งปิดช่องโหว่ แก้กม. - www.topnews.co.th",
+      "title_clean": "น้ำท่วม ทำฝีแตก ขยะพิษฝังเต็มชาติ จี้ รบ ปราบขั้นเด็ดขาด เร่งปิดช่องโหว่ แก้กม topnews co th",
+      "text_clean": "น้ำท่วม ทำฝีแตก ขยะพิษฝังเต็มชาติ จี้ รบ ปราบขั้นเด็ดขาด เร่งปิดช่องโหว่ แก้กม topnews co th น้ำท่วม ทำฝีแตก ขยะพิษฝังเต็มชาติ จี้ รบ ปราบขั้นเด็ดขาด เร่งปิดช่องโหว่ แก้กม www topnews co th",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hLWNBMy04ZnBYTWpRTkw3UDJLNnE3eGVCaHM5cENHMlNNcDkxbFQ5VHEyTXFaTXZkOS1KTjVYVmhxV1I4WmRZQm9SRE03aXVucWlXS1pB?oc=5",
+      "published_at": "2026-12-05 19:31",
+      "age_hours": 14.5,
+      "date": "2026-12-06"
+    },
+    {
+      "title": "เมืองนราฯอ่วม! ฝนตกหนัก-น้ำทะเลหนุน น้ำทะลักท่วมบ้านบือราแง-ชูโว | 5 ธ.ค. 69 | ไทยรัฐนิวส์โชว์ - thairath.co.th",
+      "title_clean": "เมืองนราฯอ่วม ฝนตกหนัก น้ำทะเลหนุน น้ำทะลักท่วมบ้านบือราแง ชูโว ธ ค ไทยรัฐนิวส์โชว์ co th",
+      "text_clean": "เมืองนราฯอ่วม ฝนตกหนัก น้ำทะเลหนุน น้ำทะลักท่วมบ้านบือราแง ชูโว ธ ค ไทยรัฐนิวส์โชว์ co th เมืองนราฯอ่วม ฝนตกหนัก น้ำทะเลหนุน น้ำทะลักท่วมบ้านบือราแง ชูโว ธ ค ไทยรัฐนิวส์โชว์",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaVhFSWRPMXVfbVprUGxIMTdaQUhUTFlSOGFNNS1xSnZpU2VyM0Y5bEk3cVdNTU5pVFBzX3dOR2IxZEE2ZkxxaXdWZnVMa3pjTG9nc3JMcTByZ0IxOHFZWXZtWkdqblNsN2hnWUJjSl9yYk94R2tmU04tMnJpZ2JFdG9xLVRaM1Np?oc=5",
+      "published_at": "2026-12-05 20:12",
+      "age_hours": 13.8,
+      "date": "2026-12-06"
+    },
+    {
+      "title": "พื้นที่ลุ่ม อ.ปากพะยูน บ้านเรือนกว่า 100 หลังคา น้ำท่วมขัง - ช่อง 7",
+      "title_clean": "พื้นที่ลุ่ม อ ปากพะยูน บ้านเรือนกว่า หลังคา น้ำท่วมขัง ช่อง",
+      "text_clean": "พื้นที่ลุ่ม อ ปากพะยูน บ้านเรือนกว่า หลังคา น้ำท่วมขัง ช่อง",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5OV3VodnRCM0FjcW1ieVdmR3FzMUc2elBueUtaODZTcG1vcG1ieDVfUmlwUDMtLTZ3Q2lEdTI2eEtxZTVyajdoeTNmOA?oc=5",
+      "published_at": "2026-12-05 15:35",
+      "age_hours": 18.4,
+      "date": "2026-12-06"
+    },
+    {
+      "title": "นราธิวาสน้ำท่วม บาเจาะอ่วม 345 ครัวเรือน เตือนคลองตันหยงมัสล้นตลิ่ง - bangkokbiznews",
+      "title_clean": "นราธิวาสน้ำท่วม บาเจาะอ่วม ครัวเรือน เตือนคลองตันหยงมัสล้นตลิ่ง bangkokbiznews",
+      "text_clean": "นราธิวาสน้ำท่วม บาเจาะอ่วม ครัวเรือน เตือนคลองตันหยงมัสล้นตลิ่ง bangkokbiznews",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hR2hDYUFpOTl2SGc1d0JzX1dEUzYwQldFa0Z1akxEUEVEN29VTkViLWRqR2NJT2Z6VmFwT2NhakVuWWlxaDZneW8waWU0Ykc4RzZpZmx5R253VHJTakpfZDdSR1U1UQ?oc=5",
+      "published_at": "2026-12-05 09:02",
+      "age_hours": 25.0,
+      "date": "2026-12-06"
+    },
+    {
+      "title": "สตรีมเมอร์ Kick พายเรือฝ่าน้ำท่วมลอสแอนเจลิส ป่วนกู้ภัยกว่า 100 นาย ก่อนถูก ICE รวบฐานอยู่เกินวีซ่า - สำนักข่าวบริคอินโฟ",
+      "title_clean": "สตรีมเมอร์ Kick พายเรือฝ่าน้ำท่วมลอสแอนเจลิส ป่วนกู้ภัยกว่า นาย ก่อนถูก ICE รวบฐานอยู่เกินวีซ่า สำนักข่าวบริคอินโฟ",
+      "text_clean": "สตรีมเมอร์ Kick พายเรือฝ่าน้ำท่วมลอสแอนเจลิส ป่วนกู้ภัยกว่า นาย ก่อนถูก ICE รวบฐานอยู่เกินวีซ่า สำนักข่าวบริคอินโฟ",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9hdk83VFlXcnEyTkxDMlB4TDM1UDVHS1NGenBhV3A1azYwbEFOcUgzT1hfZDVabHMzdDFzTXJUR2p4dXh1aS1XNGVXQQ?oc=5",
+      "published_at": "2026-12-06 08:05",
+      "age_hours": 1.9,
+      "date": "2026-12-06"
+    },
+    {
+      "title": "ฝนถล่มกลางดึก น้ำทะเลหนุนท่วมเมือง จ.นราธิวาส - ช่อง 7",
+      "title_clean": "ฝนถล่มกลางดึก น้ำทะเลหนุนท่วมเมือง จ นราธิวาส ช่อง",
+      "text_clean": "ฝนถล่มกลางดึก น้ำทะเลหนุนท่วมเมือง จ นราธิวาส ช่อง",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE85OFlLWTNTclNvZGQ2WVY2M0tTUlQ4djRWWFRTbEd0ajFzYThGalJKQ1RhWkRWazByb1FINnRySFJFMkNzNUx1RWFOSQ?oc=5",
+      "published_at": "2026-12-05 16:53",
+      "age_hours": 17.1,
       "date": "2026-12-06"
     },
     {
@@ -139,17 +159,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwWUExeF9uY2xLdG53X29qNXJBS0Q0cXM1RkRwNF8tUENJZ0wtd1d1LUpDNkNyQW90MkM5M3FDdVgzZ2x2VlZHdDAzRldXVjJLYWtXRlRfNTk?oc=5",
       "published_at": "2026-12-05 19:17",
-      "age_hours": 9.5,
-      "date": "2026-12-06"
-    },
-    {
-      "title": "โครงการสร้างเขื่อนกั้นน้ำขึ้นน้ำลงมูลค่า 10 ล้านล้านดอง และความคาดหวังที่จะช่วยกระตุ้นกิจกรรมทางธุรกิจ - Vietnam.vn",
-      "title_clean": "โครงการสร้างเขื่อนกั้นน้ำขึ้นน้ำลงมูลค่า ล้านล้านดอง และความคาดหวังที่จะช่วยกระตุ้นกิจกรรมทางธุรกิจ vn",
-      "text_clean": "โครงการสร้างเขื่อนกั้นน้ำขึ้นน้ำลงมูลค่า ล้านล้านดอง และความคาดหวังที่จะช่วยกระตุ้นกิจกรรมทางธุรกิจ vn โครงการสร้างเขื่อนกั้นน้ำขึ้นน้ำลงมูลค่า ล้านล้านดอง และความคาดหวังที่จะช่วยกระตุ้นกิจกรรมทางธุรกิจ Vietnam vn",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVDRqeGNIdWp3eFhuaTBGYi1zOUdrWTRaMTk0cFVmT1l1MEdZYmlqSkRzenJ4UU1vbUplb0VmLVU1Wk9SQTJJYXh2bjlybXhZR2VFRFNSTUtwcWZYNFExWlFZbkc1S0NORkFkWXBaUUUzX2lKWXlVMi1KS1ExX0tMNHltUFZzUDJQZFVUdFhfQ0tJbVRwUUtGMkpvMzNSdnUx?oc=5",
-      "published_at": "2026-12-05 20:00",
-      "age_hours": 8.7,
+      "age_hours": 14.7,
       "date": "2026-12-06"
     },
     {
@@ -159,17 +169,37 @@
       "source": "\"หลังน้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1aRE1yRDNXTnJPZ2pxRE10eHpMN004Y0lKNTB3aTdKQW1tMkNxMzBDNUZoZVg5OVV5V3FIel81ZTFqcHl5bjIxci00bU9oNDA?oc=5",
       "published_at": "2026-12-05 21:35",
-      "age_hours": 7.2,
+      "age_hours": 12.4,
       "date": "2026-12-06"
     },
     {
-      "title": "ล่าหมอคางดำเขื่อนลำปาว สกัดไม่ให้ลุกลาม ยอดพบสะสมพุ่ง 732 ตัว",
-      "title_clean": "ล่าหมอคางดำเขื่อนลำปาว สกัดไม่ให้ลุกลาม ยอดพบสะสมพุ่ง ตัว",
-      "text_clean": "ล่าหมอคางดำเขื่อนลำปาว สกัดไม่ให้ลุกลาม ยอดพบสะสมพุ่ง ตัว ปลัดจ กาฬสินธุ์นำทัพ ล่า ปลาหมอคางดำ ในเข",
-      "source": "มติชนออนไลน์",
-      "url": "https://www.matichon.co.th/region/news_6004012",
+      "title": "คืนแสงสว่างให้น้อง! อาชีวะอาสากว่า 30 ชีวิต ฟื้นฟูระบบไฟฟ้าโรงเรียนหลังเผชิญน้ำท่วม - www.topnews.co.th",
+      "title_clean": "คืนแสงสว่างให้น้อง อาชีวะอาสากว่า ชีวิต ฟื้นฟูระบบไฟฟ้าโรงเรียนหลังเผชิญน้ำท่วม topnews co th",
+      "text_clean": "คืนแสงสว่างให้น้อง อาชีวะอาสากว่า ชีวิต ฟื้นฟูระบบไฟฟ้าโรงเรียนหลังเผชิญน้ำท่วม topnews co th คืนแสงสว่างให้น้อง อาชีวะอาสากว่า ชีวิต ฟื้นฟูระบบไฟฟ้าโรงเรียนหลังเผชิญน้ำท่วม www topnews co th",
+      "source": "\"ฟื้นฟู น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE03S09Ud3kyVEMxQVp6WEVzSFJqZWo2Tm5OdmdCeW9vNmplTi12YVUtbkU1WnZBbmFYUGpOMjk2YThpa0cxUkhseW81OVlVa3c?oc=5",
       "published_at": "2026-12-05 16:37",
-      "age_hours": 12.1,
+      "age_hours": 17.4,
+      "date": "2026-12-06"
+    },
+    {
+      "title": "กรมอุตุฯ เตือน ภาคใต้ฝนตกหนักมาก ไทยตอนบนหนาว อุณหภูมิฮวบ 2 องศา ฝุ่นPM2.5 ค่อนข้างมาก",
+      "title_clean": "กรมอุตุฯ เตือน ภาคใต้ฝนตกหนักมาก ไทยตอนบนหนาว อุณหภูมิฮวบ องศา ฝุ่นPM ค่อนข้างมาก",
+      "text_clean": "กรมอุตุฯ เตือน ภาคใต้ฝนตกหนักมาก ไทยตอนบนหนาว อุณหภูมิฮวบ องศา ฝุ่นPM ค่อนข้างมาก กรมอุตุฯ เตือน ภาคใต้ฝนตกหนักมาก ไทยตอนบนหนาว อุณหภูมิฮ",
+      "source": "มติชนออนไลน์",
+      "url": "https://www.matichon.co.th/local/quality-life/news_6004385",
+      "published_at": "2026-12-06 07:28",
+      "age_hours": 2.5,
+      "date": "2026-12-06"
+    },
+    {
+      "title": "สภาพอากาศวันนี้ อุตุฯ เผยใต้ฝนตกหนักบางแห่ง เตือน 9-11 ธ.ค. ไทยตอนบนอากาศแปรปรวน",
+      "title_clean": "สภาพอากาศวันนี้ อุตุฯ เผยใต้ฝนตกหนักบางแห่ง เตือน ธ ค ไทยตอนบนอากาศแปรปรวน",
+      "text_clean": "สภาพอากาศวันนี้ อุตุฯ เผยใต้ฝนตกหนักบางแห่ง เตือน ธ ค ไทยตอนบนอากาศแปรปรวน เช็กสภาพอากาศวันนี้ ธันวาคม กรมอุตุนิยมวิทยา เตือน ธันวาคม ไทยตอนบนจะมีสภาพอากาศแปรปรวน เตรียมรับมือฝนฟ้าคะนอง ลมกระโชกแรงบางแห่ง",
+      "source": "ข่าวไทยรัฐออนไลน์ - ข่าวข่าว",
+      "url": "https://www.thairath.co.th/news/local/2976592",
+      "published_at": "2026-12-06 09:15",
+      "age_hours": 0.8,
       "date": "2026-12-06"
     }
   ]
