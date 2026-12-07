@@ -1,15 +1,15 @@
 {
   "date": "2026-12-07",
-  "count": 10,
+  "count": 11,
   "articles": [
     {
-      "title": "[FULL EP.] ไทยรัฐนิวส์โชว์ | 5 ธ.ค. 69 | นราธิวาสอ่วมข้ามคืน! ฝนถล่มหนักน้ำทะลักท่วมบ้านบือราแง–ชูโว - thairath.co.th",
-      "title_clean": "FULL EP ไทยรัฐนิวส์โชว์ ธ ค นราธิวาสอ่วมข้ามคืน ฝนถล่มหนักน้ำทะลักท่วมบ้านบือราแง ชูโว co th",
-      "text_clean": "FULL EP ไทยรัฐนิวส์โชว์ ธ ค นราธิวาสอ่วมข้ามคืน ฝนถล่มหนักน้ำทะลักท่วมบ้านบือราแง ชูโว co th FULL EP ไทยรัฐนิวส์โชว์ ธ ค นราธิวาสอ่วมข้ามคืน ฝนถล่มหนักน้ำทะลักท่วมบ้านบือราแง ชูโว",
+      "title": "ชาวบางโตนดร่วมประชาคม ดันโครงการแก้ท่วมซ้ำซาก เสนอสร้างประตูน้ำ-สถานีสูบน้ำ ป้องกันตลิ่งพัง 890 เมตร - ผู้จัดการออนไลน์",
+      "title_clean": "ชาวบางโตนดร่วมประชาคม ดันโครงการแก้ท่วมซ้ำซาก เสนอสร้างประตูน้ำ สถานีสูบน้ำ ป้องกันตลิ่งพัง เมตร ผู้จัดการออนไลน์",
+      "text_clean": "ชาวบางโตนดร่วมประชาคม ดันโครงการแก้ท่วมซ้ำซาก เสนอสร้างประตูน้ำ สถานีสูบน้ำ ป้องกันตลิ่งพัง เมตร ผู้จัดการออนไลน์",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3NEw5eTUxNjNkN2hsLTRIZDJVSUR3alI0QWxrak1FTUxWdUxOZnduUmMtZVBBNTEzNzBZWUh1MnNGcTNjNTY5RlBXcHFVOUNNVWg1VC13TXp3b3I1QlhpaEowd2s?oc=5",
-      "published_at": "2026-12-06 10:23",
-      "age_hours": 18.3,
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hTVp4VTlYZ2F2cXNaYXVTSVRJSllNN3VNNEgwUjRlbHFLYWRNMHZvVmlHTlg5ZzBWX0lKS0JxZFVwUWJBM3NCXzR5aENoZWpIU2dSRktuMmR4T2NO?oc=5",
+      "published_at": "2026-12-06 18:52",
+      "age_hours": 15.2,
       "date": "2026-12-07"
     },
     {
@@ -19,17 +19,17 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnQVRQTHNOUTQwZTlYY0JCQzV0dWYxODE1OExTaDVFNXR6RVRORl9jamFmNVJSQ3V3U0tkNjAyN3BTTkl6U0ZQYkFWYzhHaHNIcGpGaA?oc=5",
       "published_at": "2026-12-06 21:30",
-      "age_hours": 7.2,
+      "age_hours": 12.6,
       "date": "2026-12-07"
     },
     {
-      "title": "ชาวบางโตนดร่วมประชาคม ดันโครงการแก้ท่วมซ้ำซาก เสนอสร้างประตูน้ำ-สถานีสูบน้ำ ป้องกันตลิ่งพัง 890 เมตร - ผู้จัดการออนไลน์",
-      "title_clean": "ชาวบางโตนดร่วมประชาคม ดันโครงการแก้ท่วมซ้ำซาก เสนอสร้างประตูน้ำ สถานีสูบน้ำ ป้องกันตลิ่งพัง เมตร ผู้จัดการออนไลน์",
-      "text_clean": "ชาวบางโตนดร่วมประชาคม ดันโครงการแก้ท่วมซ้ำซาก เสนอสร้างประตูน้ำ สถานีสูบน้ำ ป้องกันตลิ่งพัง เมตร ผู้จัดการออนไลน์",
+      "title": "สภาเกษตรกรแม่กลอง ประชุมสัญจรอุทัยธานี เร่งเยียวยาน้ำท่วม-ดันวิจัยแก้ลิ้นจี่ร่วง - เดลินิวส์",
+      "title_clean": "สภาเกษตรกรแม่กลอง ประชุมสัญจรอุทัยธานี เร่งเยียวยาน้ำท่วม ดันวิจัยแก้ลิ้นจี่ร่วง เดลินิวส์",
+      "text_clean": "สภาเกษตรกรแม่กลอง ประชุมสัญจรอุทัยธานี เร่งเยียวยาน้ำท่วม ดันวิจัยแก้ลิ้นจี่ร่วง เดลินิวส์",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hTVp4VTlYZ2F2cXNaYXVTSVRJSllNN3VNNEgwUjRlbHFLYWRNMHZvVmlHTlg5ZzBWX0lKS0JxZFVwUWJBM3NCXzR5aENoZWpIU2dSRktuMmR4T2NO?oc=5",
-      "published_at": "2026-12-06 18:52",
-      "age_hours": 9.8,
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBhQ0J5ejZxWVZUWUVtdDU5SGEtWFJCd3MxZXdubnVtdFpsMVVNZUpadUNFVTJaUHNTVFNJdElQQm9Hd2czLUhaZFRWLWF6Z2hNVnBF?oc=5",
+      "published_at": "2026-12-07 07:18",
+      "age_hours": 2.8,
       "date": "2026-12-07"
     },
     {
@@ -39,7 +39,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlY01XR3VxLVBLWGs4TEJhanFpZjJoTG9fc2F0d0E3enRwYkhfaWxfV0pkVEdWRXdiYUlsVHpEWmxwR2ZaV29kQWs0UQ?oc=5",
       "published_at": "2026-12-06 09:59",
-      "age_hours": 18.7,
+      "age_hours": 24.1,
       "date": "2026-12-07"
     },
     {
@@ -49,7 +49,17 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IcHEwV29tZG9wSm1ISjRWQzlBa285YzhzRkh5emhkWnVzQzA4N0pNNkhYNTdyU1lEZG03b3BSSUkzdHdDbjZ1MkxtbFZNWUpDeVh2QWtzQQ?oc=5",
       "published_at": "2026-12-06 11:30",
-      "age_hours": 17.1,
+      "age_hours": 22.6,
+      "date": "2026-12-07"
+    },
+    {
+      "title": "ฝนถล่มกทม. ทำน้ำท่วมในฤดูหนาว - เฝ้าระวังฝุ่น PM2.5 - CH3Plus.com",
+      "title_clean": "ฝนถล่มกทม ทำน้ำท่วมในฤดูหนาว เฝ้าระวังฝุ่น PM com",
+      "text_clean": "ฝนถล่มกทม ทำน้ำท่วมในฤดูหนาว เฝ้าระวังฝุ่น PM com ฝนถล่มกทม ทำน้ำท่วมในฤดูหนาว เฝ้าระวังฝุ่น PM CH Plus com",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkVEluN3FSdktkSXNRTGpSaHNndEZyQm9RcTFUSEVHWDI3cldINmhhZWVoa2VUdnVtdUdBSVREZllHbjF1dEFuWTNlQTB1b0dRcmxVVVZ4em1VUQ?oc=5",
+      "published_at": "2026-12-07 09:05",
+      "age_hours": 1.0,
       "date": "2026-12-07"
     },
     {
@@ -59,7 +69,17 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1tYU5qV2djd01IVHV1NzN1Y3N3aTNfSHNvZUJHeVdsN2wzNEw4RG1hS1VPX1hyZkp6NWpCdVRsdjBtMW5jdm1LT3VxS3BycDA?oc=5",
       "published_at": "2026-12-06 18:46",
-      "age_hours": 9.9,
+      "age_hours": 15.3,
+      "date": "2026-12-07"
+    },
+    {
+      "title": "ชาวบางโตนด ร่วมประชาคม ผลักดันพัฒนาคลองระบายน้ำ แก้น้ำท่วมซ้ำซาก-ป้องกันตลิ่งพัง - เดลินิวส์",
+      "title_clean": "ชาวบางโตนด ร่วมประชาคม ผลักดันพัฒนาคลองระบายน้ำ แก้น้ำท่วมซ้ำซาก ป้องกันตลิ่งพัง เดลินิวส์",
+      "text_clean": "ชาวบางโตนด ร่วมประชาคม ผลักดันพัฒนาคลองระบายน้ำ แก้น้ำท่วมซ้ำซาก ป้องกันตลิ่งพัง เดลินิวส์",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wdFNybl85TDd3ZWRNWnFfeDBXX0xtWFhYelNtNUE3dnZiOWU5YWpTVGN3NEJ0NU1hdURiT1B6ZGEyNllQdUFQQ050ZnNXRkxoZ25N?oc=5",
+      "published_at": "2026-12-07 07:11",
+      "age_hours": 2.9,
       "date": "2026-12-07"
     },
     {
@@ -69,7 +89,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB0QUdZc0kzbmZ5MTVtZjdwUnBWTUMxdWhIOU9PckIwQzM1RVhnMDFIelFSNVFHeldCYlFkWXdjdzB5eEdWdHJQMDhxMkVHVF9vT0Z0M0xkNA?oc=5",
       "published_at": "2026-12-06 11:32",
-      "age_hours": 17.1,
+      "age_hours": 22.5,
       "date": "2026-12-07"
     },
     {
@@ -79,27 +99,17 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZYTdlZUtLbGZhZTRtTFZrZ1VZSVI2VmFLR1NaNkJPUm5zazNBRGRzaHdQYV9DZ3BfYzVuUDNpYnpDb0JVbGZ6YmVVSTl4WWRmSnZ0eG5NRUZxd0lZWTZiUjZxYWYxelk?oc=5",
       "published_at": "2026-12-06 15:53",
-      "age_hours": 12.8,
+      "age_hours": 18.2,
       "date": "2026-12-07"
     },
     {
-      "title": "หนุ่มหลอนฆ่าตายายป่วยติดเตียง พบหลอนกัญชา-น้ำท่วม ยาฆ่าเห็บผสมยาแก้ปวด | 6 ธ.ค. 69 | ไทยรัฐนิวส์โชว์ - thairath.co.th",
-      "title_clean": "หนุ่มหลอนฆ่าตายายป่วยติดเตียง พบหลอนกัญชา น้ำท่วม ยาฆ่าเห็บผสมยาแก้ปวด ธ ค ไทยรัฐนิวส์โชว์ co th",
-      "text_clean": "หนุ่มหลอนฆ่าตายายป่วยติดเตียง พบหลอนกัญชา น้ำท่วม ยาฆ่าเห็บผสมยาแก้ปวด ธ ค ไทยรัฐนิวส์โชว์ co th หนุ่มหลอนฆ่าตายายป่วยติดเตียง พบหลอนกัญชา น้ำท่วม ยาฆ่าเห็บผสมยาแก้ปวด ธ ค ไทยรัฐนิวส์โชว์",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBwbzdXVTNGUmhvOFdKYW1qbldmRldQTGRpaEVqTnp5aUNZRThRb1JJRzJEaDJPSXgtcDBmTUwtMVlGSS1PelRVYjMzMm42RFptQjhfZjVGUlIyS2RTbm1ScTY0V183UXYtQ3dJUjJ5cFVOZw?oc=5",
-      "published_at": "2026-12-06 21:21",
-      "age_hours": 7.3,
-      "date": "2026-12-07"
-    },
-    {
-      "title": "น้ำไหลท่วมบ้านเรือนประชาชน เสียหาย 151 ครัวเรือน จ.นราธิวาส - ช่อง 7",
-      "title_clean": "น้ำไหลท่วมบ้านเรือนประชาชน เสียหาย ครัวเรือน จ นราธิวาส ช่อง",
-      "text_clean": "น้ำไหลท่วมบ้านเรือนประชาชน เสียหาย ครัวเรือน จ นราธิวาส ช่อง",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE14SzZCb2dRXzM4RldPZEJxX1lQNXpaQ0lpQ0R5cGR0UGZySm9WaTBNVElpV1FrUkIwOVkzYVdPWGhNVEhwVUo4Rlhaaw?oc=5",
-      "published_at": "2026-12-06 09:54",
-      "age_hours": 18.7,
+      "title": "Riverside flood alert for Bangkok and 7 provinces Dec 8–15 - Nation Thailand",
+      "title_clean": "Riverside flood alert for Bangkok and provinces Dec Nation Thailand",
+      "text_clean": "Riverside flood alert for Bangkok and provinces Dec Nation Thailand",
+      "source": "\"flood Thailand\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PZGd3bk1Gc0xtRTR1N2ZMdklBN0pBYXdadVhYVGIwZWhDVk81MTVDZmlvUE1icFRoeEtKYzBYbGcwcFZOclF6T2txa2ZEYVVCZ204ajlfT1FuSlM1aDVHUl9R?oc=5",
+      "published_at": "2026-12-07 08:18",
+      "age_hours": 1.8,
       "date": "2026-12-07"
     }
   ]
