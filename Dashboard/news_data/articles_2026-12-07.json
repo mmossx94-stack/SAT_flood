@@ -1,115 +1,25 @@
 {
   "date": "2026-12-07",
-  "count": 11,
+  "count": 2,
   "articles": [
     {
-      "title": "ชาวบางโตนดร่วมประชาคม ดันโครงการแก้ท่วมซ้ำซาก เสนอสร้างประตูน้ำ-สถานีสูบน้ำ ป้องกันตลิ่งพัง 890 เมตร - ผู้จัดการออนไลน์",
-      "title_clean": "ชาวบางโตนดร่วมประชาคม ดันโครงการแก้ท่วมซ้ำซาก เสนอสร้างประตูน้ำ สถานีสูบน้ำ ป้องกันตลิ่งพัง เมตร ผู้จัดการออนไลน์",
-      "text_clean": "ชาวบางโตนดร่วมประชาคม ดันโครงการแก้ท่วมซ้ำซาก เสนอสร้างประตูน้ำ สถานีสูบน้ำ ป้องกันตลิ่งพัง เมตร ผู้จัดการออนไลน์",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hTVp4VTlYZ2F2cXNaYXVTSVRJSllNN3VNNEgwUjRlbHFLYWRNMHZvVmlHTlg5ZzBWX0lKS0JxZFVwUWJBM3NCXzR5aENoZWpIU2dSRktuMmR4T2NO?oc=5",
-      "published_at": "2026-12-06 18:52",
-      "age_hours": 15.2,
+      "title": "ลมหนาวรอบใหม่มาแล้ว ช่วง 9-13 ธ.ค. 69 อีสานตอนบนอากาศเย็นลง ภาคใต้ฝนเพิ่มขึ้น",
+      "title_clean": "ลมหนาวรอบใหม่มาแล้ว ช่วง ธ ค อีสานตอนบนอากาศเย็นลง ภาคใต้ฝนเพิ่มขึ้น",
+      "text_clean": "ลมหนาวรอบใหม่มาแล้ว ช่วง ธ ค อีสานตอนบนอากาศเย็นลง ภาคใต้ฝนเพิ่มขึ้น ลมหนาวรอบใหม่มาแล้ว อุตุฯ เผยช่วง ธ ค อีสานตอนบนอากาศเย็นลงก่อน ขณะที่ภาคอื่นมีฝนฟ้าคะนอง ลมกระโชกแรงบางแห่ง เฝ้าระวังภาคใต้ฝนตกหนักเพิ่มขึ้น",
+      "source": "ข่าวไทยรัฐออนไลน์ - ข่าวข่าว",
+      "url": "https://www.thairath.co.th/news/local/2976861",
+      "published_at": "2026-12-07 19:13",
+      "age_hours": 2.6,
       "date": "2026-12-07"
     },
     {
-      "title": "พายุถล่ม-น้ำท่วม ซ้ำเติมค่ายผู้ลี้ภัยกาซา | เข้มข่าวค่ำ | 6 ธ.ค.69 - pptvhd36",
-      "title_clean": "พายุถล่ม น้ำท่วม ซ้ำเติมค่ายผู้ลี้ภัยกาซา เข้มข่าวค่ำ ธ ค pptvhd",
-      "text_clean": "พายุถล่ม น้ำท่วม ซ้ำเติมค่ายผู้ลี้ภัยกาซา เข้มข่าวค่ำ ธ ค pptvhd",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnQVRQTHNOUTQwZTlYY0JCQzV0dWYxODE1OExTaDVFNXR6RVRORl9jamFmNVJSQ3V3U0tkNjAyN3BTTkl6U0ZQYkFWYzhHaHNIcGpGaA?oc=5",
-      "published_at": "2026-12-06 21:30",
-      "age_hours": 12.6,
-      "date": "2026-12-07"
-    },
-    {
-      "title": "สภาเกษตรกรแม่กลอง ประชุมสัญจรอุทัยธานี เร่งเยียวยาน้ำท่วม-ดันวิจัยแก้ลิ้นจี่ร่วง - เดลินิวส์",
-      "title_clean": "สภาเกษตรกรแม่กลอง ประชุมสัญจรอุทัยธานี เร่งเยียวยาน้ำท่วม ดันวิจัยแก้ลิ้นจี่ร่วง เดลินิวส์",
-      "text_clean": "สภาเกษตรกรแม่กลอง ประชุมสัญจรอุทัยธานี เร่งเยียวยาน้ำท่วม ดันวิจัยแก้ลิ้นจี่ร่วง เดลินิวส์",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBhQ0J5ejZxWVZUWUVtdDU5SGEtWFJCd3MxZXdubnVtdFpsMVVNZUpadUNFVTJaUHNTVFNJdElQQm9Hd2czLUhaZFRWLWF6Z2hNVnBF?oc=5",
-      "published_at": "2026-12-07 07:18",
-      "age_hours": 2.8,
-      "date": "2026-12-07"
-    },
-    {
-      "title": "ภาคใต้ ฝนตกหนัก เฝ้าระวังน้ำท่วมซ้ำ - ช่อง 7",
-      "title_clean": "ภาคใต้ ฝนตกหนัก เฝ้าระวังน้ำท่วมซ้ำ ช่อง",
-      "text_clean": "ภาคใต้ ฝนตกหนัก เฝ้าระวังน้ำท่วมซ้ำ ช่อง",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlY01XR3VxLVBLWGs4TEJhanFpZjJoTG9fc2F0d0E3enRwYkhfaWxfV0pkVEdWRXdiYUlsVHpEWmxwR2ZaV29kQWs0UQ?oc=5",
-      "published_at": "2026-12-06 09:59",
-      "age_hours": 24.1,
-      "date": "2026-12-07"
-    },
-    {
-      "title": "โปรตุเกสอ่วม! น้ำป่าทะลักท่วมเกาะเซามิเกล รถยนต์ถูกพัดกองขวางถนน - แนวหน้า",
-      "title_clean": "โปรตุเกสอ่วม น้ำป่าทะลักท่วมเกาะเซามิเกล รถยนต์ถูกพัดกองขวางถนน แนวหน้า",
-      "text_clean": "โปรตุเกสอ่วม น้ำป่าทะลักท่วมเกาะเซามิเกล รถยนต์ถูกพัดกองขวางถนน แนวหน้า",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IcHEwV29tZG9wSm1ISjRWQzlBa285YzhzRkh5emhkWnVzQzA4N0pNNkhYNTdyU1lEZG03b3BSSUkzdHdDbjZ1MkxtbFZNWUpDeVh2QWtzQQ?oc=5",
-      "published_at": "2026-12-06 11:30",
-      "age_hours": 22.6,
-      "date": "2026-12-07"
-    },
-    {
-      "title": "ฝนถล่มกทม. ทำน้ำท่วมในฤดูหนาว - เฝ้าระวังฝุ่น PM2.5 - CH3Plus.com",
-      "title_clean": "ฝนถล่มกทม ทำน้ำท่วมในฤดูหนาว เฝ้าระวังฝุ่น PM com",
-      "text_clean": "ฝนถล่มกทม ทำน้ำท่วมในฤดูหนาว เฝ้าระวังฝุ่น PM com ฝนถล่มกทม ทำน้ำท่วมในฤดูหนาว เฝ้าระวังฝุ่น PM CH Plus com",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkVEluN3FSdktkSXNRTGpSaHNndEZyQm9RcTFUSEVHWDI3cldINmhhZWVoa2VUdnVtdUdBSVREZllHbjF1dEFuWTNlQTB1b0dRcmxVVVZ4em1VUQ?oc=5",
-      "published_at": "2026-12-07 09:05",
-      "age_hours": 1.0,
-      "date": "2026-12-07"
-    },
-    {
-      "title": "ผู้ว่าฯ สงขลาลงพื้นที่ควนเนียง ติดตามน้ำท่วมบ้านเรือน มอบถุงยังชีพกว่า 30 ครัวเรือน สั่งเร่งสำรวจความเสียหาย - www.topnews.co.th",
-      "title_clean": "ผู้ว่าฯ สงขลาลงพื้นที่ควนเนียง ติดตามน้ำท่วมบ้านเรือน มอบถุงยังชีพกว่า ครัวเรือน สั่งเร่งสำรวจความเสียหาย topnews co th",
-      "text_clean": "ผู้ว่าฯ สงขลาลงพื้นที่ควนเนียง ติดตามน้ำท่วมบ้านเรือน มอบถุงยังชีพกว่า ครัวเรือน สั่งเร่งสำรวจความเสียหาย topnews co th ผู้ว่าฯ สงขลาลงพื้นที่ควนเนียง ติดตามน้ำท่วมบ้านเรือน มอบถุงยังชีพกว่า ครัวเรือน สั่งเร่งสำรวจความเสียหาย www topnews co th",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1tYU5qV2djd01IVHV1NzN1Y3N3aTNfSHNvZUJHeVdsN2wzNEw4RG1hS1VPX1hyZkp6NWpCdVRsdjBtMW5jdm1LT3VxS3BycDA?oc=5",
-      "published_at": "2026-12-06 18:46",
-      "age_hours": 15.3,
-      "date": "2026-12-07"
-    },
-    {
-      "title": "ชาวบางโตนด ร่วมประชาคม ผลักดันพัฒนาคลองระบายน้ำ แก้น้ำท่วมซ้ำซาก-ป้องกันตลิ่งพัง - เดลินิวส์",
-      "title_clean": "ชาวบางโตนด ร่วมประชาคม ผลักดันพัฒนาคลองระบายน้ำ แก้น้ำท่วมซ้ำซาก ป้องกันตลิ่งพัง เดลินิวส์",
-      "text_clean": "ชาวบางโตนด ร่วมประชาคม ผลักดันพัฒนาคลองระบายน้ำ แก้น้ำท่วมซ้ำซาก ป้องกันตลิ่งพัง เดลินิวส์",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wdFNybl85TDd3ZWRNWnFfeDBXX0xtWFhYelNtNUE3dnZiOWU5YWpTVGN3NEJ0NU1hdURiT1B6ZGEyNllQdUFQQ050ZnNXRkxoZ25N?oc=5",
-      "published_at": "2026-12-07 07:11",
-      "age_hours": 2.9,
-      "date": "2026-12-07"
-    },
-    {
-      "title": "ความชิลเป็นเหตุ! จากไวรัลหนุ่มนอนบนหลังคารถกลางน้ำท่วม ได้เล่นโฆษณาคู่ 'ณเดชน์' - แนวหน้า",
-      "title_clean": "ความชิลเป็นเหตุ จากไวรัลหนุ่มนอนบนหลังคารถกลางน้ำท่วม ได้เล่นโฆษณาคู่ ณเดชน์ แนวหน้า",
-      "text_clean": "ความชิลเป็นเหตุ จากไวรัลหนุ่มนอนบนหลังคารถกลางน้ำท่วม ได้เล่นโฆษณาคู่ ณเดชน์ แนวหน้า",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB0QUdZc0kzbmZ5MTVtZjdwUnBWTUMxdWhIOU9PckIwQzM1RVhnMDFIelFSNVFHeldCYlFkWXdjdzB5eEdWdHJQMDhxMkVHVF9vT0Z0M0xkNA?oc=5",
-      "published_at": "2026-12-06 11:32",
-      "age_hours": 22.5,
-      "date": "2026-12-07"
-    },
-    {
-      "title": "'เนปาล' ยืนยัน 'ผู้สูญหาย' ในมหาอุทกภัย 4,000 คน เสียชีวิตแล้ว รวมต่างชาติ 623 ราย - bangkokbiznews",
-      "title_clean": "เนปาล ยืนยัน ผู้สูญหาย ในมหาอุทกภัย คน เสียชีวิตแล้ว รวมต่างชาติ ราย bangkokbiznews",
-      "text_clean": "เนปาล ยืนยัน ผู้สูญหาย ในมหาอุทกภัย คน เสียชีวิตแล้ว รวมต่างชาติ ราย bangkokbiznews",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZYTdlZUtLbGZhZTRtTFZrZ1VZSVI2VmFLR1NaNkJPUm5zazNBRGRzaHdQYV9DZ3BfYzVuUDNpYnpDb0JVbGZ6YmVVSTl4WWRmSnZ0eG5NRUZxd0lZWTZiUjZxYWYxelk?oc=5",
-      "published_at": "2026-12-06 15:53",
-      "age_hours": 18.2,
-      "date": "2026-12-07"
-    },
-    {
-      "title": "Riverside flood alert for Bangkok and 7 provinces Dec 8–15 - Nation Thailand",
-      "title_clean": "Riverside flood alert for Bangkok and provinces Dec Nation Thailand",
-      "text_clean": "Riverside flood alert for Bangkok and provinces Dec Nation Thailand",
-      "source": "\"flood Thailand\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PZGd3bk1Gc0xtRTR1N2ZMdklBN0pBYXdadVhYVGIwZWhDVk81MTVDZmlvUE1icFRoeEtKYzBYbGcwcFZOclF6T2txa2ZEYVVCZ204ajlfT1FuSlM1aDVHUl9R?oc=5",
-      "published_at": "2026-12-07 08:18",
-      "age_hours": 1.8,
+      "title": "\"กรมอุตุนิยมวิทยา\" เปิดเหตุผล ทำไมกรุงเทพฯ ยังมีฝนตก ทั้งที่เข้าสู่ฤดูหนาวแล้ว",
+      "title_clean": "กรมอุตุนิยมวิทยา เปิดเหตุผล ทำไมกรุงเทพฯ ยังมีฝนตก ทั้งที่เข้าสู่ฤดูหนาวแล้ว",
+      "text_clean": "กรมอุตุนิยมวิทยา เปิดเหตุผล ทำไมกรุงเทพฯ ยังมีฝนตก ทั้งที่เข้าสู่ฤดูหนาวแล้ว กรมอุตุนิยมวิทยา เปิดเหตุผล ทำไมกรุงเทพฯ ยังมีฝนตก น้ำท่วมขัง ทั้งที่เข้าสู่ฤดูหนาวแล้ว คาดเกิดจากอากาศร้อนในช่วงกลางวัน ประกอบกับลมที่เปลี่ยนทิศเป็นลมใต้ในช่วงบ่ายนำความชื้นเข้ามา",
+      "source": "ข่าวไทยรัฐออนไลน์ - ข่าวข่าว",
+      "url": "https://www.thairath.co.th/news/society/2976840",
+      "published_at": "2026-12-07 16:41",
+      "age_hours": 5.1,
       "date": "2026-12-07"
     }
   ]
