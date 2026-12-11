@@ -1,131 +1,106 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "article_count": 21,
-  "updated_at": "2026-12-11 01:13:24",
+  "updated_at": "2026-12-11 17:45:09",
   "method": "tfidf",
   "note": "คำในข้อมูลนี้ผ่านการคัดกรองด้วย TF-IDF และเพิ่มน้ำหนักคำกลุ่มเฝ้าระวังน้ำท่วม",
   "word_categories": {
-    "เจเศรษฐ์": "general",
-    "อุตุฯ": "general",
-    "ปัดละเว้นหน้าที่": "general",
-    "อุทัยธานี": "general",
-    "แจงสภาฯ": "general"
+    "ฝนตกหนัก": "monitoring",
+    "ทรงศักดิ์": "general",
+    "กรมอุตุฯ": "general",
+    "รัดเกล้า": "general",
+    "ซัด": "general",
+    "มติชนออนไลน์": "general",
+    "สมุทรสงคราม": "general",
+    "ผ่านเกณฑ์รับ": "general",
+    "เงินเยียวยา": "general",
+    "ล้านบาท": "general"
   },
   "word_freq": {
     "th": {
-      "เจเศรษฐ์": 4,
-      "อุตุฯ": 3,
-      "ปัดละเว้นหน้าที่": 3,
-      "อุทัยธานี": 3,
-      "แจงสภาฯ": 2
+      "ฝนตกหนัก": 2,
+      "ทรงศักดิ์": 5,
+      "กรมอุตุฯ": 2,
+      "รัดเกล้า": 2,
+      "ซัด": 3,
+      "มติชนออนไลน์": 2,
+      "สมุทรสงคราม": 3,
+      "ผ่านเกณฑ์รับ": 3,
+      "เงินเยียวยา": 3,
+      "ล้านบาท": 3
     },
     "en": {},
     "combined": {
-      "เจเศรษฐ์": 100,
-      "อุตุฯ": 75,
-      "ปัดละเว้นหน้าที่": 75,
-      "อุทัยธานี": 75,
-      "แจงสภาฯ": 50
+      "ฝนตกหนัก": 40,
+      "ทรงศักดิ์": 100,
+      "กรมอุตุฯ": 40,
+      "รัดเกล้า": 40,
+      "ซัด": 60,
+      "มติชนออนไลน์": 40,
+      "สมุทรสงคราม": 60,
+      "ผ่านเกณฑ์รับ": 60,
+      "เงินเยียวยา": 60,
+      "ล้านบาท": 60
     }
   },
   "tfidf_scores": {
     "th": {
-      "เจเศรษฐ์": 1.6958,
-      "อุตุฯ": 1.3466,
-      "ปัดละเว้นหน้าที่": 1.1721,
-      "อุทัยธานี": 1.1721,
-      "แจงสภาฯ": 0.798
+      "ฝนตกหนัก": 3.1171,
+      "ทรงศักดิ์": 1.8198,
+      "กรมอุตุฯ": 1.4962,
+      "รัดเกล้า": 1.0972,
+      "ซัด": 1.0972,
+      "มติชนออนไลน์": 0.9262,
+      "สมุทรสงคราม": 0.76,
+      "ผ่านเกณฑ์รับ": 0.76,
+      "เงินเยียวยา": 0.76,
+      "ล้านบาท": 0.76
     },
     "en": {}
   },
   "articles_preview": [
     {
-      "title": "รถเกี่ยวสายสื่อสาร เสาไฟล้ม ฝนตกน้ำท่วม! ย่านแคหะบางพลี รถติดทุกด้าน | สวพ.FM91 - LINE TODAY",
+      "title": "องคมนตรี เป็นประธานในพิธีส่งมอบบ้านที่่ได้รับการดีดปรับระดับให้ขึ้นสูง แก่ผู้ประสบอุทกภัยซ้ำซาก จังหวัดพระนครศรีอยุธยา | CH7ON ช่อง 7HD - ch7.com",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KYUpWaDVGMk4tTjBBZUhndDJqVndoR2Q2U3M5T2IwMGdzd1hmRUw4Z3pNVHRPY3Y0bnhwQ045MktpVGJ4djBYSTR4M05BLS1zajRLSC1B?oc=5",
-      "published_at": "2026-12-10 10:20",
-      "age_hours": 21.9,
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ZTWRISTc5OWxaYVZ3cXpGWUR3Wll3aGJQbmMzRE5SVEo5TndCZVJXMnFJRlB6cGVYejFMLUpLcVhOdGZlYlpnalYwUQ?oc=5",
+      "published_at": "2026-12-11 21:28",
+      "age_hours": 3.3,
+      "urgency": "warning",
+      "province": "อยุธยา"
+    },
+    {
+      "title": "เช็กก่อน ! คลิปน้ำท่วมสถานีรถไฟฟ้า อ้างพายุถล่มนิวยอร์ก พบสร้างจากภาพ AI ปะปนภาพจริง: Fact-Check ให้ชัวร์ กับ Thai PBS Verify - Thai PBS",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBSTHNlTlVWdXpBYW9zMDQtQW8xcGZybjFLaXg3TE9nQzAwQ1NaYUFFNkh2emw4RmVCdF9XcFVQaHBGSm9JaEtDUThtOWkyekgxR0dGN0pSei0?oc=5",
+      "published_at": "2026-12-11 17:33",
+      "age_hours": 7.2,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
     {
-      "title": "\"เจเศรษฐ์\" ยัน​รับมือน้ำท่วมเต็มกำลัง ปัดละเว้นหน้าที่ โต้ปมฮั้ว สว.อุทัยธานี​ - Thai PBS",
+      "title": "รัดเกล้าผิดหวังอนุทิน-ทรงศักดิ์ไม่ตอบปมภัยพิบัติ บอกใช้กลไกนอกสภาชี้แจงแทน - thestandard.co",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFZTJleFhzejFRaFFxblRsbW1SdXdueVRCUF9OVDBfMWZBUDBkczMzRTRfbDdsXzc3ME1XTFlpNGJTT0FNVm5oMlRTVUxGVDBVaUNCWlZJQ0w?oc=5",
-      "published_at": "2026-12-10 08:11",
-      "age_hours": 24.0,
-      "urgency": "warning",
-      "province": "อุทัยธานี"
-    },
-    {
-      "title": "ฝนตกหนักวันนี้ กทม. ปริมณฑล ฝนแช่ สมุทรปราการ-ลาดกระบัง น้ำท่วมแล้ว - bangkokbiznews",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zM0dYbGVlN0FCS3hCZjVWbEJDV19jOUR6MDFGUmFIVkY4ZUVVYVMxclBPQlVOdmFfdVJzN0ZWeDBsTndYTzAwWGNZT0EzVlpjQmlXX1RUVnZwd01KUmpQdzhDeTZfQQ?oc=5",
-      "published_at": "2026-12-10 08:32",
-      "age_hours": 23.7,
-      "urgency": "warning",
-      "province": "กรุงเทพฯ"
-    },
-    {
-      "title": "น้ำท่วมไม่พอ ยังต้องจ่ายค่าน้ำเพิ่ม! ชาวบ้านสระแก้วโอด ค่าน้ำพุ่ง 5,000 บาท ช่วงน้ำท่วมใหญ่ อุทธรณ์ไปไม่เป็นผล - สยามนิวส์",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5najBleEx6M2stRDFxeFNpWXprMG5jMF9SdW5HVVl2bjRwN3hBSFpqMS04RUJQanJJbDZZUDVTT2FaSzBaU0wwUjJEcEoyNWpXNGpEWU1Ocw?oc=5",
-      "published_at": "2026-12-10 17:36",
-      "age_hours": 14.6,
-      "urgency": "warning",
-      "province": "สระแก้ว"
-    },
-    {
-      "title": "'ฤดูหนาวไม่หนาว' ปี 2570 ไทยเสี่ยงภัยซ้อน ร้อนจัด-น้ำท่วม ในน้ำมีปลาในนามีพิษ\n.\n“ฤดูหนาวไม่หนาว” สัญญาณเตือนวิกฤติปี 2570 ไทยเสี่ยงร้อนจัด 42–43 องศาฯ เผชิญภัยแล้ง-น้ำท่วมซ้ำเติมมล",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMivAdBVV95cUxNMFBpYXBGdG8xRm9zS0VRdzcwLTJoTnZLcXZnWTJ5MFg1LVlndnVXV2J5SDctZWRvRTZ3U0FZdmxZRWhVZEJXWUlNRlQ3SEVrdE90eHFIWFNtNkt2eFhpYThWa0t4UFB3MmtPeWtuVWFqQVB4V0hVVFhaVjFVc0xpOFdCbzhNMEREOG5Ya05ORTJQak4yTWFad082Y012OVYycUhBZ0VmTUE1Z2pPLVpzOFpZRnBVTFB0SFM1RDlUV3NUVFFlVDcxMGYwNS1NcW5HcHNDeVpDQkY4Ym1ua2tKTmdMcWdCbDRTYUNGWC1vU3ZPMDlFZU9BY2ktWWFCNHdTTnFBcWxyNXpaeFNsTkE5SEVDWmxlcmpIM1hYMVZzYUF5YUdGUU1aSTZjOFF1bHdoX0pxXzM0eHhPSjFmc3ZoVWdwMmk3VFZVbXhTVWdKZ1k3cUNNR1JVSm1XQnBKZjFTNmdUWUdCdFlvWGdQbnlhMTBZdzhMR1o4MWRxS1cwcGZsVWZMT2dLdjVJRm9wZ2h4ZkotRnlPZ3MzTGtSQlU4eGZ3OVFEZkRHbkpHLXRackJVb21wU0piNTJ0Tzd6blp0ZGdCaWJjbHJqX2FUUkthaHl3V1dnV2kzOW5iSmhiZndOenAza2NMY3lYZ2U3UmlCVndBQzVyQXhVRXhvMUJJUDByUkxjV1RnTW5xZUFVR3Rabm5Nd1NSOUZ2TWg0aHBfMC1hOW51a0lVTFY3dnREMllSdjZRemxlaHdNMXVtTVA5X2VKbDROOElVQVFrQjhKajJ0c2ZmSG52bG93QmphMUlMQV8xTDdqdjlTb3pvd05lbS1mTm1zc3ZkMHdiRldNMWFpek5xNW5EeksyQ2xOUVNSU3U4blRydnMtU1JmdW9pdmJjemIwZ09HU2MzbnpQWERpYU54aXpLY0pHWmVvd2tpd1pCVUdnVml3V2NsNElrZkRfaERUUGE4bXpzQWR5Q2pNUHYxb3ZlSTk1UFh5MXUtVWxJcUJCVmtWSzRnbWZMakJyR3VoNldGWElwUFhpYTRtcWRMUHlOVWI0VzVlVWQwT2VyUmM4bU83V3laWnVwWm1IdWc4c1I5LVpOWXFOZlkybGtFbGtQNncxcUx5d0VIVmt4czlvbU1kWm43N0xOc3Z2al84enVleHN4V2RNRXV0LUlqTlQ2SU5DRGc4MXltZEQwRWwxd1pwNnNWc0RuUk5MLWdWZ1B4VkRSLVk4LXZURWM3Z0pNN01URFBFR3lYM25OZWtjdTJ2aw?oc=5",
-      "published_at": "2026-12-10 12:01",
-      "age_hours": 20.2,
-      "urgency": "critical",
-      "province": "กรุงเทพฯ"
-    },
-    {
-      "title": "ประกาศอุตุฯ ฉบับ 8 เตือนอากาศแปรปรวน 12-15 ธ.ค. ฝนถล่มใต้ เสี่ยงน้ำท่วม - ไทยโพสต์",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiZU9HSkx5dkpYTEhmOXdCLUZSV05hRktfZFZUV1hrbUlzdkpsdENUYzd5d1lwYW9sTEZmNE9LSXA4T1lJYjlqcFgxZXhxekRwVTRQMzhmUlFYZw?oc=5",
-      "published_at": "2026-12-11 07:25",
-      "age_hours": 0.8,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EM2g5UFphU3QweHVBVW9ZMS1KZGc0emk0YzE3MUhIQWVxTEw2amgwY2FNbk5kb3JWb2ZOQU12N2JVZUtpMlZEdjVqS05VSWt2WUFHQXVVUGtSWjZRRWN4VUNhQXJIRFZkVk9pVg?oc=5",
+      "published_at": "2026-12-11 12:57",
+      "age_hours": 11.8,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
     {
-      "title": "\"นายก อบจ.สงขลา\" ชูแผนใหญ่แก้น้ำท่วมหาดใหญ่ครบวงจร - www.topnews.co.th",
+      "title": "รัดเกล้าซัด \"อนุทิน-ทรงศักดิ์\" ไม่รับผิดชอบปมน้ำท่วม ปล่อย ขรก. แจงแทน - pptvhd36",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qX2oxeW01TG1Da2FxOFVVREltM1MyU3Q2SGgwT2VJU0dSMW1hSVlSZjBkaFAwQnA0dUNPTE5pcUJISmQ4MUpGMkRBam5OejlCZjRma01B?oc=5",
-      "published_at": "2026-12-10 15:11",
-      "age_hours": 17.0,
-      "urgency": "warning",
-      "province": "สงขลา"
-    },
-    {
-      "title": "“รมช.เจเศรษฐ์” แจงสภาฯ ยันรัฐบาลเตรียมพร้อมรับมือน้ำท่วมเต็มที่ ปัดละเว้นหน้าที่-โต้ปมเอี่ยวคดีฮั้ว สว. อุทัยธานี. - พรรคภูมิใจไทย : พูดแล้วทำ - ภูมิใจ ไทย",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yYVNrVl81RTNfLVNfZDZuVUFLNkw3bzFCWnp4YjhMek5jSzdvb3B1TkJhUzE2ZW82dVZGQnVFSk9hUHhQZkhLVTg3QQ?oc=5",
-      "published_at": "2026-12-10 17:48",
-      "age_hours": 14.4,
-      "urgency": "warning",
-      "province": "อุทัยธานี"
-    },
-    {
-      "title": "อุตุฯ ออกประกาศฉบับ 7 เตือนฝนตกทั่วไทย เช็กพื้นที่เสี่ยงน้ำท่วมฉับพลัน - pptvhd36",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWVpKakZOYWhCNVp6MGF5WnhvV1VUYTI4ZDFFVnFteHBhay1sUXhtMGg3Y2IxSTROWkhmRDQxMjk2OTV4dzU4R19xdDhweUFLcmxaWjhETEYxOUV6MS1sc0xpODllNGo0amdRY3QzekdHRnBkVTZkSklWLXlFM0ZHNlI0S0ZtVlVxemc?oc=5",
-      "published_at": "2026-12-10 17:15",
-      "age_hours": 15.0,
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWFJWTmpqN0RGMmxXc0VNVDYzUXRIWEtVOFk4TVZNcC13NG45bW56b3lGdUI5VWdWclpFLS1wWThyMFVkOTV3Y2hzUUxfNUZia09ZWDYwZUJRSV9xenJwQkRwQkYzdXEtcVhQMmtyM05TLXlyVEd4WVE2OENqN29MMjR0c3pDcXJnazhTcVd1WFFrc2lmSVdrMTAtSE43OWkwR0RlVlJhWUxfSDN4Q3c?oc=5",
+      "published_at": "2026-12-11 12:02",
+      "age_hours": 12.7,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
     {
-      "title": "สทนช.เฝ้าระวัง อากาศแปรปรวน น้ำทะเลหนุน จนถึง 15 ธ.ค. เตือนพื้นที่ริมแม่น้ำ รับมือน้ำล้นตลิ่ง - TNN Thailand",
+      "title": "รัดเกล้า ซัด อนุทิน-ทรงศักดิ์ ปมน้ำท่วมลอยแพ ตอบไม่ตรงประเด็น - เนชั่นทีวี สถานีข่าว 24 ชั่วโมง",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90NzJHWE1vNDJqdVdwSUFxZVNtbUp3OWZoTmJsUTFMWXZtb1hXYVFpSU4wcHloWk0xalA3STdLTENxQjloV1NjMjA1WGtqWHNqNTVv?oc=5",
-      "published_at": "2026-12-10 13:45",
-      "age_hours": 18.5,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45cXpsSXgzYmpzZkgxX3NRNmRVZWtBQU9MTU41SjhBYmE5TTBFOE5vV1BsLTVaaUl3X1ZUb0F4VDFpOVpqdHdLY3dyNTFxS2NyTW9qOHlhT3lDajg?oc=5",
+      "published_at": "2026-12-11 14:43",
+      "age_hours": 10.0,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
@@ -134,99 +109,144 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSUZIZWpXVFRmVkpDNm8zWDExZ3V0YTBLYXpQc1JZdXVvUzF3VUl5X0EzWXRCYXp0NVBJZ2ozMGxyc0k5aFFlc0NmOWdNYlNFMGdOak9JeGxqQmRvZDNpYURub2NPRUMyMXBlTXE2MmUtWHlNYU50c0hnTDJvRnF1LURhOE15Y21X?oc=5",
       "published_at": "2026-12-10 20:11",
-      "age_hours": 12.0,
+      "age_hours": 28.6,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
     {
-      "title": "05.30 น. ถนนแจ้งวัฒนะ ขาเข้า ก่อนถึงวงเวียนบางเขน #มีน้ำท่วมขัง ผิวจราจร เสมอทางเท้า รถเล็กใช้เส้นทางระมัดระวังด้วย \n\n#ข่าวสวพFM91 #ถนนแจ้งวัฒนะ\nCR. คุณ Aum - Facebook",
+      "title": "นายกอบจ.สุพรรณบุรี เร่งเครื่องแก้วิกฤตน้ำสองขั้ว ลุยช่วยพื้นที่ประสบภัยแล้งโซนเหนือ ควบคู่เร่งระบายน้ำท่วมโซนใต้ - เดลินิวส์",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMivAdBVV95cUxOeXVrOC1kMjd1dngzZ0tQR2YyXzR5N014dEJkRTlsYl84WlRkRzA3aUJfdzN0cVRrQWZpVXprV1Rrc2FhYnFnOHJDZWY4T0FGcTlBeVp5VngzNGFSWm1wWVl2NmNfOGtOclROM1ZITkVoYnB5QjBwYUVMNWd3ZHhOQ3FOYi1meFhHcWVmc0xySS0ydG81Qjh1ODRsZVVxeFdMb3d3ZXA1QmtXc0RuT25udElPd0RaTHFwZE9BQzRxREd0TzF2eG41OWRpdklxWkwybmQ2NUJtS05iSGF5eEh0YnFFWlVOQ09tX2dSbHczZjY0NGFqaldRdDhFb3FWcTFueGpPcW1rdVhPdWZnelhSWVFzei1UbHExeFkyV3daV3pXS0k2ckpjekxFU2tUQnFKOWMybHlmLWRocXBBa0FTdzVudGdSQ19hdnZyRFJXUk4yd0Jjc2ZFbjFZc0FyWl8xSWJlUzFWZXVyb1k0NU9GQUFHMVRJNGZ6ME1lei1HMllySVhPaVZDWkotVEluZzVhOGIzWThNeXpET09zaTUxNFg4NDFnYV9FeVB0YkxWV3FYcTJzcHF3d083NGlrZDVTWmoweWR1S09XUHZYNUhDb1B5Y1R4X0x5UVl1SzZpaXR4TTZQTVl5OG1reXk0RUo2djhyV1hnZDVnbXBhc3dScWRTdkotcFIyUEZTOVdtUWZtdWcxWTBQMHo1bVl4XzFsOXlJai1VQ3JHNWotS3pRRWJ0RDd2azZ5LUpGMHhBVFFxbTVweWN1ZU1JZzRDby1zOUVwTjN2eE9lcGd4R3FPNUxjU0Uyc05xcXZqcUtUa1RSR3F0WTJ3UzZPSzdEaDh3R0NmQ1g1Q0tjRFh5R2tKQTNmMVhaQWZoN0N4UUswUVhZYW9WbTZvSDMwalJEVGV4Q183M0pPQThwYnNiMElsN0lYNmp1a3ZFbW9xZGJRejdiREc1aTI0MFZlZ3g2bGR1aUVtaGhGck82LW5rMFo1bzhSNkZWcW1LcXRmQWlLM3NkZmRDT194cFY4Tk43VFpnY3prT0NwVUVWVjN2dTl4TV9PR3BCOThIU3hRZjFjeVIwRTZxRzZSaXQycldXUEZrcjAxUDRIVFp6Slo0Ymw5TjRkOEFER1hRVzMzSjZ5TnR5WU9LRDc1NlhjYnlnSUtwVEJxemNPTlg4ZlVNQlNHTVo3aExoZkNDNHJFRUpEX3JfNFZTZXBzMXdUek9hWlhTbHR3RkNnQW5uYjc1c1pLRGVJRjdfY0lRcl9jeQ?oc=5",
-      "published_at": "2026-12-10 05:47",
-      "age_hours": 26.4,
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE53ZExScS1aaW9hQ0drMC1TaGFWMHZCMFFyRnhxaVozRGhIU3l0R2Q2VVhQcHFIc2FwZ21sb0NiX3pmbGJqWUJ4d0Jwb1RYMHFZLTZR?oc=5",
+      "published_at": "2026-12-11 13:26",
+      "age_hours": 11.3,
+      "urgency": "critical",
+      "province": "สุพรรณบุรี"
+    },
+    {
+      "title": "สมุทรสงคราม เกษตรกรเฮ! ผ่านเกณฑ์รับเงินเยียวยาน้ำท่วม 1,298 ราย วงเงินกว่า 13.34 ล้านบาท คาดโอนเข้าบัญชีก่อนปีใหม่ - ผู้จัดการออนไลน์",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9aa3VPNy05YW9FRGQ3MVpnajhQN2R3Tkd5RTBIOWxzWU9YbEcwSllfSHE4cXBFMldpcVV4TGctSk9yLWdKbzVDWFpYdTFoaGh1VjlELTlHcDlxbmdR?oc=5",
+      "published_at": "2026-12-11 15:52",
+      "age_hours": 8.9,
+      "urgency": "recovery",
+      "province": "สมุทรสงคราม"
+    },
+    {
+      "title": "กรมชลฯ จับมือ GISTDA ใช้ดาวเทียม AI วางแผนบริหารน้ำ รับมือภัยแล้ง–น้ำท่วมปี 2570 - สยามรัฐ",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nTjFHQ0NRQzBpcTBMSVZZWWNkTUY0bW5VX3J4TWRjLXNjcFRCYlBsTW5SZnRhcU5xWjN3c0VLeGc1WjhLdVN2VmlTRGJzVXdEaUtj?oc=5",
+      "published_at": "2026-12-11 16:22",
+      "age_hours": 8.4,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
     {
-      "title": "กทม.ฝนตกห่าใหญ่ตั้งแต่เช้ามืด น้ำท่วมขังหลายจุด - อมรินทร์ทีวี ช่อง 34",
+      "title": "อุตุฯ เตือนฉบับ 9 อากาศแปรปรวน ใต้ฝนตกหนัก 12-15 ธ.ค. ระวังน้ำท่วมฉับพลัน - bangkokbiznews",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNWEVJU2kxaGFFNTN3b0FhcFpMaHJBSFNIMnhmS1psMVVMdjZtLWFzVnhubldBRlVkdEtQcnduWTNnd1ZNSllYU01KYWRsZy1QMUJ1U0hrNzlzWFJWcXhIVUJqbGhqekNkR2ZSemJ4YklnQ3JjUXc2bDB6T0ExZ1h4WllfVHphdmlGOC10SVV6MlUxeDNGb1RIZUk2b1AyRThoWjZSUkdVb1dPU1ZvZHA4U3dPZmllck9oam43WFNXWUd0amdVOF9xb1BOZ1Azak9CS3hNUkJDUExWZk44ZVFTMjRhaWZOWHVJb043a0NTSjFOM0xDMWNVUmlQbHdFOV9DUHhDRUprMWRwWlI0bTJyaXhpalQyUQ?oc=5",
-      "published_at": "2026-12-10 16:29",
-      "age_hours": 15.7,
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE13dm5zZ3ZVRzM3Q0dwXzdaSTR5QVlHU29vaDkxa1J6U0dOUlBYODNySjhmNmRpQ1ZlWWFybFl2MzdQbTlaVWMwY1cyOFVmTzJoNVlOY3RRYVg4N1NKZlphZHR6MllMQQ?oc=5",
+      "published_at": "2026-12-11 17:33",
+      "age_hours": 7.2,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "ประกาศอุตุฯ ฉบับ 8 เตือนอากาศแปรปรวน 12-15 ธ.ค. ฝนถล่มใต้ เสี่ยงน้ำท่วม - ไทยโพสต์",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiZU9HSkx5dkpYTEhmOXdCLUZSV05hRktfZFZUV1hrbUlzdkpsdENUYzd5d1lwYW9sTEZmNE9LSXA4T1lJYjlqcFgxZXhxekRwVTRQMzhmUlFYZw?oc=5",
+      "published_at": "2026-12-11 07:25",
+      "age_hours": 17.3,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "สมุทรสงคราม เกษตรกรยิ้มได้ ผ่านเกณฑ์รับเงินเยียวยาน้ำท่วม 1,298 ราย วงเงินช่วยเหลือกว่า 13.34 ล้านบาท คาดโอนเข้าบัญชี ธกส.ปลายเดือนนี้ - topnews.co.th",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2TFBiWE15YTAydTRNamUtbnZJdVEyVE5VTVlGLXBsR2cwdUxGYXZFRHc4bjVqTHNkWFVCTWRDVmdnSEswX2lKWi1LWHZyMWs?oc=5",
+      "published_at": "2026-12-11 16:52",
+      "age_hours": 7.9,
+      "urgency": "recovery",
+      "province": "สมุทรสงคราม"
+    },
+    {
+      "title": "ปชป. ซัด “อนุทิน-ทรงศักดิ์” หนีตอบปมบริหารวิกฤตน้ำท่วมผิดพลาด หยุดใช้ข้าราชการเป็นเกราะ - Thairath.co.th",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hYnRxWjhXY1VuRl9EeHRmNVpjNEtSU2gweXBsT3JXLW9EYTh2QUNzTTZUaXFXeFBqQ2UtNGdWczJkOUhjWGhteExfV1hOcUlvZEJXeFBpaXFOLWs?oc=5",
+      "published_at": "2026-12-11 16:39",
+      "age_hours": 8.1,
+      "urgency": "critical",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "ฝนถล่มซ้ำกาซ่า! น้ำท่วมเต็นท์ผู้พลัดถิ่น 1.2 แสนหลัง เซ่น 5 ศพ-สลดมีทารกด้วย | Khaosod - LINE TODAY",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RajNkQUlNcXlnVWdQdlZnYWtpOWIxS0MxaHRTRE5sTDdRcTJzQ05QaHNtS19DT2ozTU1lWVptV09PVGJtZkpGeDRXSUo4MWM2YjBQaWVB?oc=5",
+      "published_at": "2026-12-11 08:50",
+      "age_hours": 15.9,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "กทม. MOU ฝรั่งเศส! ปั้น ‘สุขุมวิทใต้’ เมืองต้นแบบรับมือน้ำท่วม ใช้ 3D Digital Twin จำลองเมือง - มติชนออนไลน์",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kMElybDdpSVNSOTJZcnN5WG5FNVBMM0trbVliTUtHTGhIWlVrbGJCdGxDZDNEVXBMaUtkd3BkMlEwLWZjdWpPVEV0bnI1OVJRM2t6Sjg5ejI?oc=5",
+      "published_at": "2026-12-11 15:17",
+      "age_hours": 9.5,
       "urgency": "warning",
       "province": "กรุงเทพฯ"
     },
     {
-      "title": "ชาวบ้านสระแก้วร้องค่าน้ำช่วงน้ำท่วมใหญ่ พุ่ง 5,000 บ. ท่วมเกือบ 2 ม. น้ำมาแรงจนบ้านพัง - ช่อง3",
+      "title": "กรมอุตุฯ ประกาศ ฉ.9 ภาคใต้รับมือฝนตกหนัก 12-15 ธ.ค. - Thai PBS",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50aHdXUDRtZENseWpHaW1JTDdYQ3Zqd3lGTXNodURZWVlPN0d0YmVxMTJGeTlyVUlLaDlSdUdhN09hRWowY3hJUksyYnp5VkN6R2R6ZTlXTGl3UQ?oc=5",
-      "published_at": "2026-12-10 10:11",
-      "age_hours": 22.0,
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2Rlc5LU9zajg3LXFKaEh6NnNNR19TTER4MkwxSVY5Q3BlRVhwMXl5dVA3aENPcFZ3aHdWc1BJbHVzd3dPN0JHeUhlNTZWRmM3TV9sWE55bmM?oc=5",
+      "published_at": "2026-12-11 19:42",
+      "age_hours": 5.1,
       "urgency": "warning",
-      "province": "สระแก้ว"
+      "province": "ภาพรวมประเทศ"
     },
     {
-      "title": "ฝนหลงฤดู ถล่มกรุงหน้าหนาว ชาวเมืองหวั่นน้ำท่วมซ้ำสอง อุตุฯ เตือนรับมืออากาศแปรปรวน - CH3Plus.com",
+      "title": "เทศบาลเมืองวารินชำราบ จังหวัดอุบลราชธานี จุดบรรจบมูล–ชี เมืองที่ท่วมทุกปี แต่น้ำใช้-น้ำดื่มไม่เคยขาด - มติชนออนไลน์",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Za0dULTNWcnVDTFd4cHdBQUFiODN1UW1INVRLNTc3LXQtZWVpM3EzUDBPUkF6M0otUHdYSktjblVBNnBYTmdRcVlnSXZGRlJaWHg0UHpjbG1FN1VxX2c?oc=5",
-      "published_at": "2026-12-10 11:52",
-      "age_hours": 20.3,
-      "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "อังกฤษใช้ธรรมชาติ สู้ “ภัยพิบัติ” พลิกสวนหน้าบ้านเป็นแก้มลิง - TNN Thailand",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9QakR4WjhYVEtWeGFTbGNIQ1lEaGdtamItS0dlWlY1T3FqU0gxSXE0RUYwb3ZmTVVwMVBFdjJLMFJpR0hjUXo2b2VRR0loOU5rWF9r?oc=5",
-      "published_at": "2026-12-10 14:25",
-      "age_hours": 17.8,
-      "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "“เจเศรษฐ์” แจงสภาฯ ยันรับมือน้ำท่วมเต็มกำลัง ปัดละเว้นหน้าที่ พร้อมโต้ปมฮั้วเลือก สว. อุทัยธานี - สยามรัฐ",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FSnhCUzc4YU5rZ3l0Nk43d1I5aWFnLVExRDFuQTJhNW1PT18zcnI1Zy1JUDZpdUVJMVFma3pIVXk1cmYyaE1iR0VPMlBGYm8?oc=5",
-      "published_at": "2026-12-10 07:02",
-      "age_hours": 25.2,
-      "urgency": "warning",
-      "province": "อุทัยธานี"
-    },
-    {
-      "title": "'เจเศรษฐ์' ปัดไร้แผนรับมืออุทกภัย สั่งซ้อมแผนตั้งแต่ เม.ย. ลั่นไม่เคยถอดบทเรียนผิด - ไทยโพสต์",
-      "source": "\"อุทกภัย\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tWTNxSFV4Sk5oR3Q5TXBaLTB0eUZJRjFfYjl3YTBraEJ2Rnd0aWxMSzVWb1lwMjJlTlBQQW53VVZ0dno5NXUxUTdvdUx0cEdYQ0xQMlJuY3k?oc=5",
-      "published_at": "2026-12-10 07:08",
-      "age_hours": 25.1,
-      "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "Heavy rain floods parts of Samut Prakan and Lat Krabang - Nation Thailand",
-      "source": "\"flood Thailand\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9UcFA0YWVDc0I3Q0c1TV9wa3J2UEpkYVc1QTkwMGxRcVNtNmJiTngxWEdsZjRHSkR3WWpQZU9lVUtoT2E0TER0REFhRm5ORVBRQjlWNWdEQm1iS0o5RXREdF9n?oc=5",
-      "published_at": "2026-12-10 09:09",
-      "age_hours": 23.1,
-      "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "Dems attack PM for flood 'disaster' - Bangkok Post",
-      "source": "\"flood Thailand\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWGdCN1cxVTFIT3phcmNrODBDVlFwdUs0b1doT1ZrTzhLajktU3pGLVI1UklTalpwZjJrQ2wtRm80TkJuZFVNWVdhNXd4V1ozdEFEdzI1OUVjZkNiSzRKRUZoc2NkTm9rWmxqakFFbk51U2RuUTFIdkhBaF9DYmlvZXFjRTE0dF9Jc2lsSWhZdVE?oc=5",
-      "published_at": "2026-12-10 05:14",
-      "age_hours": 27.0,
-      "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "ไว้วางใจ รบ.หนู ท่วมท้น จ่อ 350 กล้าธรรมเทเสียง ประชาชาติส่อแตก ทวี-กมลศักดิ์ สวน",
-      "source": "มติชนออนไลน์",
-      "url": "https://www.matichon.co.th/politics/news_6009991",
-      "published_at": "2026-12-10 21:00",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15ZmxoN3FwVzBCNU4wMFF3MVBGakFwU09jVjFLdnVOeDJPMHphclQ1VHBfSExyR3lnZ2VWU2drT1ZSZms0dGRISFRPOW4tTXJLOVRXU1RhWVhxeDE2SEFrdQ?oc=5",
+      "published_at": "2026-12-11 13:33",
       "age_hours": 11.2,
       "urgency": "warning",
+      "province": "อุบลราชธานี"
+    },
+    {
+      "title": "รัดเกล้า วิจารณ์อนุทิน-ทรงศักดิ์ เรื่องภัยพิบัติ ชี้ไม่ตอบตรงจุด - The Cloud",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQl8tWWMtQ0xnaUd1UG5DdENKLWxiMjdSQ09JSWs1eTBFQWN4SF9fd0ZHVGxCV0RKZlkyandpdEJlS2o1OEpXVUJFQUtjcE1EMktkeFlSUEc1emtqVTZLa3N0QldzS0pOajVJSHdwT3BYQlUtOGw4ZXVQNUN4UVA1MFppRWN6RlUzM1VndlRHUDVDWHhoYzRvWUJDT1hXQQ?oc=5",
+      "published_at": "2026-12-11 14:26",
+      "age_hours": 10.3,
+      "urgency": "warning",
       "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "ฤดูหนาวที่แปลว่า \"เปียก\" ฝนหลงฤดูซัดเปรี้ยง 1 ชม.ชลบุรีน้ำท่วมหนัก - อมรินทร์ทีวี ช่อง 34",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMHJDMjV0MWhCN3RIZlNQb1pyMzJQZG40VzZIb1ptX2pCSndWSmhKaGdnYW5lVWFwb29aV3ctR1QwVFUzaExtV1hOaHYwS1RUSEhxdXoxWjRGLU1ZNkRFLVFIMUhuMGVDdnpJMDBKSV9RekdOa2dySzFlMTFVMWVwYU5BTENacUdFZVR6Qm9yY19TMTFMemdJWFplWXNrRllZTHNkV1E1bEhGYWRCNTRZSHd5US12ODl0eVROWlJhZzJqUnZhbXVjWkZHamw1QkZvNmFBNlVVNU5YUQ?oc=5",
+      "published_at": "2026-12-11 19:19",
+      "age_hours": 5.4,
+      "urgency": "warning",
+      "province": "ชลบุรี"
+    },
+    {
+      "title": "คำเตือนเกี่ยวกับความเสี่ยงต่ออุทกภัยฉับพลันและดินถล่มในจังหวัดฮาติ๋งและกวางตรี - Vietnam.vn",
+      "source": "\"อุทกภัย\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNjc0WXhZSU9uazFMVnV4Q3l2ZDduUy1qRTV1MW5qd2FHbHZTVUJ4ckI3V2lLc0JBUjFuY2F3MkdwM3ZrRlZNenVoZGVQSEpnY012bXliVk9QbVk3NzVFWW5UQ1pZQ1lPTzVNaEdRV2FjaG13dTh0R0F6TS15dDRJbzlCZUgydC12YTJsaHU3c2o3ZGE1aFE?oc=5",
+      "published_at": "2026-12-11 13:46",
+      "age_hours": 11.0,
+      "urgency": "critical",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "สพป.ชัยนาท ผนึกกำลังจิตอาสาฟื้นฟูผืนป่าเขาขยาย สานต่อแนวคิด เขาทะเลทราย สู่เขาสวรรค์",
+      "source": "มติชนออนไลน์",
+      "url": "https://www.matichon.co.th/region/news_6011478",
+      "published_at": "2026-12-11 18:33",
+      "age_hours": 6.2,
+      "urgency": "recovery",
+      "province": "ชัยนาท"
     }
   ]
 }
