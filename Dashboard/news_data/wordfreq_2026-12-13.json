@@ -1,47 +1,61 @@
 {
   "date": "2026-12-13",
-  "article_count": 9,
-  "updated_at": "2026-12-13 01:51:44",
+  "article_count": 7,
+  "updated_at": "2026-12-13 15:40:38",
   "method": "tfidf",
   "note": "คำในข้อมูลนี้ผ่านการคัดกรองด้วย TF-IDF และเพิ่มน้ำหนักคำกลุ่มเฝ้าระวังน้ำท่วม",
   "word_categories": {
-    "ปิยะรัฐชย์": "general",
-    "ลงพื้นที่น่าน": "general",
-    "ไร่": "general"
+    "ปิยะรัฐชย์": "general"
   },
   "word_freq": {
     "th": {
-      "ปิยะรัฐชย์": 3,
-      "ลงพื้นที่น่าน": 3,
-      "ไร่": 3
+      "ปิยะรัฐชย์": 2
     },
-    "en": {
-      "vietnam": 2
-    },
+    "en": {},
     "combined": {
-      "ปิยะรัฐชย์": 100,
-      "ลงพื้นที่น่าน": 100,
-      "ไร่": 100,
-      "vietnam": 60
+      "ปิยะรัฐชย์": 100
     }
   },
   "tfidf_scores": {
     "th": {
-      "ปิยะรัฐชย์": 0.5152,
-      "ลงพื้นที่น่าน": 0.5152,
-      "ไร่": 0.5152
+      "ปิยะรัฐชย์": 0.4631
     },
-    "en": {
-      "vietnam": 4.4079
-    }
+    "en": {}
   },
   "articles_preview": [
+    {
+      "title": "รมช.ภัทรพงศ์ ลงพื้นที่นครสวรรค์-พิจิตร เดินหน้าแก้ปัญหาเส้นทางคมนาคมและน้ำท่วมอย่างยั่งยืน ชูประชาชนมีส่วนร่วมพัฒนาพื้นที่ - ภูมิใจ ไทย",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KWDdXN1hnYmJyQXNCUGlzVXYzanlDaTN1ZXJuMkVsMERJRGxSRWc3dTg1dmNTdEpJcjM4MTlkdFV2MnhzUUUyUGt2VQ?oc=5",
+      "published_at": "2026-12-13 18:11",
+      "age_hours": 4.5,
+      "urgency": "warning",
+      "province": "พิจิตร"
+    },
+    {
+      "title": "ปารากวัย อพยพประชาชนหนีน้ำท่วม - TNN Thailand",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE05MmdnWjFBYmNRS3Z6bUpKQUVzZzg1czFXZF9ja1BldTVHMUx0VTh4NzZUOUVhS3BIV1dyYmwwYVRVbFNmU2hYYU5tdjJkVHMwdTVz?oc=5",
+      "published_at": "2026-12-13 12:21",
+      "age_hours": 10.3,
+      "urgency": "critical",
+      "province": "ภาพรวมประเทศ"
+    },
     {
       "title": "ฝนถล่มซ้ำกาซ่า! น้ำท่วมเต็นท์ผู้พลัดถิ่น 1.2 แสนหลัง เซ่น 5 ศพ-สลดมีทารกด้วย | Khaosod - LINE TODAY",
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RajNkQUlNcXlnVWdQdlZnYWtpOWIxS0MxaHRTRE5sTDdRcTJzQ05QaHNtS19DT2ozTU1lWVptV09PVGJtZkpGeDRXSUo4MWM2YjBQaWVB?oc=5",
       "published_at": "2026-12-13 07:54",
-      "age_hours": 1.0,
+      "age_hours": 14.8,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "“ปิยะรัฐชย์” เร่งกู้ฝายน้ำย่าง รับมือท่วม-แล้ง ป้องพื้นที่เกษตร 4 พันไร่ - ไทยแทบลอยด์",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA1QUkxcThVTkZZZmxTekVDTHI0S2h4ZlhMamZ0LTJhQnVmcmdoZkRLQjFkYnpTVUpnZ1Fwbkh0WHNvNXU1ZTZNRnVkWWYtcWxM?oc=5",
+      "published_at": "2026-12-13 14:42",
+      "age_hours": 8.0,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
@@ -50,7 +64,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSkVpZ1BBdXF2R1Q5UmFYWk9jX3FsQ3RvVERVdXgwb2N1R29lLTZhVFl5ZUNrYzJIUHZ4NThmUmM2bnFpZzhlRDJMOXFLcGhVc3JpQkZaNHpheVRyUDRsODZyTkM1NmowdmU2N0haNzhoT2ZFaWVVSjlRVDlNQVFvdGtTLWZUS0o1ck9wbXRqdWJYQS04eDdVRDhn?oc=5",
       "published_at": "2026-12-13 08:24",
-      "age_hours": 0.5,
+      "age_hours": 14.3,
       "urgency": "recovery",
       "province": "ภาพรวมประเทศ"
     },
@@ -59,63 +73,18 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBOUk5GbzU5bE8zUnQ5cFVXVDVCeFUzWGNiM3VPTGtFVDNVUTBYX3hPMHFneDBfLUx4bDMxTE5CUU83clVqSm1SRzhnc0tyQ3R0bUtmTA?oc=5",
       "published_at": "2026-12-13 08:45",
-      "age_hours": 0.1,
+      "age_hours": 13.9,
       "urgency": "recovery",
       "province": "น่าน"
     },
     {
-      "title": "เหิมหนักกลางกรุง! รถบรรทุกลอบปล่อยของเหลวลงท่อสาธารณะย่านศรีนครินทร์ หวั่นเป็นสารพิษ!\n\nเกิดเหตุที่สร้างความกังวลให้กับประชาชนในพื้นที่เขตสวนหลวง กรุงเทพมหานคร หลังเฟซบุ๊ก “มาโนช วง",
+      "title": "อินโดนีเซียสั่งให้บริษัทสวนปลูก 2 แห่งจ่ายค่าชดเชย Rp4 ล้านล้าน จากการก่อให้เกิดน้ำท่วม - IDNFinancials",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMilAhBVV95cUxQcF9rS0RmajFOQ0pWeEt6M1ppOU5lTDFtalFKaVI1TmcxbE5KTVhOa294dXc4TmItNDJObkpPQWJqUlpabngySkVPdVRoUVdnT2RUdlpGM3U5MmstMEQzWW9BNTJxNlpPYUI2MnZBZzRoMzlrUTB5aFZIRHZ0RmhVczFkU3lQUHdoZzdrc3ZEdDB0U1d6Qms3UmRILU1WS1U1bVpNYWd0eHBIRWwxN2FBTDdRVUQ3a003MF9CVnozc0R2ZWVRMEVJeFNZc25RMloyUEIyVUREZS1lOTJ5Um54T3FpSG9UYU1iQ3ljQWhoRG5OMlgwa2U2MzR5Z3psSjVmQ3Vhb1NwVVBFVGlseXFfMkZJbVVWUzh6N2psaHMtSENBWEVpTUN6aHlfdFdpWEF1U1hsNHpKazFtdUlaTURseHNqRjVScmVTd25mdk0wSzNQWV9aaUphYnpiRVlhVmhHaHROTFhzV3hJbVBSVDBxbkU1M2FMM0xiN3lCSEFuZUY0S2NJd2VxMnZlbmdTT0FDSzN3UzBXUUhxeEtUOG10TDZidFJUVXNFTy1NUGJjTTFuTmcwb3pRSUs3QXRRbFdIVWN3UThGb1BhZ3E3RE4wVDlyZXVOcmItTGZ6NG5KcHg3MEZnSWI3NDNxS3Nvc21oYUpsV3c2VkFTMEozWFFINlBPOHBNaU9hRkJ1emppLTBPUmpYZWp4ZmxVbDZJc0ZweXBwQ19Fd0NhT3M1OHpDLUc4RG1STFh0Z08zRkQtSkdZdHFtaF9heFozd2w4VEV0cmxNODY2amJ6WENmUGJQaXp4RGJtV2N0SDVBMWpiUmlZUENiZFktdVo3SFh3OWs1WFVhYndXM0hqaGM4WFB4NllCdm9lbVYxZGNwUDNyM0ozVVpZazk3TXFjTl94Rmx3ZUVuWXdBREx0UmZhSUNCM2hycUQxeERTZHFKaGc2Q1I1OEJlTGRRblNqbEZhbWpEbDhOZ25YZ2xrSU15alF6WUpDNnROelBXWFZ1c1FQcmFCbEVkczZ6Ym5GcWtkUTRzN2xiVC1kYXhkTG0xdTFYWVJVS3dRZFhKX25xUmV2RnpHOGN4Q002cEpVZ3FFWWphU1c4UTBHb3BBTFh5amlHWTZCTFVkMWlQQWE5dk9ySTFlcTFZd2huU3lxaFZxUEZXUFU0cDM4RGU4TjVNaHpoUnluR1liRUF5WVluRkUtcjB0d0RWYzFsM0NRZGhHeUlxaVNNTExPWlJfeHF1NWFQR3loeC03VTFHd3I1SnJmSVJCZ2hsUTc2UmFTeFJzU3RhWERpaHpHLVFzU2JYVGUzU0F0bkp2cVpZZ1ZqVklOdFBRMldzdTdnLUFFMUNHd3lMeW41U1owTGluZFp5OXUtTzBEY1g?oc=5",
-      "published_at": "2026-12-12 13:00",
-      "age_hours": 19.9,
-      "urgency": "warning",
-      "province": "กรุงเทพฯ"
-    },
-    {
-      "title": "เตือน น้ำทะเลหนุนสูงวันนี้ ถนนเลียบคลองสหกรณ์ ไหล่ทางทรุด น้ำท่วม - bangkokbiznews",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02Mmt3WHNXSUdQbmVsbGp5QlRlSHdqWG5iTDFObkdtX0J3M05sclliSUowbGNEbW55M0NHdHpNWEwtd3dSczBUOFI5d2hsWmlfNk5INWhVTjVTc296NlFHbGhBb3o5Zw?oc=5",
-      "published_at": "2026-12-12 10:11",
-      "age_hours": 22.7,
+      "url": "https://news.google.com/rss/articles/CBMiiwhBVV95cUxNbmFFUmFldU80OEZtSjB1a0FOd0R1dk5TZHlEZDRrRExRWmJJc0VuS3IxekdBV1FibjVTcXF6d3JhZ0pWYlMwMWV2NXVia253UFlaV3phMTlTZjNHV0ItMmxacGphUkdmdHAtZWJwUTIySEduTTZtVXQxbDdWZ0s5X3VjMHEwNFo1X2EtZjZiaDJqU0ZxRlU1bEhHQjZzUTVUbTJNb0x4RE9DaHRjZTNETkl1Z3ZReW95dUQ4ZmpvZ0cxSzE0VmRtbUlscFRLTEs5UFZpTTF5Wk96TUN5V29oLUhJVktoRzR3ZmIzUEtrYWY5ckNnTnhaM09EQ2VtS0M5a0VLWVhXaWVZaDZWNkNPRWpnaDV6TjBHLWw2dzFveC1nTVJ2Y3VJdm00TEpVWEYySDBZNFdRLUhZQVVUcHpkaEpwRHdQV2ZyQVNpTXFsRzBtYmxBSEMycUFPRmVyR05uUER6VVZtZ3FNS3lRaGhUaTVDdmtlcmY3cnFCY1ZfS3pLVkRpZjRHNmpwOXBMMkpDek4wTlMzUTdQQXZtSWhwMnBHVjVLUmxaTTVqbTV3U3ozS3BqaW8xMmlFQ2djaVYySWdJNWFxVVUwVHVQc1d4N2lfVXItRGp1Q1FURm5LMExKTDVjS3NMS0VpckV1b0RzbHZ6UmdoNFNXZGw0LUFmQzlEUmlpSXZzMklKNzFuVTU3REpSRmZ3ZVV5bjFheFg1NS1fVm5yV1g1Q3hVVkRSdTF2MnJ3cTM0eHAtN0dDa2RxNHZPbWZmbkRSSjhxYUFJd2FsZFVHX0hVSGVjMk94T2FfUGhoa29rMkJ6YzVnaFR2N29jN1QzaWJuRG1OSGlLRXBwMDZ6ZVgwb3ptNXF6OXFSWjAtY3U0ck5GcS1YLUd6b2dRdGVhVENTZ1hLNXJwbEdocWRhdFdlZjRMNXk1SnpZRFVWdTRkMUZHcEJoVmV0eldCb0VvVlJnYi1SREFsTkoxNkJUakdhRGNra2lucEFGbDJqTURhT1FnMnFMdTE0U1RwcGQwNHF6MU5BSTdyd1FWRW01R1MtdU5YS3Joak51ZlFQTFlLVVg2RDQ3U2hkNkFybTA5ODY2cFBSWmxIQzNzRjQxb3RTSlJfUnBjeFNsbk1iYnpucTZ6RjJPQUFqRUJKSkRnZldDNXViamRCdjBIV3U2djE0Y1AtYldRNTBRR0dPNWJsQUxBUklmb3JSdFloU2tONFVmdlhVSG5PRENVc0NNYUNVdEZia0R2d0xDQjR5NWJIaURxSGNRb1BtelNuNXF2OG05eHhaeHZTbFkzeDRISDYzWHFfRlZDX1JVUGdnWlhVVGZmYmt2T21aNGZRVWluZmdVWFZkaWpWQWRFV0tQdy1wdkU?oc=5",
+      "published_at": "2026-12-13 14:14",
+      "age_hours": 8.4,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "“ปิยะรัฐชย์” ลงพื้นที่น่าน สั่งเร่งฟื้นฟูฝายน้ำย่างหลังอุทกภัย เพิ่มประสิทธิภาพการบริหารจัดการน้ำท่วม - น้ำแล้ง พร้อมดูแลพื้นที่เกษตรกว่า 4,000 ไร่ - banmuang.co.th",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTZ3N3VEMyTk5NNlFFOFlYZWhJUTh4czhvUDY2aEJIYlRUMzA1d1FBUzk5V29iZ3BjZEpYdTk1eG9hVy00WkcxM3FLWEhTb09OM1lmbnI1T1ZEQQ?oc=5",
-      "published_at": "2026-12-12 20:22",
-      "age_hours": 12.5,
-      "urgency": "recovery",
-      "province": "น่าน"
-    },
-    {
-      "title": "แม่กลอง เผยยอดเยียวยาน้ำท่วมกว่า 13 ล้านบาท รอเคาะงบฯ คาดถึงมือเกษตรกรปลายปีนี้ - เดลินิวส์",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81VURqOURpeHc4ZWRIeFAtNy1CV2RYMW9kbkp5R3NfN3I3eUNua1NwYm1EejhfSDNQTXhSR2NQU3N4MXE3VnM4OFFMekMzcXJwaGNV?oc=5",
-      "published_at": "2026-12-12 08:46",
-      "age_hours": 24.1,
-      "urgency": "recovery",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "โครงการควบคุมอุทกภัยมูลค่า 10 ล้านล้านดองในนครโฮจิมินห์กำลังจะเปิดใช้งานอย่างเป็นทางการ - Vietnam.vn",
-      "source": "\"อุทกภัย\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQkpkUUxwSmllbjhoUEhMOVFUcUNPY0s3TWQwcFl4Rl9BTm0yaDJBdU91RFI1VGd0TXFvUVhvZDA1Z3RBZUstSkJIVUFyRHpWYWVoNzhzanZIRzR4S1k4ejhNbU16Yk5QcmdIWlJLVllvR0dGYmQ1TmY1M3M3eHI0WVNlYlIxUmlf?oc=5",
-      "published_at": "2026-12-12 19:19",
-      "age_hours": 13.5,
-      "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "สภาพอากาศวันนี้ 13 ธ.ค. 69 ภาคใต้ตอนล่างยังมีฝนหนัก ภาคเหนือ-อีสาน อากาศเย็นในตอนเช้า",
-      "source": "ข่าวไทยรัฐออนไลน์ - ข่าวข่าว",
-      "url": "https://www.thairath.co.th/news/local/2977988",
-      "published_at": "2026-12-13 07:57",
-      "age_hours": 0.9,
-      "urgency": "warning",
-      "province": "กรุงเทพฯ"
     }
   ]
 }
