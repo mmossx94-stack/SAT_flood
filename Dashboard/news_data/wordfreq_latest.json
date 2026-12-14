@@ -1,23 +1,27 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "article_count": 7,
-  "updated_at": "2026-12-13 15:40:38",
+  "updated_at": "2026-12-14 06:09:10",
   "method": "tfidf",
   "note": "คำในข้อมูลนี้ผ่านการคัดกรองด้วย TF-IDF และเพิ่มน้ำหนักคำกลุ่มเฝ้าระวังน้ำท่วม",
   "word_categories": {
+    "พันไร่": "general",
     "ปิยะรัฐชย์": "general"
   },
   "word_freq": {
     "th": {
+      "พันไร่": 2,
       "ปิยะรัฐชย์": 2
     },
     "en": {},
     "combined": {
+      "พันไร่": 100,
       "ปิยะรัฐชย์": 100
     }
   },
   "tfidf_scores": {
     "th": {
+      "พันไร่": 0.6131,
       "ปิยะรัฐชย์": 0.4631
     },
     "en": {}
@@ -28,26 +32,26 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KWDdXN1hnYmJyQXNCUGlzVXYzanlDaTN1ZXJuMkVsMERJRGxSRWc3dTg1dmNTdEpJcjM4MTlkdFV2MnhzUUUyUGt2VQ?oc=5",
       "published_at": "2026-12-13 18:11",
-      "age_hours": 4.5,
+      "age_hours": 19.0,
       "urgency": "warning",
       "province": "พิจิตร"
     },
     {
-      "title": "ปารากวัย อพยพประชาชนหนีน้ำท่วม - TNN Thailand",
+      "title": "ผวาน้ำท่วม เมียนมาถมดินรุกล้ำแม่น้ำสาย - ช่อง 7",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE05MmdnWjFBYmNRS3Z6bUpKQUVzZzg1czFXZF9ja1BldTVHMUx0VTh4NzZUOUVhS3BIV1dyYmwwYVRVbFNmU2hYYU5tdjJkVHMwdTVz?oc=5",
-      "published_at": "2026-12-13 12:21",
-      "age_hours": 10.3,
-      "urgency": "critical",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1USzFSNEQ5UFBSSC1KX013dm1CT0pIcXVPTTJEV3NDWl9iQkpqdE5Zb29uZXhZLXFjd3lRRFNVdEJrZ2lqNElLeGc3Zw?oc=5",
+      "published_at": "2026-12-14 09:08",
+      "age_hours": 4.0,
+      "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
     {
-      "title": "ฝนถล่มซ้ำกาซ่า! น้ำท่วมเต็นท์ผู้พลัดถิ่น 1.2 แสนหลัง เซ่น 5 ศพ-สลดมีทารกด้วย | Khaosod - LINE TODAY",
+      "title": "‘มัลดีฟส์’ ประกาศภัยพิบัติแห่งชาติ เจอ ‘ไซโคลนคานี’ ถล่ม อพยพประชาชนกว่า 5,000 คน | The Bangkok Insight - LINE TODAY",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RajNkQUlNcXlnVWdQdlZnYWtpOWIxS0MxaHRTRE5sTDdRcTJzQ05QaHNtS19DT2ozTU1lWVptV09PVGJtZkpGeDRXSUo4MWM2YjBQaWVB?oc=5",
-      "published_at": "2026-12-13 07:54",
-      "age_hours": 14.8,
-      "urgency": "warning",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44djZGNGtISE44M3g5aHdKV2tJUmstdGMwU0REYndGa3pBRktjc1JXU0NlbkZvajRyT2JMN3ZFaWxuSm0wQnBhUmVuMlRMNXNEMWtaSExn?oc=5",
+      "published_at": "2026-12-14 06:14",
+      "age_hours": 6.9,
+      "urgency": "critical",
       "province": "ภาพรวมประเทศ"
     },
     {
@@ -55,36 +59,36 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA1QUkxcThVTkZZZmxTekVDTHI0S2h4ZlhMamZ0LTJhQnVmcmdoZkRLQjFkYnpTVUpnZ1Fwbkh0WHNvNXU1ZTZNRnVkWWYtcWxM?oc=5",
       "published_at": "2026-12-13 14:42",
-      "age_hours": 8.0,
+      "age_hours": 22.4,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
     {
-      "title": "อุปกรณ์ช่วยเหลือผู้ประสบภัยน้ำท่วมที่ไม่ต้องใช้อินเทอร์เน็ต พัฒนาโดยกลุ่มนักศึกษาหญิงในนครโฮจิมินห์ - Vietnam.vn",
+      "title": "ระดับน้ำทะเลที่สูงขึ้น – สัญญาณเตือนภัยสำหรับพื้นที่ต่ำ - Vietnam.vn",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSkVpZ1BBdXF2R1Q5UmFYWk9jX3FsQ3RvVERVdXgwb2N1R29lLTZhVFl5ZUNrYzJIUHZ4NThmUmM2bnFpZzhlRDJMOXFLcGhVc3JpQkZaNHpheVRyUDRsODZyTkM1NmowdmU2N0haNzhoT2ZFaWVVSjlRVDlNQVFvdGtTLWZUS0o1ck9wbXRqdWJYQS04eDdVRDhn?oc=5",
-      "published_at": "2026-12-13 08:24",
-      "age_hours": 14.3,
-      "urgency": "recovery",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9TY0tOc1JqOGlSYm13ZXlvb1FTendYclJjVWRRbF9UNlhkcmFwaGtySE5SRWoxWTdocWhPdV9wbW53dkZ1MnlYYnlERFowWTFQeUlGV01OZXZ4MkhVWXh4Z2p5Q0lCV3Qyc3hIWGNaSzlsSDVQSkVBa2ZfZ0Rydw?oc=5",
+      "published_at": "2026-12-14 07:26",
+      "age_hours": 5.7,
+      "urgency": "warning",
       "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "เครือข่ายสภาองค์กรชุมชนสงขลาผนึกกำลังรับมือปม \"โซล่าฟาร์ม-โรงไฟฟ้าขยะ\" จี้รับผิดชอบน้ำท่วมพื้นที่เกษตรกว่า 3 พันไร่ เตรียมเปิดเวทีใหญ่ ม.ค. 70 - ผู้จัดการออนไลน์",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1tVWg3S2dORDRidUxBNGRuZkkzaFJSWXpCdjhDWVR4QTVXOEdZNjMxdWMtT3hneXQwSWl6Ri1qNnRVczBvVWJmRjhueWNOVTd3aW45bGRBLU0wWlRt?oc=5",
+      "published_at": "2026-12-13 13:02",
+      "age_hours": 24.1,
+      "urgency": "warning",
+      "province": "สงขลา"
     },
     {
       "title": "“ปิยะรัฐชย์” ลงพื้นที่น่าน ติดตามฟื้นฟูฝายน้ำย่าง เร่งเพิ่มประสิทธิภาพบริหารจัดการน้ำ แก้ปัญหาน้ำท่วม–ภัยแล้ง ช่วยเหลือประชาชนและเกษตรกรกว่า 2,400 ครัวเรือน ครอบคลุมพื้นที่เกษตรกว่",
-      "source": "\"น้ำท่วม\" - Google News",
+      "source": "\"ฟื้นฟู น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBOUk5GbzU5bE8zUnQ5cFVXVDVCeFUzWGNiM3VPTGtFVDNVUTBYX3hPMHFneDBfLUx4bDMxTE5CUU83clVqSm1SRzhnc0tyQ3R0bUtmTA?oc=5",
       "published_at": "2026-12-13 08:45",
-      "age_hours": 13.9,
+      "age_hours": 28.4,
       "urgency": "recovery",
       "province": "น่าน"
-    },
-    {
-      "title": "อินโดนีเซียสั่งให้บริษัทสวนปลูก 2 แห่งจ่ายค่าชดเชย Rp4 ล้านล้าน จากการก่อให้เกิดน้ำท่วม - IDNFinancials",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiiwhBVV95cUxNbmFFUmFldU80OEZtSjB1a0FOd0R1dk5TZHlEZDRrRExRWmJJc0VuS3IxekdBV1FibjVTcXF6d3JhZ0pWYlMwMWV2NXVia253UFlaV3phMTlTZjNHV0ItMmxacGphUkdmdHAtZWJwUTIySEduTTZtVXQxbDdWZ0s5X3VjMHEwNFo1X2EtZjZiaDJqU0ZxRlU1bEhHQjZzUTVUbTJNb0x4RE9DaHRjZTNETkl1Z3ZReW95dUQ4ZmpvZ0cxSzE0VmRtbUlscFRLTEs5UFZpTTF5Wk96TUN5V29oLUhJVktoRzR3ZmIzUEtrYWY5ckNnTnhaM09EQ2VtS0M5a0VLWVhXaWVZaDZWNkNPRWpnaDV6TjBHLWw2dzFveC1nTVJ2Y3VJdm00TEpVWEYySDBZNFdRLUhZQVVUcHpkaEpwRHdQV2ZyQVNpTXFsRzBtYmxBSEMycUFPRmVyR05uUER6VVZtZ3FNS3lRaGhUaTVDdmtlcmY3cnFCY1ZfS3pLVkRpZjRHNmpwOXBMMkpDek4wTlMzUTdQQXZtSWhwMnBHVjVLUmxaTTVqbTV3U3ozS3BqaW8xMmlFQ2djaVYySWdJNWFxVVUwVHVQc1d4N2lfVXItRGp1Q1FURm5LMExKTDVjS3NMS0VpckV1b0RzbHZ6UmdoNFNXZGw0LUFmQzlEUmlpSXZzMklKNzFuVTU3REpSRmZ3ZVV5bjFheFg1NS1fVm5yV1g1Q3hVVkRSdTF2MnJ3cTM0eHAtN0dDa2RxNHZPbWZmbkRSSjhxYUFJd2FsZFVHX0hVSGVjMk94T2FfUGhoa29rMkJ6YzVnaFR2N29jN1QzaWJuRG1OSGlLRXBwMDZ6ZVgwb3ptNXF6OXFSWjAtY3U0ck5GcS1YLUd6b2dRdGVhVENTZ1hLNXJwbEdocWRhdFdlZjRMNXk1SnpZRFVWdTRkMUZHcEJoVmV0eldCb0VvVlJnYi1SREFsTkoxNkJUakdhRGNra2lucEFGbDJqTURhT1FnMnFMdTE0U1RwcGQwNHF6MU5BSTdyd1FWRW01R1MtdU5YS3Joak51ZlFQTFlLVVg2RDQ3U2hkNkFybTA5ODY2cFBSWmxIQzNzRjQxb3RTSlJfUnBjeFNsbk1iYnpucTZ6RjJPQUFqRUJKSkRnZldDNXViamRCdjBIV3U2djE0Y1AtYldRNTBRR0dPNWJsQUxBUklmb3JSdFloU2tONFVmdlhVSG5PRENVc0NNYUNVdEZia0R2d0xDQjR5NWJIaURxSGNRb1BtelNuNXF2OG05eHhaeHZTbFkzeDRISDYzWHFfRlZDX1JVUGdnWlhVVGZmYmt2T21aNGZRVWluZmdVWFZkaWpWQWRFV0tQdy1wdkU?oc=5",
-      "published_at": "2026-12-13 14:14",
-      "age_hours": 8.4,
-      "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
     }
   ]
 }
