@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-15",
+  "article_count": 7,
+  "updated_at": "2026-12-15 04:37:42",
+  "method": "tfidf",
+  "note": "คำในข้อมูลนี้ผ่านการคัดกรองด้วย TF-IDF และเพิ่มน้ำหนักคำกลุ่มเฝ้าระวังน้ำท่วม",
+  "word_categories": {},
+  "word_freq": {
+    "th": {},
+    "en": {},
+    "combined": {}
+  },
+  "tfidf_scores": {
+    "th": {},
+    "en": {}
+  },
+  "articles_preview": [
+    {
+      "title": "“ภัทรพงศ์” ลงพื้นที่นครสวรรค์ - พิจิตร เดินหน้าแก้ปัญหาเส้นทางคมนาคมและน้ำท่วมอย่างยั่งยืน มุ่งส่งเสริมการมีส่วนร่วมของประชาชนในโครงการทางหลวง สอดรับกับความต้องการของคนพื้นที่ - สว",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8xVDZ6Zk9RVks1SmZra0NJWkZFX0xxY2s4aHRDNkVkb184Vi1mVmFQSHNNRHBPbDloQ3ZqUHpDYjJEa21fbl92WmN1WVZTQQ?oc=5",
+      "published_at": "2026-12-15 00:08",
+      "age_hours": 11.5,
+      "urgency": "warning",
+      "province": "พิจิตร"
+    },
+    {
+      "title": "แขวงทางหลวงอุตรดิตถ์เร่งแก้น้ำท่วมขัง! เดินหน้าสร้างระบบระบายน้ำถาวร ทางหลวง 1045 - สยามรัฐ",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBQVXhIZDNlc1VVM3VtZkdKRkxKeDZJRUhWb244cFJGdUVPWG1wY0lualNHS0VZelB5b1ltYW84Rkx3T3g2S2VzbW1qMVJodlE?oc=5",
+      "published_at": "2026-12-14 17:39",
+      "age_hours": 18.0,
+      "urgency": "warning",
+      "province": "อุตรดิตถ์"
+    },
+    {
+      "title": "การแจ้งเตือนคุณภาพอากาศภายในอาคาร: น้ำท่วมในฟลอริดาและสหรัฐอเมริกาตะวันออกเฉียงใต้ - IQAir",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU28xSGt4M3ZpVmJ2S3lLdmF4cGJ6Q1JiVWZZekRheWpWSm1kVl9lbEEzYWZzeWsxd1FGUFBOelZLSFZsNlBVUk5JVnFJOWZ3cmJtOTg0TVFTLW55M0doNjlMM25RZ0hycGx3RzQzSnd6a1lld3RSS1JhdDhKbm43LTZ1SXpKR3M5NGVuUV9mWGF5dVRtOHZQVg?oc=5",
+      "published_at": "2026-12-14 18:12",
+      "age_hours": 17.4,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "ผวาน้ำท่วม เมียนมาถมดินรุกล้ำแม่น้ำสาย จ.เชียงราย - ช่อง 7",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1mbmpwSENVaTdtWmZ3NWNkNnBtVUxiaTdCMjVtT1BaZFBycEFfV0trYlNzWG45VjNZVGZSeXBDM0VUaDRudm0wVVZUZw?oc=5",
+      "published_at": "2026-12-14 14:13",
+      "age_hours": 21.4,
+      "urgency": "warning",
+      "province": "เชียงราย"
+    },
+    {
+      "title": "ชาวบ้านราชบุรีโอด! น้ำขี้หมูท่วมบ้าน 4 เดือนไร้หน่วยงานรัฐเหลียวแล ปัญหาสุขภาพรุมเร้า - 77 ข่าวเด็ด",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kQUdiakdsZ0NiWHBzZ2xaUVJBcFJ2T29XaUJIRWRnSGlvWktaUHRYV0otWEFxVUdndkZxbjRhZldpWGNvQ21zZHlxaFFDeHJLYVp6LVMtYnZWMnZmYjhaWnk3cndSXy1Xazh3?oc=5",
+      "published_at": "2026-12-14 17:02",
+      "age_hours": 18.6,
+      "urgency": "warning",
+      "province": "ราชบุรี"
+    },
+    {
+      "title": "“ธีรรัตน์” ลุยแม่สาย เร่งขุดลอกแม่น้ำสาย แก้น้ำท่วม–ภัยแล้ง จับตาเจรจาเมียนมา - สยามรัฐ",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9hME9jQnlZeG5IazBtVC1uRjZaSUJzdVhLVDN4Y0xhN25iU3Y3azJRbFdLbmlRNHdZV3BId3M0TWFQeDlOR25oM1BrQTdaeXc?oc=5",
+      "published_at": "2026-12-14 18:32",
+      "age_hours": 17.1,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "ปภ.-ออมสิน โอนแล้ว เงินเยียวยาน้ำท่วมกว่า 124 ล้านบาท ครอบคลุม 14 จว. | มุมข่าว - LINE TODAY",
+      "source": "\"อุทกภัย\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4cDBsaVNfMWNNUFVQczRsVng3cXd2NER2bUx1ekpQZlRLYWJtS0NPRHUycWgzWVpPVXozNzJwU19hRHJJNVg0TFFadXFydUl2SWtiVHZB?oc=5",
+      "published_at": "2026-12-14 17:01",
+      "age_hours": 18.6,
+      "urgency": "recovery",
+      "province": "ภาพรวมประเทศ"
+    }
+  ]
+}

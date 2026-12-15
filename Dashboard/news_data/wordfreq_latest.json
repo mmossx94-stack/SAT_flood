@@ -1,94 +1,82 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "article_count": 7,
-  "updated_at": "2026-12-14 06:09:10",
+  "updated_at": "2026-12-15 04:37:42",
   "method": "tfidf",
   "note": "คำในข้อมูลนี้ผ่านการคัดกรองด้วย TF-IDF และเพิ่มน้ำหนักคำกลุ่มเฝ้าระวังน้ำท่วม",
-  "word_categories": {
-    "พันไร่": "general",
-    "ปิยะรัฐชย์": "general"
-  },
+  "word_categories": {},
   "word_freq": {
-    "th": {
-      "พันไร่": 2,
-      "ปิยะรัฐชย์": 2
-    },
+    "th": {},
     "en": {},
-    "combined": {
-      "พันไร่": 100,
-      "ปิยะรัฐชย์": 100
-    }
+    "combined": {}
   },
   "tfidf_scores": {
-    "th": {
-      "พันไร่": 0.6131,
-      "ปิยะรัฐชย์": 0.4631
-    },
+    "th": {},
     "en": {}
   },
   "articles_preview": [
     {
-      "title": "รมช.ภัทรพงศ์ ลงพื้นที่นครสวรรค์-พิจิตร เดินหน้าแก้ปัญหาเส้นทางคมนาคมและน้ำท่วมอย่างยั่งยืน ชูประชาชนมีส่วนร่วมพัฒนาพื้นที่ - ภูมิใจ ไทย",
+      "title": "“ภัทรพงศ์” ลงพื้นที่นครสวรรค์ - พิจิตร เดินหน้าแก้ปัญหาเส้นทางคมนาคมและน้ำท่วมอย่างยั่งยืน มุ่งส่งเสริมการมีส่วนร่วมของประชาชนในโครงการทางหลวง สอดรับกับความต้องการของคนพื้นที่ - สว",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KWDdXN1hnYmJyQXNCUGlzVXYzanlDaTN1ZXJuMkVsMERJRGxSRWc3dTg1dmNTdEpJcjM4MTlkdFV2MnhzUUUyUGt2VQ?oc=5",
-      "published_at": "2026-12-13 18:11",
-      "age_hours": 19.0,
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8xVDZ6Zk9RVks1SmZra0NJWkZFX0xxY2s4aHRDNkVkb184Vi1mVmFQSHNNRHBPbDloQ3ZqUHpDYjJEa21fbl92WmN1WVZTQQ?oc=5",
+      "published_at": "2026-12-15 00:08",
+      "age_hours": 11.5,
       "urgency": "warning",
       "province": "พิจิตร"
     },
     {
-      "title": "ผวาน้ำท่วม เมียนมาถมดินรุกล้ำแม่น้ำสาย - ช่อง 7",
+      "title": "แขวงทางหลวงอุตรดิตถ์เร่งแก้น้ำท่วมขัง! เดินหน้าสร้างระบบระบายน้ำถาวร ทางหลวง 1045 - สยามรัฐ",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1USzFSNEQ5UFBSSC1KX013dm1CT0pIcXVPTTJEV3NDWl9iQkpqdE5Zb29uZXhZLXFjd3lRRFNVdEJrZ2lqNElLeGc3Zw?oc=5",
-      "published_at": "2026-12-14 09:08",
-      "age_hours": 4.0,
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBQVXhIZDNlc1VVM3VtZkdKRkxKeDZJRUhWb244cFJGdUVPWG1wY0lualNHS0VZelB5b1ltYW84Rkx3T3g2S2VzbW1qMVJodlE?oc=5",
+      "published_at": "2026-12-14 17:39",
+      "age_hours": 18.0,
+      "urgency": "warning",
+      "province": "อุตรดิตถ์"
+    },
+    {
+      "title": "การแจ้งเตือนคุณภาพอากาศภายในอาคาร: น้ำท่วมในฟลอริดาและสหรัฐอเมริกาตะวันออกเฉียงใต้ - IQAir",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU28xSGt4M3ZpVmJ2S3lLdmF4cGJ6Q1JiVWZZekRheWpWSm1kVl9lbEEzYWZzeWsxd1FGUFBOelZLSFZsNlBVUk5JVnFJOWZ3cmJtOTg0TVFTLW55M0doNjlMM25RZ0hycGx3RzQzSnd6a1lld3RSS1JhdDhKbm43LTZ1SXpKR3M5NGVuUV9mWGF5dVRtOHZQVg?oc=5",
+      "published_at": "2026-12-14 18:12",
+      "age_hours": 17.4,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
     {
-      "title": "‘มัลดีฟส์’ ประกาศภัยพิบัติแห่งชาติ เจอ ‘ไซโคลนคานี’ ถล่ม อพยพประชาชนกว่า 5,000 คน | The Bangkok Insight - LINE TODAY",
+      "title": "ผวาน้ำท่วม เมียนมาถมดินรุกล้ำแม่น้ำสาย จ.เชียงราย - ช่อง 7",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44djZGNGtISE44M3g5aHdKV2tJUmstdGMwU0REYndGa3pBRktjc1JXU0NlbkZvajRyT2JMN3ZFaWxuSm0wQnBhUmVuMlRMNXNEMWtaSExn?oc=5",
-      "published_at": "2026-12-14 06:14",
-      "age_hours": 6.9,
-      "urgency": "critical",
-      "province": "ภาพรวมประเทศ"
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1mbmpwSENVaTdtWmZ3NWNkNnBtVUxiaTdCMjVtT1BaZFBycEFfV0trYlNzWG45VjNZVGZSeXBDM0VUaDRudm0wVVZUZw?oc=5",
+      "published_at": "2026-12-14 14:13",
+      "age_hours": 21.4,
+      "urgency": "warning",
+      "province": "เชียงราย"
     },
     {
-      "title": "“ปิยะรัฐชย์” เร่งกู้ฝายน้ำย่าง รับมือท่วม-แล้ง ป้องพื้นที่เกษตร 4 พันไร่ - ไทยแทบลอยด์",
+      "title": "ชาวบ้านราชบุรีโอด! น้ำขี้หมูท่วมบ้าน 4 เดือนไร้หน่วยงานรัฐเหลียวแล ปัญหาสุขภาพรุมเร้า - 77 ข่าวเด็ด",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA1QUkxcThVTkZZZmxTekVDTHI0S2h4ZlhMamZ0LTJhQnVmcmdoZkRLQjFkYnpTVUpnZ1Fwbkh0WHNvNXU1ZTZNRnVkWWYtcWxM?oc=5",
-      "published_at": "2026-12-13 14:42",
-      "age_hours": 22.4,
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kQUdiakdsZ0NiWHBzZ2xaUVJBcFJ2T29XaUJIRWRnSGlvWktaUHRYV0otWEFxVUdndkZxbjRhZldpWGNvQ21zZHlxaFFDeHJLYVp6LVMtYnZWMnZmYjhaWnk3cndSXy1Xazh3?oc=5",
+      "published_at": "2026-12-14 17:02",
+      "age_hours": 18.6,
+      "urgency": "warning",
+      "province": "ราชบุรี"
+    },
+    {
+      "title": "“ธีรรัตน์” ลุยแม่สาย เร่งขุดลอกแม่น้ำสาย แก้น้ำท่วม–ภัยแล้ง จับตาเจรจาเมียนมา - สยามรัฐ",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9hME9jQnlZeG5IazBtVC1uRjZaSUJzdVhLVDN4Y0xhN25iU3Y3azJRbFdLbmlRNHdZV3BId3M0TWFQeDlOR25oM1BrQTdaeXc?oc=5",
+      "published_at": "2026-12-14 18:32",
+      "age_hours": 17.1,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
     {
-      "title": "ระดับน้ำทะเลที่สูงขึ้น – สัญญาณเตือนภัยสำหรับพื้นที่ต่ำ - Vietnam.vn",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9TY0tOc1JqOGlSYm13ZXlvb1FTendYclJjVWRRbF9UNlhkcmFwaGtySE5SRWoxWTdocWhPdV9wbW53dkZ1MnlYYnlERFowWTFQeUlGV01OZXZ4MkhVWXh4Z2p5Q0lCV3Qyc3hIWGNaSzlsSDVQSkVBa2ZfZ0Rydw?oc=5",
-      "published_at": "2026-12-14 07:26",
-      "age_hours": 5.7,
-      "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "เครือข่ายสภาองค์กรชุมชนสงขลาผนึกกำลังรับมือปม \"โซล่าฟาร์ม-โรงไฟฟ้าขยะ\" จี้รับผิดชอบน้ำท่วมพื้นที่เกษตรกว่า 3 พันไร่ เตรียมเปิดเวทีใหญ่ ม.ค. 70 - ผู้จัดการออนไลน์",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1tVWg3S2dORDRidUxBNGRuZkkzaFJSWXpCdjhDWVR4QTVXOEdZNjMxdWMtT3hneXQwSWl6Ri1qNnRVczBvVWJmRjhueWNOVTd3aW45bGRBLU0wWlRt?oc=5",
-      "published_at": "2026-12-13 13:02",
-      "age_hours": 24.1,
-      "urgency": "warning",
-      "province": "สงขลา"
-    },
-    {
-      "title": "“ปิยะรัฐชย์” ลงพื้นที่น่าน ติดตามฟื้นฟูฝายน้ำย่าง เร่งเพิ่มประสิทธิภาพบริหารจัดการน้ำ แก้ปัญหาน้ำท่วม–ภัยแล้ง ช่วยเหลือประชาชนและเกษตรกรกว่า 2,400 ครัวเรือน ครอบคลุมพื้นที่เกษตรกว่",
-      "source": "\"ฟื้นฟู น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBOUk5GbzU5bE8zUnQ5cFVXVDVCeFUzWGNiM3VPTGtFVDNVUTBYX3hPMHFneDBfLUx4bDMxTE5CUU83clVqSm1SRzhnc0tyQ3R0bUtmTA?oc=5",
-      "published_at": "2026-12-13 08:45",
-      "age_hours": 28.4,
+      "title": "ปภ.-ออมสิน โอนแล้ว เงินเยียวยาน้ำท่วมกว่า 124 ล้านบาท ครอบคลุม 14 จว. | มุมข่าว - LINE TODAY",
+      "source": "\"อุทกภัย\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4cDBsaVNfMWNNUFVQczRsVng3cXd2NER2bUx1ekpQZlRLYWJtS0NPRHUycWgzWVpPVXozNzJwU19hRHJJNVg0TFFadXFydUl2SWtiVHZB?oc=5",
+      "published_at": "2026-12-14 17:01",
+      "age_hours": 18.6,
       "urgency": "recovery",
-      "province": "น่าน"
+      "province": "ภาพรวมประเทศ"
     }
   ]
 }
