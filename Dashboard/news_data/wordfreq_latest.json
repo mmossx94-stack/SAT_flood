@@ -1,48 +1,28 @@
 {
-  "date": "2026-12-16",
-  "article_count": 18,
-  "updated_at": "2026-12-16 13:23:54",
+  "date": "2026-12-17",
+  "article_count": 10,
+  "updated_at": "2026-12-16 22:05:34",
   "method": "tfidf",
   "note": "คำในข้อมูลนี้ผ่านการคัดกรองด้วย TF-IDF และเพิ่มน้ำหนักคำกลุ่มเฝ้าระวังน้ำท่วม",
   "word_categories": {
     "ฝนตกแปปเดียว": "general",
-    "น้ำท่วมชลบุรี": "general",
-    "หลังน้ำท่วม": "post_flood",
-    "ครม": "general",
-    "ล้านดอลลาร์": "general",
-    "สทนช": "general",
-    "เมตร": "general"
+    "น้ำท่วมชลบุรี": "general"
   },
   "word_freq": {
     "th": {
       "ฝนตกแปปเดียว": 2,
-      "น้ำท่วมชลบุรี": 2,
-      "หลังน้ำท่วม": 4,
-      "ครม": 2,
-      "ล้านดอลลาร์": 2,
-      "สทนช": 5,
-      "เมตร": 2
+      "น้ำท่วมชลบุรี": 2
     },
     "en": {},
     "combined": {
-      "ฝนตกแปปเดียว": 40,
-      "น้ำท่วมชลบุรี": 40,
-      "หลังน้ำท่วม": 80,
-      "ครม": 40,
-      "ล้านดอลลาร์": 40,
-      "สทนช": 100,
-      "เมตร": 40
+      "ฝนตกแปปเดียว": 100,
+      "น้ำท่วมชลบุรี": 100
     }
   },
   "tfidf_scores": {
     "th": {
-      "ฝนตกแปปเดียว": 2.8458,
-      "น้ำท่วมชลบุรี": 2.8458,
-      "หลังน้ำท่วม": 2.7713,
-      "ครม": 0.9486,
-      "ล้านดอลลาร์": 0.9486,
-      "สทนช": 0.8537,
-      "เมตร": 0.6932
+      "ฝนตกแปปเดียว": 2.2993,
+      "น้ำท่วมชลบุรี": 2.2993
     },
     "en": {}
   },
@@ -52,25 +32,16 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nTlctOUJmMXEzZXlaTHVJRzhTMTZKN2F0RkhwRXFKR1dGS2hjYURsMEdBZ1NoM0hkVGw3SlVoZVFfUXkyUGNPa2tYV2ZUdTBEbl9VTmJR?oc=5",
       "published_at": "2026-12-16 10:07",
-      "age_hours": 10.3,
+      "age_hours": 19.0,
       "urgency": "warning",
       "province": "ชลบุรี"
-    },
-    {
-      "title": "(คลิป) ชัดเจน! พนังกันน้ำท่วมเมียนมา รุกล้ำลำน้ำสาย 5 เมตร ละเมิดข้อตกลง JCR - ผู้จัดการออนไลน์",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53aXZWXzh1cW42WnN2SjRfckJFdVJoWllHVXdJdDVpVnp4R2RrRGJzdWZXcGx1alhIYTgxc1F2OWEyRmFsb3FETmZQUDVsMWlyU3IyZG1DeWlseWhy?oc=5",
-      "published_at": "2026-12-15 18:55",
-      "age_hours": 25.5,
-      "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
     },
     {
       "title": "อินโดฯ เตรียมรับมือน้ำท่วม-ดินถล่ม ปี 2027|ทันโลก EXPRESS | 16 ธ.ค. 69 - pptvhd36",
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJWWIyN1FmVEdVR1ZUVUhrZFJ0ZGFRMGR4OGpkNWtFN2QtNlF6WG1KVnZ0d0tVSVdUTjJLajBfNi1rQTUtenZQb2Q4VGdGZzJrU0VFVQ?oc=5",
       "published_at": "2026-12-16 09:45",
-      "age_hours": 10.6,
+      "age_hours": 19.3,
       "urgency": "critical",
       "province": "ภาพรวมประเทศ"
     },
@@ -79,7 +50,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oZDNSdk5oOWhsdDc2clVhd0hkeUx0aVZxWWQ4ejd3RnAwQXBabFJaNi04OFc5ZkFUUXpjWWgyRU1IMkxEcFZVRmRMbnQyZ192ZE5ETEhvcHZPQQ?oc=5",
       "published_at": "2026-12-16 09:51",
-      "age_hours": 10.5,
+      "age_hours": 19.2,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
@@ -88,44 +59,17 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAxRU5IeXFJSGJMN0lCN01lV0R0MVQ4MFJBZGNlZ1c5MWd0cElEQU1FeTVFZUlPcE1SM1A1QW4tUXJaUE5Kcm4zUDFKLTY4SVlPVEE?oc=5",
       "published_at": "2026-12-16 14:53",
-      "age_hours": 5.5,
+      "age_hours": 14.2,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
     {
-      "title": "สทนช.แจงแผนรับมือภัยพิบัติ บริหารจัดการน้ำท่วม-แล้ง เตือนภัยล่วงหน้า 3 วัน - bangkokbiznews",
+      "title": "น้ำท่วมปารากวัยหนัก! ชาวเมืองอพยพหนีน้ำ บ้านเรือนจมบาดาล - Workpoint TV",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53VVFsUUJNTmkyN29peG9xNlIwb3h0Um1pYUVITjk5WElVeWR5bXpBeTU1ZWdrd2xqUWl2SUVYeXRmcGljR0pmNjl0U3JoMi1Iamh2cGRNLTJSbFQxQnIwR1VVMDQwdw?oc=5",
-      "published_at": "2026-12-15 18:28",
-      "age_hours": 25.9,
-      "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "‘ครม.’ ทบทวนมติ ‘เงินให้เปล่า’ เอดีบี 2 ล้านดอลลาร์ ลุยปรับงบช่วยน้ำท่วมสงขลา - เดลินิวส์",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WNDZQWElyRV8wVUxfeWxTMERtajJLOFZSbnZOUXhSSzh2a1hCSmRaSF9JcVlxbk5KSlQtemdGeVNYV2duMk9maUV3ZzQzWVRJZGo4?oc=5",
-      "published_at": "2026-12-15 16:03",
-      "age_hours": 28.3,
-      "urgency": "warning",
-      "province": "สงขลา"
-    },
-    {
-      "title": "เมียนมาเร่งสร้างพนังริมแม่น้ำ ชาวแม่สายหวั่นเป็นคอขวด เสี่ยงน้ำท่วมเชียงรายอีก - ช่อง3",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPYjkxSDdyRWJ0Q3N1WWozYVpVcWh3NVlhWXZ4V1Y3bG9MWmdzc05KSlcwbm9udnI5R0ZRLUoyeTdraG5VUmdvSktXUUM5N3RXZ2tMbGhxbUU0dw?oc=5",
-      "published_at": "2026-12-15 17:34",
-      "age_hours": 26.8,
-      "urgency": "warning",
-      "province": "เชียงราย"
-    },
-    {
-      "title": "เปิดข้อเท็จจริงการบริหารจัดการน้ำและภัยพิบัติ - Thaipost.net",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UQnFHbTV2OHU3ZTYwbzRMSlZUNlBPQ3RmYUR0Zm8yd3JGVlRrd090a0FDbTFEYTlkWGk3ekNsSVRHUmRBZUpmSHF0S0VfSUM0TnUtd1VGNGZrMHo5Nzc1NVRfNndMdw?oc=5",
-      "published_at": "2026-12-15 19:13",
-      "age_hours": 25.2,
-      "urgency": "warning",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9uQ2NLd1hlWkMzVDdRTzU0Q2NXTDA4MTAwWEdJSnh0bFozWDlmTDZURVRQTDlpVmZ5VVN2U2xhOWhYNmZzMVcxSnNhOUpRbHZZWTdxMzRFcw?oc=5",
+      "published_at": "2026-12-16 23:00",
+      "age_hours": 6.1,
+      "urgency": "critical",
       "province": "ภาพรวมประเทศ"
     },
     {
@@ -133,7 +77,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMi_wdBVV95cUxOZG1PdmhfR0wyMDYwUHZZektrWnFNWGZObVVUTUNfWGIyaVF0OUhmUnEzRk1QaW84d3BOUkJneThneE9Pc2Nja3REX283NnZQOTE3bnRUVlNqejNYRXZPQ1RWWGhiXzFoVVFxWnJGMVdfT3Y0am1iU0xGaXBwVE12ci1wNi1fbE1FYzY0akpvWEdvaXBzb29JcGdGT1lUQzFTV0JwdndIWndzWnFzYUlsMENwemlMSWNnVUw5dXM4ekxWaWc4ZDFoUVRYODRpSEJSRWVia3U2VkdNY29zZjlKaE42TTNHU2EzWGlvbzd6eHh6dEJaM2FuNU1jYk5uaFlpOXN5eE82TnQxTVFzVXJIUUF1U3JNU05acGZYeHl5SF9SSXhTRzBjQjQ0blNkZ3RhUGF1aXJrUy1SWld6dXNiUzc3RzdNU0VqVlQ3bG5wbDZKX3dRVFdBb1JiVEdnMDVpT1hZR09pQ1dNUUF6RERxT3p2RWttanY0dFdzM09nbkNKUWtkN0tzMXcyZHM3OWJjOHB6Rm1LVXRpTGxqSDVFS1l2aTM0d043VVhXeV9UMHh5Q2htUlBjRlcxSHUtS2hIaDNBUFlHbWJOWUMzZGdLTEh2MG9tRHgtRjhGTXVQQ0lQaUFqT2VGRjNwdURObFp2ODhrQkZRbzJnWTBxcnV5ZjdvVFJvUUFvNXM0cVVBVFNCLTdHcUpPeXlTamEzckk4VHBxOUlqY1JqVzJpLWgtNFItZ3RYb1BNNjJxRFRGRjVDQS1QeEZGOV91amI2ODUySTd5eGxibER0bE5yTnBMVFRWUWlxbUVZdVg2RnJFOHhsaW9mVVBHVTRjd3EzLWZqNGhWOVhQRkdCbUlucFY2amRoYVVlSGE1Vk1FSjBZY1pYdDFYMVF0R2Fhb2ZEc2d4cnZ0SGhxeEowNVpTZkFFS0pXYXJYdU1lcl9ablk2ZWNTbk9FemFuUVlsLS1DRE1Ma3hUWVVRWUxSVWh4ZUtpV0VoVGp4RHBYS3RMR05aRmxDb1FPNW45bXB0VVJiX2Y5Qk9PYnJnSDdkUHBYaVdkT0xrLS1QTl9CcTNMZndSQkRFYl9xajZDVVdTemtwOGU2ZzB1WllxVV9XRDM4d09kOTVvd0UwTUNGeDlfZFNyZTN0Um1xZDR6Tml5WXI4Q0ZKNDBzYzRvbEYteDQ1Uy1RYW4wTFJ3WnR0Q0ZETE9RdEZXWnFDeVAxTjZOWTh6WjNkdmhwTUpNdDFpVU1ucGJqei1TMk11SFhkM2NFTDFLMG5uVkc1YlJ1elJON1R2T0IxVXdPd3l1SzN2Y21DenNFblU5QnFscTJSTGRCZmlDSDdqcVBVa2lXeFJXeGdOaVU?oc=5",
       "published_at": "2026-12-16 16:07",
-      "age_hours": 4.3,
+      "age_hours": 13.0,
       "urgency": "warning",
       "province": "ตาก"
     },
@@ -142,7 +86,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lenRGZE1GQzdJNU1nN1FLTXh5eXA0bHRTR0dnOTBTVUtrYXg2Q0xGczkweV9IQlNyekVpMzRkTndTMzc3cHptekk1UUsxU0FjTDhlREMzSl9walM2eEUyRzZDRGpxdw?oc=5",
       "published_at": "2026-12-16 18:16",
-      "age_hours": 2.1,
+      "age_hours": 10.8,
       "urgency": "warning",
       "province": "สุพรรณบุรี"
     },
@@ -151,63 +95,27 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vVU5KWExGX2dXd2JLUng5S3RDeFpJUGJOSk5yVFphSlA2QkxpNmhRNzFrRWVNUWx4TWFPRFNzbnJhM0QzVEY0SWJvYjN4eXBnRUF4YU9aMi1Nb1VRS1JlWk9vdmkyZjQtc2NweV8yWWcxRERrQXBxSnhrdw?oc=5",
       "published_at": "2026-12-16 11:41",
-      "age_hours": 8.7,
+      "age_hours": 17.4,
       "urgency": "warning",
       "province": "ชลบุรี"
     },
     {
-      "title": "ครม.เร่งจัดสรรเงิน ADB 2 ล้านดอลลาร์ เยียวยาน้ำท่วมสงขลา ก่อนหมดเขตเบิกจ่าย - วารสารการเงินธนาคาร",
+      "title": "จีนผวาภัยพิบัติรุนแรง! เตรียมเพิ่มประสิทธิภาพระบบเตือนภัยล่วงหน้าปี 2570 - แนวหน้า",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1YkJUZUJIV1ZtOUhCa1ItYnNYM3N3T09Tc3V6cW5yZVhJRExBNHFXUWNuNEExY0FHTXRlcVluLU1sOGJ2ZGJISEs1Mzlxb0dTM3RJaQ?oc=5",
-      "published_at": "2026-12-15 16:07",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxRTltR3BXMzVlVnJhekFCWFdlTmJRWldKRU1DUnVsakI0OHJoSTZIQkxVZlVvcFBDbDNlREc1TEJUczJfZzdNS2R0RTR6X2RxVHhMbWI1MA?oc=5",
+      "published_at": "2026-12-16 20:06",
+      "age_hours": 9.0,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "สุรินทร์ ระดับน้ำลดลงต่อเนื่อง ภาพรวมอุทกภัยเริ่มคลี่คลายเข้าสู่ภาวะปกติ ยังเฝ้าระวังมวลน้ำจากตอนบน 24–48 ชั่วโมง - NBT CONNEXT",
+      "source": "\"อุทกภัย\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE82bmktZ2NaMjQxa3RNOHFRcUJuVFZVd21JdE9vXzBWR3lsRTBFeFp3SGJxV1RNMXFMQzB3YjZObHA3R2pvdldLUDJQUndOaXJHVW8wYjktaUl5d3k0eE1yZVVFdTFROEtWeF82VzZENA?oc=5",
+      "published_at": "2026-12-16 00:48",
       "age_hours": 28.3,
-      "urgency": "recovery",
-      "province": "สงขลา"
-    },
-    {
-      "title": "ปี 2027 โลกร้อนสุด ในประวัติศาสตร์ อุณหภูมิพุ่ง 1.7°C ไทยหนาวไม่นาน ร้อนจัด-น้ำท่วม - springnews",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9uLUVZVnU2dUF2alVOLUktbTFDTmtjUVlLT3pZTEVGdG5TeHVXN1F2UHJBVjhQS0RVcGdBcjVsRTFGR1FtaWRPR1hSZW5NQjdSRkhGMlFaMWVWenhQNy1kNi1EZ1laZF9ram5OQjZQcGhyQ28?oc=5",
-      "published_at": "2026-12-15 14:55",
-      "age_hours": 29.5,
       "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "15 ธ.ค. 69 เวลา 14.50 น. ถ.ราชพฤกษ์ ขาออก หน้าฟู้ดวิลล่า ราชพฤกษ์ ช่องทางคู่ขนาน มีน้ำท่วมขังสูง 30 ซม. ระยะทางยาวเกือบ 500 เมตร รถเล็กไม่สามารถผ่านได้ และยังมีฝนตกหนัก\n\n#ฝนตก #ถนน",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMi5wZBVV95cUxQNmI1dUdtb3BlUkpoNVIzTm5kLUxlMUcwdWVjTUJsRkJjdHRmZmkyTjlNdmNJYlE4Y2hxcWh6NEwtVFA2UWlKeERvZU51MWJqWXJUNXNGVnZ5V3NRdzlWc29iYm9jbW9GaXVnZUdJSV9PN2poZ3I2dTc3MkYzQTAtUzkyaGdFMTVBRFZPcm1mQ05DTFdwbHUyeXlNR2dIWEUwVzRFNVNKdW52Umc3VFgtNnVXd2ZHZGVFcTNnV1RhekFJRGNhVklDQk5IN1V3d3lMOUF1T05jV2F2d3pXRDVTdjN3OExkc3lWY1lBR1NVS2pPTktxcWVnUWgwbFVyUTF2WklWdDh2aWNaMHcwUm5ST3hiN0pfTk9tT0NTT1daNUpDUENaTEd5a1dwQS05YUVDQm1HbEJJdU5nZk82bUg0X2kwdnhnRFZjcTNwWWZZdmhVYjM3cVNaMXJtdjFmUUMzdWhJVFd3ZWJIdDdQSkdnNnZfdWk1c2Jtb0EtdFA3OVpHcGJQaDVtb3dsQlY2emxqUlNHZmxEZkhPY2swMWRsRjRleEJaS1VwVmpvcE5YTHBpZlFjRHVaQm5USzVvUzJndWhLd2loMTVKVjRVeEphLXdjYVRydFgzd0xBeU9sLVVoUUd0Y2RkMk1OWEdsa1FQMUhlQlhPM080ZnQ0Z1FPVmZ2WHlfNFlSajlKM1BiSGxXUnRQRU1mY1dJWGhvWGMteDM4LTVzNjlxUEIxMFBJV3BsRHU0NndER2JUZ3ZCejRIWGdmU2I4YWlDYUpCSkhlaVZrMFNtQVR6U0h3emVadk5xQnNSNm9yOXNPQ1dhaUs1RGdvSDJzS01rb19sXzZoWXg1cGJEajBXd1FvUEMxT2JvYl8zMXZZV3o1NV9pV0cycXlBb0ZnVlozWFpZSlhWVHFJWnZkVEFfQkdpTlhHdHRzV0NGMk93ZHJ3alVFTmwwMnZpVTY3amtnQ2VKNG5LVk1fMDJXXy1OZjZsTHRubm9rMFRjcXotY2F6UEtja2tnVEFZVnBaYWl2c3dFSU8wVV9yRTRIeDFVZkFtSDVjbTJyOWlUZmdlMXY0MjJnTFpZYTVTTTNwNjhpbHo0SnlzTmQ0Q3VaMFVRb0lDenlxd3ZtdnV6OXhlc0l1d2twR2RHV2U4SVpB?oc=5",
-      "published_at": "2026-12-15 15:35",
-      "age_hours": 28.8,
-      "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "ยูนิเซฟส่งมอบ “กล่องมหัศจรรย์” ฟื้นฟูการเรียนรู้ของเด็กเล็กหลังน้ำท่วม - UNICEF",
-      "source": "\"หลังน้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMi8AZBVV95cUxOVDNIWmV1QWJiNEpWY3dJVFVvMEROb2E3cDhrWUQydWdNbFl5aC1MVDBRYXlDSGVfeWhsemZuWWpjdXFaZmpIeTBaMkM3bWFaTjlCREtVQzJCYzVWbkVIallhd3JvYXlRVThrY3JOaHhDeTMxbmRqNUZmU0xERUY3MGZkVVNNZHg3NElmR1paTnViWmtVOTVzbU5qNms3TDhpdTBoREJZTk1RUk1KSUFaZE9ubURiUUpGc3p1aUZRZXNlaDc0OUgtM3JvclU4NFlWbTR3ektteDNVeHBETTQxNm9LZ2dia1QycUsxY3F4Q2N4SXlrQ0JPU3dNSEdEb0lKaVJvYURicUdNeWM4d2oxOS1FY0ptc0pJbFNDTERjVjRnTnBtY3pHR1VoQzBqTGNFQ3p4ajdhcGxOX0ZNaEh3eDNNRlpIekZKWDVBLUFSR1ZZdWJ0eXhVZ0U1RTR3Y2xNaWtSOUw3eVFvVUVCV1owSDY0S2R3dHV6OWNBQWYtVll2MmtDSUR5Z0xaVGplMGZMaHpiVzZibmcwVnF3Qnl6VzdKT1BVOERBUmVLaGRGUFdIbWxTbFBtUHZZM3pCV2xuVWF3NjBWaFhNclNDbmdWc0ZDbWkwWWZDYjVtazU2SXcxN1Q2MXlIT3MyTzBiYW1lSVg4dmJzSHhCU3VQTHNMdzZIRE5BVUhPM25TbzVFQklRZzhkMW1FcG9RLXNEN0FiOFlCbzMyTEppblMyXzc0enAyUzJPTFY1aDE4OWNaRGJZMzJWQ0VZVk9KY1FVYkxucWZnSTdJM01aOGFsR25oUk5sT2pYS05mNDBuY2JSUkdLYm1NQzlSSlgwNkRzQm1kRWRhNVNXUFZaYmlqb2pxYjhiNy14MnZnX1FfcDdHdnN1Y2c0dFFWc1RxYlFDZU1kbDZlemRfZ0xPLS1WUXRXSkZIVzVsWEw5ZkpKUkVHQnMwenRJMDlwLUVNeEZDbGFFTmFhbFFQbWwtM29kTHlnUFVTOTJrS0JEc3F6bkxnaEpjdmhrVUp6YmhxOFd3dzlmMW80QWwya1U5akRwcllna0VhWXptMXZzM3hkd0UtT2FzanBSWnpXQ0xFNmsxWDYycm9US2dGeGFqSDFuTTMteUozZVpVeXhRZTZhUTFIMHpVWVNnZjZWNk9rcU45RF91?oc=5",
-      "published_at": "2026-12-15 14:28",
-      "age_hours": 29.9,
-      "urgency": "recovery",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "สวนไทรโยค หลังน้ำท่วม เปิดเต็มรูปแบบแล้ว! ห้องสวย วิวดี ราคาเริ่มต้น 1,800 - tripgether.com",
-      "source": "\"หลังน้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxPYTRwLTJuY05YV1NSTlRqbWdHQXc3VjNNbkV5OUtmZE50YWJaR3FkX25wbnFMT1hNX0ZvSF9pRDBLN2FYSUQwTFdLZDdIWG9IaDVJRE82bE1JVG41bVh6dkRYemV5UWItdGNLckgtMXEtd041RjhaaVFEcjFUV1NRdjB6RXAzRkdaZkhOYkp0MFdkNFllM2ZwNGlxWUZUUXdQcDlDZ2VYX1BkNGxtU0V3YmVtbFBObDZUSUp1M1hGRG5MSXIyMHBzWnF6Z21nVE1Ta05XSXRyT1pKSDJfV3hBZmJXSFlyMEZEWmV2RVVRY3k4Sm02eWZtZ2U1UEFJYWJDVE1PMzgtbFRqNVlyejZ3UHB1TVdxVUNVTDA3SV83bndiY185V0daYUpkNG16U1lyY2FSdlc0eml1ZGwzc2JyQm13VUhVUk05S3dhU25yT1Y5QnZzcnJUWU1GU254NDVhVUhwbzJKV013cW9IWFNBTlZrNXRHazZQN0xkUVpwMU5taXE4WFZxSk1UYk5ucVRkT0ZXQXhESjhKRDNHVjJwODhpOHFUWU9VTzd4QlZzMUp0UE9JQThETw?oc=5",
-      "published_at": "2026-12-15 14:48",
-      "age_hours": 29.6,
-      "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "ขนส่งทางบก ขอตร.ผ่อนผันจับรถไม่ติดทะเบียน หากมีใบเสร็จโชว์ ชี้ป้ายสำรองไม่พอ หลังน้ำท่วมยอดขำทำป้ายพุ่ง - มติชนออนไลน์",
-      "source": "\"หลังน้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yZUVuRWloekFMVE9wcEliU2lkUTE2cmdYVDJmMW1ibHloc0JJRmtoUl9ieE5jVlJWbXNROWdiUHZPRFFlN0txSnVQd1FtajhnM2htVmhZLTg?oc=5",
-      "published_at": "2026-12-15 22:51",
-      "age_hours": 21.5,
-      "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
+      "province": "สุรินทร์"
     }
   ]
 }
