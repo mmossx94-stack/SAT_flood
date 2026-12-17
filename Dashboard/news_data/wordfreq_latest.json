@@ -1,157 +1,217 @@
 {
   "date": "2026-12-17",
-  "article_count": 12,
-  "updated_at": "2026-12-17 04:58:39",
+  "article_count": 19,
+  "updated_at": "2026-12-17 12:33:53",
   "method": "tfidf",
   "note": "คำในข้อมูลนี้ผ่านการคัดกรองด้วย TF-IDF และเพิ่มน้ำหนักคำกลุ่มเฝ้าระวังน้ำท่วม",
   "word_categories": {
-    "ฝนตกแปปเดียว": "general",
-    "น้ำท่วมชลบุรี": "general",
-    "ดินถล่ม": "general",
-    "สาย": "general",
-    "รวก": "general",
-    "จุดเสี่ยงเร่งฟื้นฟู": "general",
-    "จุด": "general"
+    "ล้านบาท": "general",
+    "ออมสิน": "general",
+    "โอนเยียวยาน้ำท่วมเพิ่ม": "general",
+    "ระยะที่": "general",
+    "ดินถล่ม": "general"
   },
   "word_freq": {
     "th": {
-      "ฝนตกแปปเดียว": 2,
-      "น้ำท่วมชลบุรี": 2,
-      "ดินถล่ม": 4,
-      "สาย": 3,
-      "รวก": 3,
-      "จุดเสี่ยงเร่งฟื้นฟู": 2,
-      "จุด": 2
+      "ล้านบาท": 3,
+      "ออมสิน": 2,
+      "โอนเยียวยาน้ำท่วมเพิ่ม": 2,
+      "ระยะที่": 2,
+      "ดินถล่ม": 3
     },
-    "en": {},
+    "en": {
+      "vietnam": 7
+    },
     "combined": {
-      "ฝนตกแปปเดียว": 50,
-      "น้ำท่วมชลบุรี": 50,
+      "ล้านบาท": 100,
+      "ออมสิน": 67,
+      "โอนเยียวยาน้ำท่วมเพิ่ม": 67,
+      "ระยะที่": 67,
       "ดินถล่ม": 100,
-      "สาย": 75,
-      "รวก": 75,
-      "จุดเสี่ยงเร่งฟื้นฟู": 50,
-      "จุด": 50
+      "vietnam": 60
     }
   },
   "tfidf_scores": {
     "th": {
-      "ฝนตกแปปเดียว": 2.4663,
-      "น้ำท่วมชลบุรี": 2.4663,
-      "ดินถล่ม": 1.1801,
-      "สาย": 0.5556,
-      "รวก": 0.5556,
-      "จุดเสี่ยงเร่งฟื้นฟู": 0.3659,
-      "จุด": 0.3659
+      "ล้านบาท": 1.547,
+      "ออมสิน": 1.3037,
+      "โอนเยียวยาน้ำท่วมเพิ่ม": 1.3037,
+      "ระยะที่": 1.2071,
+      "ดินถล่ม": 0.845
     },
-    "en": {}
+    "en": {
+      "vietnam": 13.414
+    }
   },
   "articles_preview": [
     {
-      "title": "ฝนตกแปปเดียว! น้ำท่วมชลบุรี | THE ROOM 44 CHANNEL - LINE TODAY",
+      "title": "ปภ.-ออมสิน โอนเยียวยาน้ำท่วมเพิ่ม 2,693 ครัวเรือน ใน 10 จว. กว่า 17 ล้านบาท - Matichon Online",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nTlctOUJmMXEzZXlaTHVJRzhTMTZKN2F0RkhwRXFKR1dGS2hjYURsMEdBZ1NoM0hkVGw3SlVoZVFfUXkyUGNPa2tYV2ZUdTBEbl9VTmJR?oc=5",
-      "published_at": "2026-12-16 10:07",
-      "age_hours": 25.8,
-      "urgency": "warning",
-      "province": "ชลบุรี"
-    },
-    {
-      "title": "สะเดา | สะเดาเฮ งบ 55 ล้านบาทมาแล้ว! ปรับโฉม “ศาลากลางน้ำ” พัฒนาพื้นที่กิจกรรมเมือง พร้อมแก้ปัญหาน้ำท่วมขังที่เรื้อรัง - HATYAI FOCUS",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oZDNSdk5oOWhsdDc2clVhd0hkeUx0aVZxWWQ4ejd3RnAwQXBabFJaNi04OFc5ZkFUUXpjWWgyRU1IMkxEcFZVRmRMbnQyZ192ZE5ETEhvcHZPQQ?oc=5",
-      "published_at": "2026-12-16 09:51",
-      "age_hours": 26.1,
-      "urgency": "warning",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hR0tsdnFtam1aQ0ppcmd4VTVIdHJqVG5pN2pQSTFNbFlPMXJVbUNQV2xLNU1VUmFCSUs1Y3RtQWthYk54Y2VpR2xMaWF5OUFkRlJKZElHeFM?oc=5",
+      "published_at": "2026-12-17 16:00",
+      "age_hours": 3.6,
+      "urgency": "recovery",
       "province": "ภาพรวมประเทศ"
     },
     {
-      "title": "‘อินโดนีเซีย’ จับตา ‘ลานีญา’ ครึ่งหลังปี 70 เสี่ยงฝนหนัก-น้ำท่วม-ดินถล่ม | The Bangkok Insight - LINE TODAY",
+      "title": "‘อินโดนีเซีย’ จับตา ‘ลานีญา’ ครึ่งหลังปี 70 เสี่ยงฝนหนัก-น้ำท่วม-ดินถล่ม - The Bangkok Insight",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyaEppb2ZyYVk2TDhyMWlhcXI0ZFZMSElHNkswc3hCNTRGRGE1N2xaakp2Ym9JRmdhSk1Jc0lyZnpmemQ1Q2xlT3lfYUd3cWtlNTVGQjRn?oc=5",
-      "published_at": "2026-12-17 11:43",
-      "age_hours": 0.3,
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEMHZiTUVvaDVycVN3MERWWndqTlZBTmk2cHduTHVuZl90clNhdVFuQk4tM1dZTTNKZGUzRHR3T3h0M21sS3NpMVdUUEdOSUR2WEc2Z0tuV1o5UmNFdHV3SzBpOHhzMmdrdFE?oc=5",
+      "published_at": "2026-12-17 11:26",
+      "age_hours": 8.1,
       "urgency": "critical",
       "province": "ภาพรวมประเทศ"
     },
     {
-      "title": "เอลนีโญสะเทือนโลก ปี 70 จ่อเผชิญ “ภัยพิบัติหนัก” - TNN",
+      "title": "กรมโยธาธิการและผังเมือง แจงความคืบหน้าโครงการก่อสร้างระบบระบายน้ำหลัก เพื่อบรรเทาปัญหาน้ำท่วมพื้นที่ชุมชนเมืองเชียงใหม่ ระยะที่ 2 คืบหน้า 82.5% - อมรินทร์ทีวี ช่อง 34",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAxRU5IeXFJSGJMN0lCN01lV0R0MVQ4MFJBZGNlZ1c5MWd0cElEQU1FeTVFZUlPcE1SM1A1QW4tUXJaUE5Kcm4zUDFKLTY4SVlPVEE?oc=5",
-      "published_at": "2026-12-16 14:53",
-      "age_hours": 21.1,
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qT1VtaTlfcGJsVHVRU19QM1RmRkJCaTVkenhRdnQtcmNpR2RveUg3VlVZVnE1SkEzU2dSNzA2Q1p6alBfeGFmMUJxSmVibldEYnZkcWRB?oc=5",
+      "published_at": "2026-12-17 17:12",
+      "age_hours": 2.4,
+      "urgency": "recovery",
+      "province": "เชียงใหม่"
+    },
+    {
+      "title": "เทศบาลตำบลท่ามะพลา จังหวัดชุมพรน้ำดื่มตราพอเพียง ใช้เองไม่ขาด แบ่งปันยามน้ำท่วม - ประชาชาติธุรกิจ",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1nM0tYTm5ya0VqTzFtZDBDN1NCMDBTQll3RnVzankxaTNRM3hfSGdtTEZnelZia0huMWVZcnhaZjI1UUppaV9kT3hYUkVZUm1mRVUyZmJadThIbVozYzJhSFJSTUtaN29JY3lyemczUm1nSzBhWDhhSQ?oc=5",
+      "published_at": "2026-12-17 17:49",
+      "age_hours": 1.7,
       "urgency": "warning",
+      "province": "ชุมพร"
+    },
+    {
+      "title": "“วันสร้างสุข” มอบอุปกรณ์การแพทย์ ฟื้นฟู รพ.สต.เสม็ดใต้ หลังผ่านพ้นวิกฤตน้ำท่วม - one31.net",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE12YV9BaWxkMjMtVmxuaTFVeGZxMy0zQUtJbGZXb1dUMl9QNkp6Vkh2QWtwTS16bWJyOURDb0NCaHgwMzBPNWZPOUp5YlRETV84?oc=5",
+      "published_at": "2026-12-17 14:14",
+      "age_hours": 5.3,
+      "urgency": "critical",
       "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "‘ปภ.-ออมสิน’ โอนเยียวยาน้ำท่วมเพิ่ม ครอบคลุม 10 จังหวัด วงเงินกว่า 17 ล้านบาท - เดลินิวส์",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQdy1FdWxIWHNhdzN6Q19tNWxyQ2Z3ZU9QaGp4dVhaalFLcExJcVdUQm9Wa1lLcHlLajJMdEFiYkJYWURlV2J6TEpjdnVHTTdOakJJ?oc=5",
+      "published_at": "2026-12-17 15:27",
+      "age_hours": 4.1,
+      "urgency": "recovery",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "แจง3 สาเหตุ ระบบบรรเทาปัญหาน้ำท่วมชุมชนเมืองเชียงใหม่ ระยะที่ 2ล่าช้า - Thansettakij",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80NUpmYUQ0RGRMZndRdE5fTjdDbHJjM2I2S3prQ0NxNGNEV3Jua00tZEhBalozOGxxY0RqMUVCbXMyWXRUa0hZMVV2XzBvb2ZYdnRudlRRb2JzMURk?oc=5",
+      "published_at": "2026-12-17 16:35",
+      "age_hours": 3.0,
+      "urgency": "recovery",
+      "province": "เชียงใหม่"
+    },
+    {
+      "title": "กรมโยธาฯ แจงกรณีโครงการก่อสร้างระบบแก้น้ำท่วมชุมชนเมืองเชียงใหม่บน ถ.ซุปเปอร์ไฮเวย์ล่าช้า-เผยคืบ82.5%เร่งจบงานโดยเร็ว - ผู้จัดการออนไลน์",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ReExCbzhWUktpZ3liYTJIY2RmWl9zQ2tFYkJtd1F0eDR6MUdqMVZtci1xQ0lxajhlSzQ0dFdoOWdOUmZNV0Q0WUI5NFNYZ1RObFk1eEJhMGxKdlBa?oc=5",
+      "published_at": "2026-12-17 16:57",
+      "age_hours": 2.6,
+      "urgency": "warning",
+      "province": "เชียงใหม่"
     },
     {
       "title": "น้ำท่วมปารากวัยหนัก! ชาวเมืองอพยพหนีน้ำ บ้านเรือนจมบาดาล - Workpoint TV",
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9uQ2NLd1hlWkMzVDdRTzU0Q2NXTDA4MTAwWEdJSnh0bFozWDlmTDZURVRQTDlpVmZ5VVN2U2xhOWhYNmZzMVcxSnNhOUpRbHZZWTdxMzRFcw?oc=5",
       "published_at": "2026-12-16 23:00",
-      "age_hours": 13.0,
+      "age_hours": 20.6,
       "urgency": "critical",
       "province": "ภาพรวมประเทศ"
     },
     {
-      "title": "เร่งระบายน้ำ 'ทุ่งโพธิ์พระยา' สุพรรณบุรี คืนพื้นที่ทำกินสิ้นปี 69 - bangkokbiznews",
+      "title": "ข้อเสนอให้ผันน้ำท่วมไปยังแม่น้ำธิไว เพื่อลดปัญหาน้ำท่วมในนครโฮจิมินห์ - Vietnam.vn",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lenRGZE1GQzdJNU1nN1FLTXh5eXA0bHRTR0dnOTBTVUtrYXg2Q0xGczkweV9IQlNyekVpMzRkTndTMzc3cHptekk1UUsxU0FjTDhlREMzSl9walM2eEUyRzZDRGpxdw?oc=5",
-      "published_at": "2026-12-16 18:16",
-      "age_hours": 17.7,
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWFNwbFZmQ0lkRmJEZ3RPalF4b3BpRU9vajU3c1QzOGhUaEdzT1pfWXI1bXdXbG1Zeld2M05XaDBqemxacHhsQ3pUS1BnLWxkalV0VGFNbU16dFo2ckVBSkE5bDVROXlwQ1ZCcXljRU9QaUxuRUx1dUhHdGNXczRJZGx6OUFJNEE?oc=5",
+      "published_at": "2026-12-17 14:16",
+      "age_hours": 5.3,
       "urgency": "warning",
-      "province": "สุพรรณบุรี"
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "ค้นหาวิธีแก้ปัญหาเพิ่มเติมเพื่อรับมือกับปัญหาน้ำท่วมในเมือง - Vietnam.vn",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WU1ZSRWw4U3JJYlBlSzhCeURzWFJHNVM1Sk8wSjU4MkVUOGtsY1kyQmNLVFZLYzVIcTZuNS1KZWNHbkxyVVJubDI2YkF0VTRRRXFRUGkzNFN3T2IyMHNFcXRCT2pyQTZucTI0MS1wbw?oc=5",
+      "published_at": "2026-12-17 14:10",
+      "age_hours": 5.4,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "นครโฮจิมินห์กำลังมองหาแนวทางแก้ไขปัญหาน้ำท่วม โดยเสนอแนวคิด \"ทางระบายน้ำด่วน\" และการส่งเสริมความร่วมมือของชุมชนในการก่อสร้างระบบกักเก็บน้ำใต้ดิน - Vietnam.vn",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTGhIdEZjUC1ISXNQYTFmdlZkSFhIUTJkMnJYek9pbFhMbXdDQjhiSWZKMnVnc2JWX2pwSU1iYWxkTHlndzQ5aTRXM04yNURuMzB6enU4QXYtMHoyTjczbnZyUHNJLWY0eGxjSkdnWmNJNFFoaklHckc3Z0R3TVRmclIzY1BsbGtpTV84QWFycHMwdG1mNGZsSlZpZjJBWl84TG42VmFla0RudHBvVElEYVhtWWhrY1k?oc=5",
+      "published_at": "2026-12-17 14:20",
+      "age_hours": 5.2,
+      "urgency": "critical",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "โครงการก่อสร้างรถไฟฟ้าใต้ดินขนาดใหญ่เพื่อแก้ปัญหาอุทกภัยในนครโฮจิมินห์ - Vietnam.vn",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTHppU3VkbGtUX3NqTjdxYkNFR1JXbFJQdUw2UDRWY0lSVUFza19Ocmc2ZWRyNGw5dmgwLUpqbUhmVEx3S0k1ZDR1U2dOMnktU0VIVHJZbk14ZjZYLTQ0eDNLRlBOTzNRVk1qQnBUVUxvYWlwLU5aajBEcjVZcXU1Um1veXdILXpk?oc=5",
+      "published_at": "2026-12-17 14:20",
+      "age_hours": 5.2,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "ข้อเสนอในการสร้างประตูควบคุมระดับน้ำขึ้นน้ำลงโดยตรงบนแม่น้ำไซง่อน - Vietnam.vn",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMEtvaTVCaEhTWTVfT3VKa2RVelRiM3RpckhvMnlBSzl2cGZtbFhwNlhSaWR4Ui1kalpGN2RkYTAtRmxudFd6RXpnSHVsNi1pSDhXSU9EVGx3ZFcwUVRpdDE5OG1iSUZkX01BQzFlQTRoTUxHeWZ5a2VFUWJYNlJBejNTWTFWcXh6?oc=5",
+      "published_at": "2026-12-17 12:19",
+      "age_hours": 7.2,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "เสนอแนวทางแก้ไขเพื่อการพัฒนาเมืองโฮจิมินห์: การควบคุมอุทกภัยด้วยพื้นที่โครงสร้างพื้นฐานสีเขียวและสีน้ำเงิน - Vietnam.vn",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMm9yVWc0WW9oaU1FU0ZhTF9EVWcxblBhSmowZGZnSUJqQU5qWFJ5UXJuTTMwUkxxam4xZ2pKdm11ai1WbkpFUk5LRUJjSlBNS19VQ3FrWGtreWtTZWt2bklzNGN6VXRSVWhfNzNaTlpDM1EtVTJKSHRCaXVFS3NkTndwWFh5Z2dFRDE0U0g5Q3FiM2FIeGJZSmllTF9ydV9BNHBF?oc=5",
+      "published_at": "2026-12-17 15:13",
+      "age_hours": 4.3,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
     },
     {
       "title": "ประกาศเตือนภัยน้ำท่วมฉับพลัน ดินถล่ม และดินทรุดตัว ในพื้นที่ฮวาซวน ฮวาธิญห์ และดั๊กลัก ในวันที่ 17 ธันวาคม 2569 - Vietnam.vn",
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNM2tmbUF6bEFPbUt6dlRKR1N1dkhiSXRBVGhLUmJ5QWZ6WDY0bmwxSkVScmI3dExqSkQyaEw2S0NtWXI5TXVyYVpZQ0NUUUN1bUZnN1hBcUh2VnRHT0hFdllfVlZBemFaTFI4MGR2cnV3ckFxbEctWTkwbEhaX2pOdk5hMUloWWk2dkY0d2dwMi1kbUJTMWJWc2ROci05U0tfVnRySGxXNm9pbVVsVWtEZ09B?oc=5",
       "published_at": "2026-12-17 08:18",
-      "age_hours": 3.7,
+      "age_hours": 11.3,
       "urgency": "critical",
       "province": "ภาพรวมประเทศ"
     },
     {
-      "title": "ฝนตกแปปเดียว! น้ำท่วมชลบุรี - LINE TODAY",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vVU5KWExGX2dXd2JLUng5S3RDeFpJUGJOSk5yVFphSlA2QkxpNmhRNzFrRWVNUWx4TWFPRFNzbnJhM0QzVEY0SWJvYjN4eXBnRUF4YU9aMi1Nb1VRS1JlWk9vdmkyZjQtc2NweV8yWWcxRERrQXBxSnhrdw?oc=5",
-      "published_at": "2026-12-16 11:41",
-      "age_hours": 24.3,
-      "urgency": "warning",
-      "province": "ชลบุรี"
+      "title": "จังหวัดสมุทรสงคราม ประชุม ก.ช.ภ.จ. ครั้งที่ 12/2569 เร่งรัดการช่วยเหลือผู้ประสบอุทกภัย เผยยอดโอนเงินสำเร็จแล้วกว่า 139 ล้านบาท - สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
+      "source": "\"อุทกภัย\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcXc4d1ZqeTBlaDAyZERyVHFILXpuZXJUNFBCVXZvVUhmOXh4LV9JWHJYNWs0cG41d01jeXFrOXhCU2dIVGV0eDB3ODhKY2d2M3RFcVlMTmtIREg3dFZnd1lTaWFSTDhJN1pVckFRNVY5ekdqdGdLUGxrOGdRdmRaV0tsZjc?oc=5",
+      "published_at": "2026-12-17 14:57",
+      "age_hours": 4.6,
+      "urgency": "recovery",
+      "province": "สมุทรสงคราม"
     },
     {
-      "title": "จีนผวาภัยพิบัติรุนแรง! เตรียมเพิ่มประสิทธิภาพระบบเตือนภัยล่วงหน้าปี 2570 - แนวหน้า",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxRTltR3BXMzVlVnJhekFCWFdlTmJRWldKRU1DUnVsakI0OHJoSTZIQkxVZlVvcFBDbDNlREc1TEJUczJfZzdNS2R0RTR6X2RxVHhMbWI1MA?oc=5",
-      "published_at": "2026-12-16 20:06",
-      "age_hours": 15.9,
-      "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "อินโดฯ เตรียมรับมือน้ำท่วม-ดินถล่ม ปี 2027|ทันโลก EXPRESS | 16 ธ.ค. 69 - pptvhd36",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJWWIyN1FmVEdVR1ZUVUhrZFJ0ZGFRMGR4OGpkNWtFN2QtNlF6WG1KVnZ0d0tVSVdUTjJLajBfNi1rQTUtenZQb2Q4VGdGZzJrU0VFVQ?oc=5",
-      "published_at": "2026-12-16 09:45",
-      "age_hours": 26.2,
-      "urgency": "critical",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "รัฐบาลจับมือ FAO ตรวจสารหนู ลุ่มน้ำกก-สาย-รวก พบ 30 จุดเสี่ยงเร่งฟื้นฟู ชี้เจอก็ไม่ได้แปลว่าพืชผลปนเปื้อน",
+      "title": "‘แม่ทัพกุ้ง’ เยี่ยมทหารบาดเจ็บจากภารกิจชายแดนไทย-กัมพูชา ส่งกำลังใจฟื้นฟูชีวิต ย้ำไม่ทอดทิ้ง",
       "source": "มติชนออนไลน์",
-      "url": "https://www.matichon.co.th/local/news_6016566",
-      "published_at": "2026-12-17 09:52",
-      "age_hours": 2.1,
-      "urgency": "warning",
+      "url": "https://www.matichon.co.th/politics/news_6017571",
+      "published_at": "2026-12-17 19:08",
+      "age_hours": 0.4,
+      "urgency": "recovery",
       "province": "ภาพรวมประเทศ"
     },
     {
-      "title": "รัฐบาลผนึก FAO ตรวจเข้มสารหนูลุ่มน้ำกก-สาย-รวก พบ 30 จุดเสี่ยงเร่งฟื้นฟู",
-      "source": "ข่าวไทยรัฐออนไลน์ - ข่าวข่าว",
-      "url": "https://www.thairath.co.th/news/politic/2978737",
-      "published_at": "2026-12-17 09:46",
-      "age_hours": 2.2,
+      "title": "กพร.ผนึก ตชด. พัฒนาทักษะอาชีพกำลังพล-ชุมชน 21 จว. ตั้งเป้าฝึก 640 คน ลดภัยพิบัติตามแนวชายแดน",
+      "source": "มติชนออนไลน์",
+      "url": "https://www.matichon.co.th/local/quality-life/news_6017530",
+      "published_at": "2026-12-17 18:32",
+      "age_hours": 1.0,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     }
