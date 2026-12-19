@@ -1,33 +1,48 @@
 {
   "date": "2026-12-19",
-  "article_count": 9,
-  "updated_at": "2026-12-19 04:17:31",
+  "article_count": 12,
+  "updated_at": "2026-12-19 11:37:36",
   "method": "tfidf",
   "note": "คำในข้อมูลนี้ผ่านการคัดกรองด้วย TF-IDF และเพิ่มน้ำหนักคำกลุ่มเฝ้าระวังน้ำท่วม",
-  "word_categories": {},
+  "word_categories": {
+    "ผู้ประสบอุทกภัย": "relief",
+    "แสนบาท": "general",
+    "ดินถล่ม": "general"
+  },
   "word_freq": {
-    "th": {},
+    "th": {
+      "ผู้ประสบอุทกภัย": 2,
+      "แสนบาท": 2,
+      "ดินถล่ม": 2
+    },
     "en": {
-      "vietnam": 4
+      "vietnam": 3
     },
     "combined": {
+      "ผู้ประสบอุทกภัย": 100,
+      "แสนบาท": 100,
+      "ดินถล่ม": 100,
       "vietnam": 60
     }
   },
   "tfidf_scores": {
-    "th": {},
+    "th": {
+      "ผู้ประสบอุทกภัย": 1.2023,
+      "แสนบาท": 0.8016,
+      "ดินถล่ม": 0.6851
+    },
     "en": {
-      "vietnam": 6.7726
+      "vietnam": 6.536
     }
   },
   "articles_preview": [
     {
-      "title": "ช้าเข้าไปกันใหญ่! ถ.รังสิตปทุมฯ ฝนตก มีน้ำท่วมขัง เช็กจราจรล่าสุด - สวพ.FM91",
+      "title": "‘อินโดนีเซีย’ จับตา ‘ลานีญา’ ครึ่งหลังปี 70 เสี่ยงฝนหนัก-น้ำท่วม-ดินถล่ม | The Bangkok Insight - LINE TODAY",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE50eS1DRk9HVmxYLWFic1ViaWw5ajE5SmpucVNueUZHblRCZVhnNFNHTU5BRjVESUZ4ZDRKVm4yamtUN0NkQml3UC1NOW1QQQ?oc=5",
-      "published_at": "2026-12-18 17:17",
-      "age_hours": 18.0,
-      "urgency": "warning",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyaEppb2ZyYVk2TDhyMWlhcXI0ZFZMSElHNkswc3hCNTRGRGE1N2xaakp2Ym9JRmdhSk1Jc0lyZnpmemQ1Q2xlT3lfYUd3cWtlNTVGQjRn?oc=5",
+      "published_at": "2026-12-19 13:27",
+      "age_hours": 5.2,
+      "urgency": "critical",
       "province": "ภาพรวมประเทศ"
     },
     {
@@ -35,7 +50,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5nWjNFWHhUMUhsRDQwTXJlVy1UT0EyOXJSa3lDT1cxWVFURklWWVBTWXBJdDdPMFdYT2c1Y3V4blV1UkRIdG4xWnNWMkNPWDIzOUZkSg?oc=5",
       "published_at": "2026-12-18 14:00",
-      "age_hours": 21.3,
+      "age_hours": 28.6,
       "urgency": "critical",
       "province": "ภาพรวมประเทศ"
     },
@@ -44,7 +59,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZXRyWHlIazd5R0Z2QldTQ1ZwUEo0QV9BYXpidVhDMnFzejFPbkVfaDhOWXk3VXhHeUhzRldUd281RHUxTk5TSVlRTFdhbUxuSkNnaDlWUFowa2xoaElLTDhmQlRPRFJfbnBFV2FqWVFlV0hrWjE2dnNnQnNLSzJPRHhrbDVnbWtqSHc?oc=5",
       "published_at": "2026-12-19 08:13",
-      "age_hours": 3.1,
+      "age_hours": 10.4,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
@@ -53,25 +68,16 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9INk8xb1VRMnNBdzdpMEtYT01zd2swM3lfX0RIT1IwVmFLX0J2bE51TjhXOE5XUjdPM1VUY1EydGptbHpya2VTVnFaOA?oc=5",
       "published_at": "2026-12-18 13:11",
-      "age_hours": 22.1,
+      "age_hours": 29.4,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
     {
-      "title": "ประกาศรางวัลกิจกรรมประกวดคลิปวิดีโอสั้น หัวข้อ “เคียงข้าง ไม่ห่างหาย”\n\nฝ่ายกิจการพลเรือน ศูนย์บรรเทาสาธารณภัย กองทัพบก ได้จัดกิจกรรมประกวดคลิปวิดีโอสั้นเพื่อสร้างการรับรู้ผ่านสื่อส",
+      "title": "ช้าเข้าไปกันใหญ่! ถ.รังสิตปทุมฯ ฝนตก มีน้ำท่วมขัง เช็กจราจรล่าสุด | สวพ.FM91 - LINE TODAY",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiiwhBVV95cUxQLVpKRFR0dXJfb0tGVjVMQ2JHd1JLV09oeWZCQUdiSlQxS1BveWZTOWJEYWZsY25rQkNHQTNQbTFkQmRhNGhBV0N5YVNPU25WYjFSV1o3TXp5NFJ4Vk5jelAxLTdUZzFQemFSaXR4cllOWlBscGZlS1Vuai1GT1d1Rk5yV3lNWGJXRmpfRGJUY2tuNzgyekVnWjRNeUZQSVdlRm5melNod3pEWmhtd05vRk9IQ3pvQTdGLTBxMkNHbEJ6c09PY3B5Xy1mMnlublUzUmNZb3R4aldDQl92amxhVTlnWlduR3YzU0prVmt4dkQ1azVVQVctT0pZdmExN0NEMk1USS1NZU1CdWtnY2VnVGNUbGlYYlU5YjkybnV1N0lOa0N6XzVBbEhiLURsbjltT1ZQX0NXcksta0dlcE85UDJ0QTNyTVR0bURya3A1VEFCRDllM3BzbzBuYmdwY3lNdHVDX1ZGWHpMOE00QlRVeUNHUDVqR205QVhkVTRBX0pyY1c4OGl6bFBvRmZqUnJ0NXNCMktfWDU0dFdUY3MzRDYtVUlGRzZ0Sy10ZHFXUG9EaEpxeUpJUUM3RUxaMzY5TUQ4c0RnM2FxeGNEN2JScEVnUnNtcDRXNHBoeXlLNi1zZGlPYzNFQzRkQ2wyYno5Q3lTNllZbXNZVmYxMk5IRnpNd3ZpM1BXQXlHQTdqNjdNT2hhdXE4Y3NLTFBMc1VMU3RDNElFbU9iNzFvTHNNX0djbnhzdVZ6cXhrQzRkQl9EVEZ3STR1S2lkcHo1TzhUMVA2aGtpcnRic1V5M1lPU1FJUGx2OE9Hbl9kQ3JXa3Z5NFR5UERWa3hxV1VDeHlOaXRtY2taSGo5bzZBRjE1eG9oWDg5cFpQMzVlQkpfeEZzOG1JWGdSVzV4VW9VU0d6anh3NVJvRWlzLUoyV2V4UnRLOTZfQU9Ya0VQaHNuSlVheEs5c3QwNHBWWE5WcDhfQmNGdldNcFMtNjdib3YtdEkwSVBwSTUzOG4wQXZaWUpoMnh5VzlmWjAzN3BmUG1hZVJVWXhIcHA1V1dCLUdJSXBwVUpUN2g5VUxycGw5aWpFSkRQUzh5LXZ1S1pOYUMyRnVHb1FGbEl3OHpmZjJJNXVzQm83cFVTTzZCZjlvVklKN0NmYWZsWktic3QtbEJ5YlVqbHZqQ2pmRVlJamNXUFRVZW9nU2VwaUZydzdFRHNpWTlFdy05ZnFXWC1PY1VpZUY2OFh2ZF9YRGY0VW5iMkxIci01T01GSkE3bi0wUmpwZ3JVdjIwSUdNYXJYYzJQMWZfTEtLTmlCMjF2YlVJWW5SNmdiY0lZNEYzbDJZMXp6X3BVSXpUU0hfUkpaaEFrUFFrVnZnVmwzVVk?oc=5",
-      "published_at": "2026-12-18 12:13",
-      "age_hours": 23.1,
-      "urgency": "recovery",
-      "province": "แพร่"
-    },
-    {
-      "title": "อสังหาวูบ Q3 ยอดโอนดิ่ง 10.1% หลังเร่งโอนครึ่งปีแรก-น้ำท่วม - เดลินิวส์",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51alJXNS1uR0RYeHpjNHZLUnMybFhZSHF0SmxuS01xbTkxVnYycHFyaERnc0ZUTlJiNk01X1UzU3F6cGhBc1k1bllaT1oyUkJIVTgw?oc=5",
-      "published_at": "2026-12-18 16:09",
-      "age_hours": 19.1,
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50b0UxNjlFYTR6enAxWUxWMXBPQW5yc09QbTMxVFNSXzJTRnVNTGZVc1V6V04tS2xpX0J6YkNiNnlYTDhQSGVzcm5VekF2WDRseDRQR0ZR?oc=5",
+      "published_at": "2026-12-18 18:02",
+      "age_hours": 24.6,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
@@ -80,7 +86,16 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWXlxZUpYV3lxZno5OXVpcmxoUnlRbjVTMlBZZ3daQkJ4S0ktMlF6V2UycEpVYUtlWnU0NEk3alhmaUVIb1dMcGlkdGltdmpwbFVwandTTHBJVlJKUlF2TUpON2Z3SVJWUW5HQXZ3MnRGcmdJZHdERTZGMm5RbUxSeC1XNmJ1N1d0V2UzaXJ3OA?oc=5",
       "published_at": "2026-12-19 00:22",
-      "age_hours": 10.9,
+      "age_hours": 18.3,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "อสังหาวูบ Q3 ยอดโอนดิ่ง 10.1% หลังเร่งโอนครึ่งปีแรก-น้ำท่วม - เดลินิวส์",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51alJXNS1uR0RYeHpjNHZLUnMybFhZSHF0SmxuS01xbTkxVnYycHFyaERnc0ZUTlJiNk01X1UzU3F6cGhBc1k1bllaT1oyUkJIVTgw?oc=5",
+      "published_at": "2026-12-18 16:09",
+      "age_hours": 26.5,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
@@ -89,17 +104,44 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVGJraFNXemdFRm5lRkFVeHZHa0pJZVV1bWVCRHNkb0I4dTZENENUSW43LVNkRFNGd2pQVFB3ZWRHMTRIWktYVXZvd3NQUURWVHdZRU1KZjhNMGNUYVhTY0NESmJxSy1ja2dVb1NXOGVvVFlfWG5mVGY2ckstWlVyS1pudXVfNE0?oc=5",
       "published_at": "2026-12-19 09:12",
-      "age_hours": 2.1,
+      "age_hours": 9.4,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
     {
-      "title": "ผู้เชี่ยวชาญด้านการวางผังเมืองจากยุโรปหารือเกี่ยวกับความท้าทายในการควบคุมอุทกภัยในนครโฮจิมินห์ - Vietnam.vn",
+      "title": "ส่งต่อน้ำใจ! ‘แม็คโคร-โลตัส’ มอบเงิน 3 แสนบาท สมทบมูลนิธิอาสาเพื่อนพึ่ง (ภาฯ) ช่วยผู้ประสบอุทกภัย - แนวหน้า",
       "source": "\"อุทกภัย\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVzFfZkNody1VdWxpNVZqTDhfYll4b2p6MC1jTkVpM3VxNFRFVzhBcXFNeG1SeGc5c3lqTmIzUXRYbUNnQ1hvdGZHdXVRSjluMmI2eEZfR1p5UDZIdWFUTG0wZWpKbnV0QkhlM2VLZS1IV1RGSlNINTJWbVVjZFFCLXNhYVE4ZjFpVzlRWkkxTHdpNUp1?oc=5",
-      "published_at": "2026-12-18 07:04",
-      "age_hours": 28.2,
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDYnhlOElCNlRTTWxZdE9MRjNuQzE1WUd1ZTM5amNUd191VlZEeVJkUVVYaUtnUHVMWmRtcGNxY1ZGVVhlWXY2MWhITFQyMkp6ZFE?oc=5",
+      "published_at": "2026-12-19 13:31",
+      "age_hours": 5.1,
       "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "ซีพี แอ็กซ์ตร้า มอบ 3 แสนบาท สมทบทุนช่วยผู้ประสบอุทกภัย - posttoday",
+      "source": "\"อุทกภัย\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kU2U5ZnlERWl0OG5kT3RIUEt2WkFzaFNMV21Wb3lUYjhXRzNwYkNSdlIyZlNQcFpzLU5qdUJidU9CbWZOdUFfdXB6NkU4U3dTaTNINGgxd25ieEhU?oc=5",
+      "published_at": "2026-12-19 14:07",
+      "age_hours": 4.5,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "นิวยอร์กผงะ! หลุมยักษ์โผล่กลางแยกย่านบรูคลิน หลังท่อประปาแตก อพยพคนวุ่น",
+      "source": "มติชนออนไลน์",
+      "url": "https://www.matichon.co.th/foreign/news_6019505",
+      "published_at": "2026-12-19 16:15",
+      "age_hours": 2.4,
+      "urgency": "critical",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "สลด ดินถล่ม ทับคนงานวางท่อประตูน้ำเขื่อน พยุหะคีรี ดับ 2 สาหัส 1",
+      "source": "มติชนออนไลน์",
+      "url": "https://www.matichon.co.th/local/news_6019632",
+      "published_at": "2026-12-19 16:12",
+      "age_hours": 2.4,
+      "urgency": "critical",
       "province": "ภาพรวมประเทศ"
     }
   ]
