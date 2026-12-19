@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
-  "article_count": 12,
-  "updated_at": "2026-12-19 11:37:36",
+  "article_count": 9,
+  "updated_at": "2026-12-19 16:39:03",
   "method": "tfidf",
   "note": "คำในข้อมูลนี้ผ่านการคัดกรองด้วย TF-IDF และเพิ่มน้ำหนักคำกลุ่มเฝ้าระวังน้ำท่วม",
   "word_categories": {
@@ -27,12 +27,12 @@
   },
   "tfidf_scores": {
     "th": {
-      "ผู้ประสบอุทกภัย": 1.2023,
-      "แสนบาท": 0.8016,
-      "ดินถล่ม": 0.6851
+      "ผู้ประสบอุทกภัย": 1.0744,
+      "แสนบาท": 0.7163,
+      "ดินถล่ม": 0.6122
     },
     "en": {
-      "vietnam": 6.536
+      "vietnam": 5.7489
     }
   },
   "articles_preview": [
@@ -41,34 +41,16 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyaEppb2ZyYVk2TDhyMWlhcXI0ZFZMSElHNkswc3hCNTRGRGE1N2xaakp2Ym9JRmdhSk1Jc0lyZnpmemQ1Q2xlT3lfYUd3cWtlNTVGQjRn?oc=5",
       "published_at": "2026-12-19 13:27",
-      "age_hours": 5.2,
+      "age_hours": 10.2,
       "urgency": "critical",
       "province": "ภาพรวมประเทศ"
     },
     {
-      "title": "พาไปดูภารกิจ “PTT Group SEALs” ฝ่าวิกฤตอุทกภัย 2569 ปักธงกู้ภัยพื้นที่เข้าถึงยาก สู่พลังจิตอาสาที่เคียงข้างสังคมไทย - Marketeer Online",
+      "title": "ทำไมชาวบ้านถึงยังรอเงินชดเชยความเสียหายจากน้ำท่วมอยู่ ในขณะที่ทางเขตกำลังเรียกร้องให้ส่งเงินคืนให้กับทางจังหวัด? - Vietnam.vn",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5nWjNFWHhUMUhsRDQwTXJlVy1UT0EyOXJSa3lDT1cxWVFURklWWVBTWXBJdDdPMFdYT2c1Y3V4blV1UkRIdG4xWnNWMkNPWDIzOUZkSg?oc=5",
-      "published_at": "2026-12-18 14:00",
-      "age_hours": 28.6,
-      "urgency": "critical",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "ดำเนินการตามแนวทางการวางแผนการเดินทางเกี่ยวกับการปรับระดับพื้นดินและการระบายน้ำ - Vietnam.vn",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZXRyWHlIazd5R0Z2QldTQ1ZwUEo0QV9BYXpidVhDMnFzejFPbkVfaDhOWXk3VXhHeUhzRldUd281RHUxTk5TSVlRTFdhbUxuSkNnaDlWUFowa2xoaElLTDhmQlRPRFJfbnBFV2FqWVFlV0hrWjE2dnNnQnNLSzJPRHhrbDVnbWtqSHc?oc=5",
-      "published_at": "2026-12-19 08:13",
-      "age_hours": 10.4,
-      "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "REIC ชี้อสังหาฯ โอน Q3 วูบ 10% พิษน้ำท่วม-กำลังซื้อแผ่ว - Thunhoon",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9INk8xb1VRMnNBdzdpMEtYT01zd2swM3lfX0RIT1IwVmFLX0J2bE51TjhXOE5XUjdPM1VUY1EydGptbHpya2VTVnFaOA?oc=5",
-      "published_at": "2026-12-18 13:11",
-      "age_hours": 29.4,
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTVVNcVlLNHVPaW5JZUQ1Rm5FNU4zRFZQQWUxTGU0MHU5SHZuNWRoZFZjYV9CZ0JTSVV0Qmh4R2JKNnpxY2FVZ0xEOXNYRW9rdWJYNHZsajFuNGRfallwT2JQbG85ZnF2ZHBQZFUwZjZJeV84WFFuSk5jU3RiLUlHTGREaVFGWHRFNXRpMmF1ZG9LTXhjWVJrY21OS0tnZW9oMm0zb3Q1bUF4V2JXQVF2SF9wR2UtNkU?oc=5",
+      "published_at": "2026-12-19 21:43",
+      "age_hours": 1.9,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
@@ -77,25 +59,16 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50b0UxNjlFYTR6enAxWUxWMXBPQW5yc09QbTMxVFNSXzJTRnVNTGZVc1V6V04tS2xpX0J6YkNiNnlYTDhQSGVzcm5VekF2WDRseDRQR0ZR?oc=5",
       "published_at": "2026-12-18 18:02",
-      "age_hours": 24.6,
+      "age_hours": 29.6,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
     {
-      "title": "โครงการระยะที่ 2 ของเขื่อนกั้นน้ำขึ้นน้ำลงและควบคุมอุทกภัยในนครโฮจิมินห์ - Vietnam.vn",
+      "title": "ดำเนินการตามแนวทางการวางแผนการเดินทางเกี่ยวกับการปรับระดับพื้นดินและการระบายน้ำ - Vietnam.vn",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWXlxZUpYV3lxZno5OXVpcmxoUnlRbjVTMlBZZ3daQkJ4S0ktMlF6V2UycEpVYUtlWnU0NEk3alhmaUVIb1dMcGlkdGltdmpwbFVwandTTHBJVlJKUlF2TUpON2Z3SVJWUW5HQXZ3MnRGcmdJZHdERTZGMm5RbUxSeC1XNmJ1N1d0V2UzaXJ3OA?oc=5",
-      "published_at": "2026-12-19 00:22",
-      "age_hours": 18.3,
-      "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "อสังหาวูบ Q3 ยอดโอนดิ่ง 10.1% หลังเร่งโอนครึ่งปีแรก-น้ำท่วม - เดลินิวส์",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51alJXNS1uR0RYeHpjNHZLUnMybFhZSHF0SmxuS01xbTkxVnYycHFyaERnc0ZUTlJiNk01X1UzU3F6cGhBc1k1bllaT1oyUkJIVTgw?oc=5",
-      "published_at": "2026-12-18 16:09",
-      "age_hours": 26.5,
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZXRyWHlIazd5R0Z2QldTQ1ZwUEo0QV9BYXpidVhDMnFzejFPbkVfaDhOWXk3VXhHeUhzRldUd281RHUxTk5TSVlRTFdhbUxuSkNnaDlWUFowa2xoaElLTDhmQlRPRFJfbnBFV2FqWVFlV0hrWjE2dnNnQnNLSzJPRHhrbDVnbWtqSHc?oc=5",
+      "published_at": "2026-12-19 08:13",
+      "age_hours": 15.4,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
@@ -104,7 +77,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVGJraFNXemdFRm5lRkFVeHZHa0pJZVV1bWVCRHNkb0I4dTZENENUSW43LVNkRFNGd2pQVFB3ZWRHMTRIWktYVXZvd3NQUURWVHdZRU1KZjhNMGNUYVhTY0NESmJxSy1ja2dVb1NXOGVvVFlfWG5mVGY2ckstWlVyS1pudXVfNE0?oc=5",
       "published_at": "2026-12-19 09:12",
-      "age_hours": 9.4,
+      "age_hours": 14.4,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
@@ -113,7 +86,7 @@
       "source": "\"อุทกภัย\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDYnhlOElCNlRTTWxZdE9MRjNuQzE1WUd1ZTM5amNUd191VlZEeVJkUVVYaUtnUHVMWmRtcGNxY1ZGVVhlWXY2MWhITFQyMkp6ZFE?oc=5",
       "published_at": "2026-12-19 13:31",
-      "age_hours": 5.1,
+      "age_hours": 10.1,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
@@ -122,7 +95,7 @@
       "source": "\"อุทกภัย\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kU2U5ZnlERWl0OG5kT3RIUEt2WkFzaFNMV21Wb3lUYjhXRzNwYkNSdlIyZlNQcFpzLU5qdUJidU9CbWZOdUFfdXB6NkU4U3dTaTNINGgxd25ieEhU?oc=5",
       "published_at": "2026-12-19 14:07",
-      "age_hours": 4.5,
+      "age_hours": 9.5,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
@@ -131,7 +104,7 @@
       "source": "มติชนออนไลน์",
       "url": "https://www.matichon.co.th/foreign/news_6019505",
       "published_at": "2026-12-19 16:15",
-      "age_hours": 2.4,
+      "age_hours": 7.4,
       "urgency": "critical",
       "province": "ภาพรวมประเทศ"
     },
@@ -140,7 +113,7 @@
       "source": "มติชนออนไลน์",
       "url": "https://www.matichon.co.th/local/news_6019632",
       "published_at": "2026-12-19 16:12",
-      "age_hours": 2.4,
+      "age_hours": 7.4,
       "urgency": "critical",
       "province": "ภาพรวมประเทศ"
     }
