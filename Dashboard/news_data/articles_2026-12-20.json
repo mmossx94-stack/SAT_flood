@@ -1,7 +1,17 @@
 {
   "date": "2026-12-20",
-  "count": 8,
+  "count": 6,
   "articles": [
+    {
+      "title": "การแจ้งเตือนคุณภาพอากาศภายในอาคาร: น้ำท่วมเอกวาดอร์ - IQAir",
+      "title_clean": "การแจ้งเตือนคุณภาพอากาศภายในอาคาร น้ำท่วมเอกวาดอร์ IQAir",
+      "text_clean": "การแจ้งเตือนคุณภาพอากาศภายในอาคาร น้ำท่วมเอกวาดอร์ IQAir",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ1Vkc1JhQmNNNDJfQWVPRmxyNjQ5ODdTMVBzd3J2YjJnLXlQU0dxNmt1M1FGOUdHSnFualdnMVZWNHpSUFUxSlV1aG42RklkbnVscjRxUGM5b2ZlU3l4cmRnRUNfWklIdmhVc3FqS2d1d1p6a080ZDlVUEpEcDRKZg?oc=5",
+      "published_at": "2026-12-20 17:03",
+      "age_hours": 4.1,
+      "date": "2026-12-20"
+    },
     {
       "title": "UPDATE: สวนดุสิตโพลชี้ 3 จุดอ่อนรัฐบาลรับมือภัยพิบัติ เยียวยาช้า-แก้ปัญหาหลังเกิดเหตุ-จัดสรรงบไม่ตรงความเสี่ยง\n\nวันนี้ (20 ธันวาคม) สวนดุสิตโพล มหาวิทยาลัยสวนดุสิต เปิดเผยผลสำรวจความคิดเห็นของประชาชนทั่วประเทศ เรื่อง ‘คนไทยกับการรับมือภัยพิบัติในอนาคต’ จากกลุ่มตัวอย่างจำนวน 1,149 คน ผ่านการสำรวจทางออนไลน์และภาคสนาม ระหว่างวันที่ 15-18 ธันวาคม 2569\n\nผลสำรวจพบว่า กลุ่มตัวอย่าง 68.15% มองว่าจุดอ่อนของการบริหารจัดการภัยพิบัติในปัจจุบันคือ การช่วยเหลือและเยียวยาผู้ประสบภัยล่าช้าและไม่ทั่วถึง ขณะที่หากรัฐมีงบประมาณจำกัด กลุ่มตัวอย่าง 29.41% ต้องการให้จัดสรรงบประมาณไปสำรวจพื้นที่เสี่ยงและวางแผนป้องกันภัยพิบัติล่วงหน้าเป็นอันดับแรก\n\nส่วนการปรับปรุงกฎหมายหรือมาตรการรับมือภัยพิบัติ กลุ่มตัวอย่าง 66.14% ต้องการให้กำหนดหน้าที่และความรับผิดชอบของแต่ละหน่วยงานอย่างชัดเจน ขณะที่ 54.13% พร้อมมีส่วนร่วมด้วยการแจ้งข้อมูลความเสี่ยงในพื้นที่ให้หน่วยงานรับทราบ และ 30.27% ฝากถึงรัฐบาลให้เน้นการป้องกันก่อนเกิดเหตุ พร้อมวางแผนรับมือทั้งระยะสั้น ระยะกลาง และระยะยาว\n\nดร.พรพรรณ บัวทอง ประธานสวนดุสิตโพล ระบุว่า ผ - Facebook",
       "title_clean": "UPDATE สวนดุสิตโพลชี้ จุดอ่อนรัฐบาลรับมือภัยพิบัติ เยียวยาช้า แก้ปัญหาหลังเกิดเหตุ จัดสรรงบไม่ตรงความเสี่ยง วันนี้ ธันวาคม สวนดุสิตโพล มหาวิทยาลัยสวนดุสิต เปิดเผยผลสำรวจความคิดเห็นของประชาชนทั่วประเทศ เรื่อง คนไทยกับการรับมือภัยพิบัติในอนาคต จากกลุ่มตัวอย่างจำนวน คน ผ่านการสำรวจทางออนไลน์และภาคสนาม ระหว่างวันที่ ธันวาคม ผลสำรวจพบว่า กลุ่มตัวอย่าง มองว่าจุดอ่อนของการบริหารจัดการภัยพิบัติในปัจจุบันคือ การช่วยเหลือและเยียวยาผู้ประสบภัยล่าช้าและไม่ทั่วถึง ขณะที่หากรัฐมีงบประมาณจำกัด กลุ่มตัวอย่าง ต้องการให้จัดสรรงบประมาณไปสำรวจพื้นที่เสี่ยงและวางแผนป้องกันภัยพิบัติล่วงหน้าเป็นอันดับแรก ส่วนการปรับปรุงกฎหมายหรือมาตรการรับมือภัยพิบัติ กลุ่มตัวอย่าง ต้องการให้กำหนดหน้าที่และความรับผิดชอบของแต่ละหน่วยงานอย่างชัดเจน ขณะที่ พร้อมมีส่วนร่วมด้วยการแจ้งข้อมูลความเสี่ยงในพื้นที่ให้หน่วยงานรับทราบ และ ฝากถึงรัฐบาลให้เน้นการป้องกันก่อนเกิดเหตุ พร้อมวางแผนรับมือทั้งระยะสั้น ระยะกลาง และระยะยาว ดร พรพรรณ บัวทอง ประธานสวนดุสิตโพล ระบุว่า ผ Facebook",
@@ -9,7 +19,17 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMisAdBVV95cUxPMVVDWXR1emJyaUNFMDNyQjJab1ZINE1CZ09XMlo5UVlOVG9hNktxY0NWLWxXNG9LTzFsemxsWlFVSnRjOXkxRjFSRHI1TWNET1ZLdjhSNE1uam5xTTYzTnNVQURxSUVjSVJiTDd6cE5HVnNMUTIzSzNZSWJGT3B5NmxMM1hGZF9kTzBEZjg0Rl9fRUhDeGl2NHNqRDJENGlUemlBSEFTaWJEdGxJekh4bXlNeWRiM3AtejFIaFdVSnVjTDNzREI1WU94cGgxT19OSDNkVV81ZFpXQ2ZSbXJYcVI4QUt3TzFtU0k0ajB6LTQzRnN6cWFPVkFfYVpFOXhJcHh4Ym9OOXU1VnV0SXBzclN3bFVmVXFJdHJyeHNUSXZrVUQ2cVpRM3A2NV9kVGRIbEJhN2FBMC10N1V2NTFIMHYwSHRDWm9YYVF1WFZOVVJvQlY0c1RKU3NtRm5adXlqU244b0M4aEpwQW4tNlg3TGpKSGYwaFRYRjNVakcxTUFqcDFQZnBFbjhBMXJrVDg2Uk9mRnlvZExtbzgwQ3Z3ZU5zUGxJUWlLcGxxLURyQmIycVp6MVdoTmJhSDdDMlplTnU0ZTlqU2VwaF9CR2hOdkxLbkUwWE1EXzc2OE52WFhaQWFvWUNZVmVWRVM2TFIwS2x2dGhZRk5KdHVhU2FqSUR3OFhKWTVoM2RvSWQzd3dKakpsWnkxWkpuWVhodUVyWDV2N0xjNnIwWHJ2cVZGa2pKLVA1aGdlbmJkUFlmRC1ZUkRkcW55TVVkOVJfOWZ5azA1cUwzWjE2N1JXSjl1WDhwdFh1N0k3VkRkaEFrUnBoNHVpWlVNQ2pDX240cHFJb2d5c1oyc2VjN01jMlRMVTM5Vmp2NTVhREgtWGE1b2ZlSFJyTVFoZm8wa3lTVjJ5b25xamhreFg0bTNfUXFFdC12eTNBVXJWOUV3WVNoMGNIUE02c3R0X1gydVYyLUFVc0NrNEllM2U2aGNSUElwZmV2RGhEVWN2WUh6b0NpaVcwbVM2MWFkeEJoV1hMUVdxd1Z4bkFuY3RtMWRRM1BEYW01V2Uwa0FtdFpZYW9OcXRMUmNwYVAtSXdHWkN6YmVzT3d2U0ZRZEtHUWdMQmhVS19KQzBVamI4SE5rOU02VEk4TlRHSENxMGlCUThpUWlhU3hJR2N4dnFKNWpkRkVhOGVHRXVOdGhFMHVaWUJQQVBPY29RNi1hcWhxS3dkVkI5WjlpSlNZMUwzNVlOMXEtSA?oc=5",
       "published_at": "2026-12-20 09:28",
-      "age_hours": 5.2,
+      "age_hours": 11.7,
+      "date": "2026-12-20"
+    },
+    {
+      "title": "จับตามรสุม! สทนช. เตือน ใต้ฝนหนัก 21–25 ธ.ค. เช็กน้ำในเขื่อนล่าสุด - bangkokbiznews",
+      "title_clean": "จับตามรสุม สทนช เตือน ใต้ฝนหนัก ธ ค เช็กน้ำในเขื่อนล่าสุด bangkokbiznews",
+      "text_clean": "จับตามรสุม สทนช เตือน ใต้ฝนหนัก ธ ค เช็กน้ำในเขื่อนล่าสุด bangkokbiznews",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uNGZxdUtuZFhtbmxyNEdIaGVNQ2JrcXByR3dzc2gzczBzaDRIeHFZQUdiWGVoMmdpR2tqQVRvVElVZDBXNWdvbDNWMmJIaWlkd05uLVZCaU5wdjNILUFfTnNHTEVlUQ?oc=5",
+      "published_at": "2026-12-20 20:41",
+      "age_hours": 0.5,
       "date": "2026-12-20"
     },
     {
@@ -19,17 +39,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nRENPRlNSQVQ2dnV5UERtblNZeGt3WUhSWTFIbU9mdlowUkJVclozUk96MVdyRHdrMTRIc2JiUEs2el84UVZKTjJyN2xQX3VCMlNj?oc=5",
       "published_at": "2026-12-19 18:55",
-      "age_hours": 19.8,
-      "date": "2026-12-20"
-    },
-    {
-      "title": "ทำไมชาวบ้านถึงยังรอเงินชดเชยความเสียหายจากน้ำท่วมอยู่ ในขณะที่ทางเขตกำลังเรียกร้องให้ส่งเงินคืนให้กับทางจังหวัด? - Vietnam.vn",
-      "title_clean": "ทำไมชาวบ้านถึงยังรอเงินชดเชยความเสียหายจากน้ำท่วมอยู่ ในขณะที่ทางเขตกำลังเรียกร้องให้ส่งเงินคืนให้กับทางจังหวัด vn",
-      "text_clean": "ทำไมชาวบ้านถึงยังรอเงินชดเชยความเสียหายจากน้ำท่วมอยู่ ในขณะที่ทางเขตกำลังเรียกร้องให้ส่งเงินคืนให้กับทางจังหวัด vn ทำไมชาวบ้านถึงยังรอเงินชดเชยความเสียหายจากน้ำท่วมอยู่ ในขณะที่ทางเขตกำลังเรียกร้องให้ส่งเงินคืนให้กับทางจังหวัด Vietnam vn",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTVVNcVlLNHVPaW5JZUQ1Rm5FNU4zRFZQQWUxTGU0MHU5SHZuNWRoZFZjYV9CZ0JTSVV0Qmh4R2JKNnpxY2FVZ0xEOXNYRW9rdWJYNHZsajFuNGRfallwT2JQbG85ZnF2ZHBQZFUwZjZJeV84WFFuSk5jU3RiLUlHTGREaVFGWHRFNXRpMmF1ZG9LTXhjWVJrY21OS0tnZW9oMm0zb3Q1bUF4V2JXQVF2SF9wR2UtNkU?oc=5",
-      "published_at": "2026-12-19 21:43",
-      "age_hours": 17.0,
+      "age_hours": 26.2,
       "date": "2026-12-20"
     },
     {
@@ -39,7 +49,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVENfRC1tTWFiU3ZCMHpUWWVnZE0tZTZLS29iSEF3eWIwa2xPNXNGMm1GY3JZNVYyQWhHd0liT0xjNkpzTjZXU09LUzA1cVB5c01KUGZsam1PWHNCT29DeDFQUHhYQlhJUGNtU0FGeGptam9QN2FSSEdwSlk3T2dfelFwb3ctZw?oc=5",
       "published_at": "2026-12-20 08:06",
-      "age_hours": 6.6,
+      "age_hours": 13.0,
       "date": "2026-12-20"
     },
     {
@@ -49,37 +59,7 @@
       "source": "\"อุทกภัย\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RWVRPX0Z0MnNrVGVfSHRtb3hBcFBBZUxVenJ6X0g5SWpOTWlEb0g3dVJ5VUdscDF4eVdFclVSQ1JIXzJiNnFWQk5BUDJ4Zkd5cy1EQkxYLTk?oc=5",
       "published_at": "2026-12-20 10:01",
-      "age_hours": 4.7,
-      "date": "2026-12-20"
-    },
-    {
-      "title": "ส่งต่อน้ำใจ! ‘แม็คโคร-โลตัส’ มอบเงิน 3 แสนบาท สมทบมูลนิธิอาสาเพื่อนพึ่ง (ภาฯ) ช่วยผู้ประสบอุทกภัย - แนวหน้า",
-      "title_clean": "ส่งต่อน้ำใจ แม็คโคร โลตัส มอบเงิน แสนบาท สมทบมูลนิธิอาสาเพื่อนพึ่ง ภาฯ ช่วยผู้ประสบอุทกภัย แนวหน้า",
-      "text_clean": "ส่งต่อน้ำใจ แม็คโคร โลตัส มอบเงิน แสนบาท สมทบมูลนิธิอาสาเพื่อนพึ่ง ภาฯ ช่วยผู้ประสบอุทกภัย แนวหน้า",
-      "source": "\"อุทกภัย\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDYnhlOElCNlRTTWxZdE9MRjNuQzE1WUd1ZTM5amNUd191VlZEeVJkUVVYaUtnUHVMWmRtcGNxY1ZGVVhlWXY2MWhITFQyMkp6ZFE?oc=5",
-      "published_at": "2026-12-19 13:31",
-      "age_hours": 25.2,
-      "date": "2026-12-20"
-    },
-    {
-      "title": "ซีพี แอ็กซ์ตร้า มอบ 3 แสนบาท สมทบทุนช่วยผู้ประสบอุทกภัย - posttoday",
-      "title_clean": "ซีพี แอ็กซ์ตร้า มอบ แสนบาท สมทบทุนช่วยผู้ประสบอุทกภัย posttoday",
-      "text_clean": "ซีพี แอ็กซ์ตร้า มอบ แสนบาท สมทบทุนช่วยผู้ประสบอุทกภัย posttoday",
-      "source": "\"อุทกภัย\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kU2U5ZnlERWl0OG5kT3RIUEt2WkFzaFNMV21Wb3lUYjhXRzNwYkNSdlIyZlNQcFpzLU5qdUJidU9CbWZOdUFfdXB6NkU4U3dTaTNINGgxd25ieEhU?oc=5",
-      "published_at": "2026-12-19 14:07",
-      "age_hours": 24.6,
-      "date": "2026-12-20"
-    },
-    {
-      "title": "โพลชี้ 3 จุดอ่อนรัฐบาลจัดการภัยพิบัติ ช่วยเหลือช้า เน้นแก้หลังเกิดเหตุ แนะสำรวจพื้นที่เสี่ยง ป้องกันล่วงหน้า",
-      "title_clean": "โพลชี้ จุดอ่อนรัฐบาลจัดการภัยพิบัติ ช่วยเหลือช้า เน้นแก้หลังเกิดเหตุ แนะสำรวจพื้นที่เสี่ยง ป้องกันล่วงหน้า",
-      "text_clean": "โพลชี้ จุดอ่อนรัฐบาลจัดการภัยพิบัติ ช่วยเหลือช้า เน้นแก้หลังเกิดเหตุ แนะสำรวจพื้นที่เสี่ยง ป้องกันล่วงหน้า สวนดุสิตโพล ชี้คนมอง จุดอ่อนรัฐบาลจัดการภัยพิบัติ ช่ว",
-      "source": "มติชนออนไลน์",
-      "url": "https://www.matichon.co.th/politics/news_6020392",
-      "published_at": "2026-12-20 13:46",
-      "age_hours": 0.9,
+      "age_hours": 11.1,
       "date": "2026-12-20"
     }
   ]
