@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-20",
-  "article_count": 6,
-  "updated_at": "2026-12-20 14:08:42",
+  "date": "2026-12-21",
+  "article_count": 7,
+  "updated_at": "2026-12-20 19:50:24",
   "method": "tfidf",
   "note": "คำในข้อมูลนี้ผ่านการคัดกรองด้วย TF-IDF และเพิ่มน้ำหนักคำกลุ่มเฝ้าระวังน้ำท่วม",
   "word_categories": {},
@@ -20,7 +20,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ1Vkc1JhQmNNNDJfQWVPRmxyNjQ5ODdTMVBzd3J2YjJnLXlQU0dxNmt1M1FGOUdHSnFualdnMVZWNHpSUFUxSlV1aG42RklkbnVscjRxUGM5b2ZlU3l4cmRnRUNfWklIdmhVc3FqS2d1d1p6a080ZDlVUEpEcDRKZg?oc=5",
       "published_at": "2026-12-20 17:03",
-      "age_hours": 4.1,
+      "age_hours": 9.8,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
@@ -29,7 +29,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMisAdBVV95cUxPMVVDWXR1emJyaUNFMDNyQjJab1ZINE1CZ09XMlo5UVlOVG9hNktxY0NWLWxXNG9LTzFsemxsWlFVSnRjOXkxRjFSRHI1TWNET1ZLdjhSNE1uam5xTTYzTnNVQURxSUVjSVJiTDd6cE5HVnNMUTIzSzNZSWJGT3B5NmxMM1hGZF9kTzBEZjg0Rl9fRUhDeGl2NHNqRDJENGlUemlBSEFTaWJEdGxJekh4bXlNeWRiM3AtejFIaFdVSnVjTDNzREI1WU94cGgxT19OSDNkVV81ZFpXQ2ZSbXJYcVI4QUt3TzFtU0k0ajB6LTQzRnN6cWFPVkFfYVpFOXhJcHh4Ym9OOXU1VnV0SXBzclN3bFVmVXFJdHJyeHNUSXZrVUQ2cVpRM3A2NV9kVGRIbEJhN2FBMC10N1V2NTFIMHYwSHRDWm9YYVF1WFZOVVJvQlY0c1RKU3NtRm5adXlqU244b0M4aEpwQW4tNlg3TGpKSGYwaFRYRjNVakcxTUFqcDFQZnBFbjhBMXJrVDg2Uk9mRnlvZExtbzgwQ3Z3ZU5zUGxJUWlLcGxxLURyQmIycVp6MVdoTmJhSDdDMlplTnU0ZTlqU2VwaF9CR2hOdkxLbkUwWE1EXzc2OE52WFhaQWFvWUNZVmVWRVM2TFIwS2x2dGhZRk5KdHVhU2FqSUR3OFhKWTVoM2RvSWQzd3dKakpsWnkxWkpuWVhodUVyWDV2N0xjNnIwWHJ2cVZGa2pKLVA1aGdlbmJkUFlmRC1ZUkRkcW55TVVkOVJfOWZ5azA1cUwzWjE2N1JXSjl1WDhwdFh1N0k3VkRkaEFrUnBoNHVpWlVNQ2pDX240cHFJb2d5c1oyc2VjN01jMlRMVTM5Vmp2NTVhREgtWGE1b2ZlSFJyTVFoZm8wa3lTVjJ5b25xamhreFg0bTNfUXFFdC12eTNBVXJWOUV3WVNoMGNIUE02c3R0X1gydVYyLUFVc0NrNEllM2U2aGNSUElwZmV2RGhEVWN2WUh6b0NpaVcwbVM2MWFkeEJoV1hMUVdxd1Z4bkFuY3RtMWRRM1BEYW01V2Uwa0FtdFpZYW9OcXRMUmNwYVAtSXdHWkN6YmVzT3d2U0ZRZEtHUWdMQmhVS19KQzBVamI4SE5rOU02VEk4TlRHSENxMGlCUThpUWlhU3hJR2N4dnFKNWpkRkVhOGVHRXVOdGhFMHVaWUJQQVBPY29RNi1hcWhxS3dkVkI5WjlpSlNZMUwzNVlOMXEtSA?oc=5",
       "published_at": "2026-12-20 09:28",
-      "age_hours": 11.7,
+      "age_hours": 17.4,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
@@ -38,26 +38,35 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uNGZxdUtuZFhtbmxyNEdIaGVNQ2JrcXByR3dzc2gzczBzaDRIeHFZQUdiWGVoMmdpR2tqQVRvVElVZDBXNWdvbDNWMmJIaWlkd05uLVZCaU5wdjNILUFfTnNHTEVlUQ?oc=5",
       "published_at": "2026-12-20 20:41",
-      "age_hours": 0.5,
+      "age_hours": 6.2,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "‘อรรถกร‘ รัฐบาล 3 ข้อ เร่งช่วยเกษตรกรฉะเชิงเทรา หลังน้ำท่วมเสียหายหนัก - เดลินิวส์",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nRENPRlNSQVQ2dnV5UERtblNZeGt3WUhSWTFIbU9mdlowUkJVclozUk96MVdyRHdrMTRIc2JiUEs2el84UVZKTjJyN2xQX3VCMlNj?oc=5",
-      "published_at": "2026-12-19 18:55",
-      "age_hours": 26.2,
-      "urgency": "warning",
-      "province": "ฉะเชิงเทรา"
     },
     {
       "title": "เร่งแก้ไขสถานการณ์ดินถล่มตามลำธารจิ๋งฝางโดยทันที - Vietnam.vn",
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVENfRC1tTWFiU3ZCMHpUWWVnZE0tZTZLS29iSEF3eWIwa2xPNXNGMm1GY3JZNVYyQWhHd0liT0xjNkpzTjZXU09LUzA1cVB5c01KUGZsam1PWHNCT29DeDFQUHhYQlhJUGNtU0FGeGptam9QN2FSSEdwSlk3T2dfelFwb3ctZw?oc=5",
       "published_at": "2026-12-20 08:06",
-      "age_hours": 13.0,
+      "age_hours": 18.7,
       "urgency": "critical",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "ปภ.สรุปพื้นที่อุทกภัย 38 จังหวัด ปชช.เดือนร้อนแล้วกว่า 3 ล้านคน เสียชีวิต 34 คน - Thai PBS",
+      "source": "\"อุทกภัย\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90WUNXalRMdlVZUUFsZmEzemx6VUMzY18ydTRZZEU2UEtHN3BJQTB0UHE1RXFzbXVSbEpEaEJKYW9zcGN3blFhaWZQTklfOWFTZHlYQWp5Y0E?oc=5",
+      "published_at": "2026-12-20 08:48",
+      "age_hours": 18.0,
+      "urgency": "critical",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "ส่งต่อความช่วยเหลือให้กับผู้ประสบอุทกภัย - SCB.CO.TH",
+      "source": "\"อุทกภัย\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMzFlNEoxbEZuNi1FVGJTT29hQ3VINDBleExYdUFDUzBMcFhvLWNaVnRnOU5Dc0VVbEhQV2NCOTJSeVg2SVhHRHZXRkVXeTBZSWFkX21iMTUxRUQwMGlKLWh5b1ZMT1otQWRYdlMtQm9OdUN5U0pFRHJXUXdVOXJQTA?oc=5",
+      "published_at": "2026-12-20 10:29",
+      "age_hours": 16.3,
+      "urgency": "recovery",
       "province": "ภาพรวมประเทศ"
     },
     {
@@ -65,7 +74,7 @@
       "source": "\"อุทกภัย\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RWVRPX0Z0MnNrVGVfSHRtb3hBcFBBZUxVenJ6X0g5SWpOTWlEb0g3dVJ5VUdscDF4eVdFclVSQ1JIXzJiNnFWQk5BUDJ4Zkd5cy1EQkxYLTk?oc=5",
       "published_at": "2026-12-20 10:01",
-      "age_hours": 11.1,
+      "age_hours": 16.8,
       "urgency": "recovery",
       "province": "ภาพรวมประเทศ"
     }
