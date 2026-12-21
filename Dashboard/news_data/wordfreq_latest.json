@@ -1,35 +1,115 @@
 {
   "date": "2026-12-21",
-  "article_count": 9,
-  "updated_at": "2026-12-21 04:29:31",
+  "article_count": 30,
+  "updated_at": "2026-12-21 14:30:25",
   "method": "tfidf",
   "note": "คำในข้อมูลนี้ผ่านการคัดกรองด้วย TF-IDF และเพิ่มน้ำหนักคำกลุ่มเฝ้าระวังน้ำท่วม",
-  "word_categories": {},
+  "word_categories": {
+    "ฝนตกหนัก": "monitoring",
+    "เคลียร์คำร้องเยียวยาน้ำท่วมตกค้าง": "general",
+    "เคลียร์คำร้องเยียวยาน้ำท่วมตกค้างใน": "general",
+    "ผู้ประสบอุทกภัย": "relief",
+    "สูญหายอีก": "general",
+    "ระดับน้ำ": "monitoring",
+    "เมตร": "general",
+    "ถุงยังชีพ": "relief",
+    "ครัวเรือน": "general",
+    "เงินเยียวยา": "general",
+    "ล้านบาท": "general",
+    "จังหวัดนราธิวาส": "general",
+    "กรมประชาสัมพันธ์": "general",
+    "อนุมัติเพิ่ม": "general",
+    "ชี้ค่าซ่อมบ้าน": "general",
+    "ทุนอาชีพ": "general",
+    "จัดการศพ": "general",
+    "เมื่อวันที่": "general",
+    "ธันวาคม": "general",
+    "รายการ": "general"
+  },
   "word_freq": {
-    "th": {},
-    "en": {},
-    "combined": {}
+    "th": {
+      "ฝนตกหนัก": 4,
+      "เคลียร์คำร้องเยียวยาน้ำท่วมตกค้าง": 3,
+      "เคลียร์คำร้องเยียวยาน้ำท่วมตกค้างใน": 2,
+      "ผู้ประสบอุทกภัย": 3,
+      "สูญหายอีก": 3,
+      "ระดับน้ำ": 2,
+      "เมตร": 2,
+      "ถุงยังชีพ": 2,
+      "ครัวเรือน": 3,
+      "เงินเยียวยา": 2,
+      "ล้านบาท": 3,
+      "จังหวัดนราธิวาส": 2,
+      "กรมประชาสัมพันธ์": 2,
+      "อนุมัติเพิ่ม": 3,
+      "ชี้ค่าซ่อมบ้าน": 2,
+      "ทุนอาชีพ": 2,
+      "จัดการศพ": 2,
+      "เมื่อวันที่": 2,
+      "ธันวาคม": 2,
+      "รายการ": 2
+    },
+    "en": {
+      "vietnam": 2
+    },
+    "combined": {
+      "ฝนตกหนัก": 100,
+      "เคลียร์คำร้องเยียวยาน้ำท่วมตกค้าง": 75,
+      "เคลียร์คำร้องเยียวยาน้ำท่วมตกค้างใน": 50,
+      "ผู้ประสบอุทกภัย": 75,
+      "สูญหายอีก": 75,
+      "ระดับน้ำ": 50,
+      "เมตร": 50,
+      "ถุงยังชีพ": 50,
+      "ครัวเรือน": 75,
+      "เงินเยียวยา": 50,
+      "ล้านบาท": 75,
+      "จังหวัดนราธิวาส": 50,
+      "กรมประชาสัมพันธ์": 50,
+      "อนุมัติเพิ่ม": 75,
+      "ชี้ค่าซ่อมบ้าน": 50,
+      "ทุนอาชีพ": 50,
+      "จัดการศพ": 50,
+      "เมื่อวันที่": 50,
+      "ธันวาคม": 50,
+      "รายการ": 50,
+      "vietnam": 60
+    }
   },
   "tfidf_scores": {
-    "th": {},
-    "en": {}
+    "th": {
+      "ฝนตกหนัก": 4.0977,
+      "เคลียร์คำร้องเยียวยาน้ำท่วมตกค้าง": 3.4831,
+      "เคลียร์คำร้องเยียวยาน้ำท่วมตกค้างใน": 3.4008,
+      "ผู้ประสบอุทกภัย": 2.4763,
+      "สูญหายอีก": 2.0846,
+      "ระดับน้ำ": 1.5287,
+      "เมตร": 1.5287,
+      "ถุงยังชีพ": 1.2508,
+      "ครัวเรือน": 1.0757,
+      "เงินเยียวยา": 0.8992,
+      "ล้านบาท": 0.6867,
+      "จังหวัดนราธิวาส": 0.6115,
+      "กรมประชาสัมพันธ์": 0.6115,
+      "อนุมัติเพิ่ม": 0.6073,
+      "ชี้ค่าซ่อมบ้าน": 0.5419,
+      "ทุนอาชีพ": 0.5419,
+      "จัดการศพ": 0.5419,
+      "เมื่อวันที่": 0.5071,
+      "ธันวาคม": 0.5071,
+      "รายการ": 0.1665
+    },
+    "en": {
+      "vietnam": 6.6707
+    }
   },
   "articles_preview": [
     {
-      "title": "'กวีเหลวไหลแท้' แซะ 'เท้ง-ไอซ์' ดำนาหรือลุยน้ำท่วม! - ไทยโพสต์",
+      "title": "มท.3 เดินหน้าเขื่อนผ้องกันน้ำท่วมแม่สาย! เร่งอัดงบก่อสร้างทันที มุ่งตัดวงจรน้ำท่วมซ้ำซาก - ผู้จัดการออนไลน์",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RTERVOUhjd2lGcDNBMFhlRjVnMURDVzdVcVNXNEpVeXAwcHQ0VC0tbkJwOGZQT29IWkk4UHptOFBXanZscjlrSllORWd6YjBFbFFMU29VMUo?oc=5",
-      "published_at": "2026-12-21 08:38",
-      "age_hours": 2.9,
-      "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "พิษเอลนีโญ เอกวาดอร์ฝนตกหนัก-น้ำท่วมฉับพลัน คร่าชีวิต 12 ราย - springnews",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85ek92MV9uMzl6X21mTjZHZGQxV0VhM0dic1RnZEhDWFhUUmFLOTBTSG9URUF5MHZya2hfeEZjOVg5eGNJUElZLVh6eDlFWHFRbzZIR0swQnVqU2N3bmNvOW5TRlQyYUpRRlBrVzhvaFJZZXM?oc=5",
-      "published_at": "2026-12-21 09:17",
-      "age_hours": 2.2,
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QRldSTjF0RlBTZ2FTTXN5eGozUUxtODNYYWI4SnFOVk9fUkJMcjU2SUJIMExwcTFNcHlEMS13aUozNF9KQ3FWNDdYNVl5U3ZoQUxHZFhQZFFYRmlIUzZWYQ?oc=5",
+      "published_at": "2026-12-21 13:33",
+      "age_hours": 8.0,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
@@ -38,63 +118,261 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55b0NHQldlbnlsa00yYUtfeFFNcjdjUHBCdWJZZHd2WnFOb3VvY2l2c2o4YllBbUItZVRETVpsWU5WSThPS0l5RDlmbnNQcEVsSTNyeHNyRXJYQ1k?oc=5",
       "published_at": "2026-12-21 10:06",
-      "age_hours": 1.4,
+      "age_hours": 11.4,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "'กวีเหลวไหลแท้' แซะ 'เท้ง-ไอซ์' ดำนาหรือลุยน้ำท่วม! - ไทยโพสต์",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RTERVOUhjd2lGcDNBMFhlRjVnMURDVzdVcVNXNEpVeXAwcHQ0VC0tbkJwOGZQT29IWkk4UHptOFBXanZscjlrSllORWd6YjBFbFFMU29VMUo?oc=5",
+      "published_at": "2026-12-21 08:38",
+      "age_hours": 12.9,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "น้ำท่วมเหมืองอินเดียขัดขวางกู้ภัย พบร่างดับแล้ว 50 ราย - เนชั่นทีวี สถานีข่าว 24 ชั่วโมง",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lMXMyYnRUZHhHdVBrUU1CTzB0Y3Q3ZUt4dTB2Y0M0ekl3RmwzLXlFVS0wVkNMNHRqYTZ5VXV0Qzg0cW9TNXZ5aEhTWkpEWWl1NHhOR0VPbThfdw?oc=5",
+      "published_at": "2026-12-21 12:06",
+      "age_hours": 9.4,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "ปลัดกทม.สั่ง 50 เขต เคลียร์คำร้องเยียวยาน้ำท่วมตกค้าง ชี้ค่าซ่อมบ้าน-ทุนอาชีพ-จัดการศพ รอปภ.อนุมัติเพิ่ม - ข่าวสด",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DTHRuRHJ0dlNDNkNZdDU5ODJ5SkxwQ1pJWllfN3Ftd1hUOWU1azEtWG92UjhxR1lIQXZhZGJtZU1vMTFqa3ZLNVVDREgyWlBjSzlBMlI0TjJDYjU5NEZiT0NZZw?oc=5",
+      "published_at": "2026-12-21 18:15",
+      "age_hours": 3.3,
+      "urgency": "recovery",
+      "province": "กรุงเทพฯ"
+    },
+    {
+      "title": "ปารากวัยวิกฤต น้ำท่วมสูง 7.7 เมตร - TNN Thailand",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZWHZZOFJQSDcwYlk1UFNqQkhubV9vQ3RDck0tcms4V3J4UEFNWl9hVllQc3BtNldYV0pnUjBVOHRBQVoydlVmNmtmZVdvbnRzdFJn?oc=5",
+      "published_at": "2026-12-21 13:30",
+      "age_hours": 8.0,
+      "urgency": "critical",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "พิษเอลนีโญ เอกวาดอร์ฝนตกหนัก-น้ำท่วมฉับพลัน คร่าชีวิต 12 ราย - springnews",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85ek92MV9uMzl6X21mTjZHZGQxV0VhM0dic1RnZEhDWFhUUmFLOTBTSG9URUF5MHZya2hfeEZjOVg5eGNJUElZLVh6eDlFWHFRbzZIR0swQnVqU2N3bmNvOW5TRlQyYUpRRlBrVzhvaFJZZXM?oc=5",
+      "published_at": "2026-12-21 09:17",
+      "age_hours": 12.2,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "กู้ภัยอินเดียเจอปัญหาน้ำท่วม ขัดขวางการค้นหาคนงานสูญหายจากเหตุเหมืองระเบิด - เดลินิวส์",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OcFM3UXp3ZC01dElVcWhZdHF2Wk5xV3huSlc2dkktV3R6b3V0Zkl4MjdhQ2pHMjlyMW5mT2wxNm0yeGlHcHB6a2ZRanU4ZE5mVXk4?oc=5",
+      "published_at": "2026-12-21 16:41",
+      "age_hours": 4.8,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "เงินเยียวยาน้ำท่วม 2569 โอนวันนี้ 13 จว. จ่ายเพิ่ม 5,778 ครัวเรือน - bangkokbiznews",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDUGRyeEtBRVl0ejdoUmdQd0dBUUh6VWk5d3ZvdWUxX3U3MjNrY3R2Yk9GbTFBUHRnc0Z5WjFjbHd0RG1xQkxkMERUbnpZWDVYLS05X29CY1p1bF82UlZ6VEFxZnpxZw?oc=5",
+      "published_at": "2026-12-21 15:11",
+      "age_hours": 6.3,
+      "urgency": "recovery",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "อดีตรองนายก ทน.หาดใหญ่ ชี้แจงปมลาออก ย้ำไม่ได้หนีคดีถุงยังชีพน้ำท่วม 49.6 ล้านบาท - ข่าวสด",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xcWpQTk82VWZMcjUxTDFySkctMUdlNkp4QUt3M0I2X1dSUFhNVkY5cUxnSTZnN3pQdmU4c1FYXzVrb1VId3kwZjJFZ1hoeXc5OEg4X2FSM1dJUV9MRFZUcGppU0s3dw?oc=5",
+      "published_at": "2026-12-21 18:16",
+      "age_hours": 3.2,
+      "urgency": "recovery",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "กทม. สั่ง 50 เขต เคลียร์คำร้องเยียวยาน้ำท่วมตกค้างใน 23 ธ.ค. นี้ ชี้ค่าซ่อมบ้าน-ทุนอาชีพ-จัดการศพ รอ ปภ. อนุมัติเพิ่ม มุ่งประโยชน์สูงสุดเพื่อประชาชน\n\n(21 ธ.ค. 69) \n\n🌟 ขีดเส้นเคลียร",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiogdBVV95cUxQQXhQQ1lhNVFCYmNpQ09pSU44UlhXX3RjRlRBUjJaeDEtVlo1RUdxZjIwVXZLeFpmQXlNQUkwdGNULUZXZjd6Ti01YXhLV21MdTVveHhnWDlPTjIzVDhCX1FMYXdJaGxLVmE4djNFTE1RMGZvbEk2ZUZzaHo2MllULXgzM1dJalcyYk8tV19wLXFyRlZiNUtTWDE5UE1XYWY3eEFLX192UFRPNWVJM2xYZFg1Nk1PdVZkMnFUbmJfcmZNT1JBUnFZWlkwS2I5RDRuanVUeHpiWEdVMTZsNU5hYnloZ3hhTnBwSnA0bWt6NjBOUHFRcmhkc0liUEluMTNsd21HVzI3c1RCeXhxak12NGw2UFVWOEZKYnRaaUxoaEFpNE1BX2lNR2Zhb010TzRTcjRRUTJVcjM5Y1NDZGlHZk1NQzVMT3hRM1RHSXkwenIzbVhqRDVYSDFSR0xqUk5hbktIRE5QWE40YmRBSTBsYlJkdF9iT2lWQkozdThvUUROVDdNZHdLMGFWSU9RakxFOUp3R3BCXy1ybFZRbjZfZGdVdUhNN1N6eXp6a1NUMGlJYXQtaS05X3owRzZuZEtRVU5BazdRaldrZEhVemRqUFJ4c01pdVdBN1hLT2VIakI2OG9CT2RIYzdVYzJIZXp1LU10enFrbG1UVTNBVkF2V2ctWkYySWRYQXhXSnlBZ3MyQW9ELWpEdHZOWjdocmFJZVEtbXRWMUFGd1Rfbl9UY0NfelpHNnlxRW5VZS1IXzRLS0FxUnJ0ZzZEZmZ0cU41RFRJRFZBc2c0Ul95UUd0S2dVMFdkVHVyb3U5QWJZeW5VVHpNX012LWZMWWU0UXhFdUxqQXpaZUJzcHpYNUplT3oweG9UUEwyNXBrUkx6MU40b3hCM2VfNHNKVm9oRThTTnQ4YlV0Y3Fzc0V6Qi1fSUhJbkRRRkkxVkdSeUFfa1dCRGJRTFBJOUswUFJkN1lZTFdGblBkRUVMN3lEeUJmVHRGRlJIOVV5WlRoT1V2enVGOHZwZDVsRURhdGxZM1ZFNy05N3kzeTRVLVhmZTJYSWk2NWVQYmRmOVZOdHRlN0NpUE5XZkNRRzFuQlJGb0lXcG85R096V1JBUmxER2xGZjVwTU1QR2UtT2VMNFlydVpSSFVMdVV2T1pXMzZtWkQ0amQwcmlOdGlzZEx3Z2dZWjlmNlo3dHV3NkI5VlRZaGl3RlhtV0oyeTVaM3NEZVpLWmc?oc=5",
+      "published_at": "2026-12-21 17:10",
+      "age_hours": 4.3,
+      "urgency": "recovery",
+      "province": "กรุงเทพฯ"
+    },
+    {
+      "title": "น้ำท่วมเอกวาดอร์ซัดบ้านเมือง คร่า 19 ชีวิต | Workpoint News Daily | 21 ธ.ค.69 - Workpoint TV",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1CM29KMjI3ejVxNWFsZGN5UlgwY2pLam03Nzh2WDhLRl9nR3c4NXpzTFJzQlgxX2Y0cS1KTi1BOVpiN283NlNaZGFvbDJ4T1dRLXdNSGd0cw?oc=5",
+      "published_at": "2026-12-21 19:42",
+      "age_hours": 1.8,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "กทม. สั่ง 50 เขต เคลียร์คำร้องเยียวยาน้ำท่วมตกค้าง-23 ธ.ค. นี้ - มติชนออนไลน์",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvdHlGOUR5ZmtVUmZOUGVBN21kVnRsaDZzZ2s2NG9UN25SVVVTUnU5Ymk4MlRKcUNfWFlYaTdoSnB3UGFZZ3V0eGNsZjVlTFJTZUU0c2hCVmI?oc=5",
+      "published_at": "2026-12-21 17:58",
+      "age_hours": 3.5,
+      "urgency": "recovery",
+      "province": "กรุงเทพฯ"
+    },
+    {
+      "title": "มท.3เดินหน้าเขื่อนกันน้ำท่วมแม่สาย เร่งอัดงบก่อสร้าง หวังจบปัญหาซ้ำซาก - อมรินทร์ทีวี ช่อง 34",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1MVGt3aGxMNnNaNTdJRUpIS1MzOFVBdU9pSmVVbU53TjJGazh0b0MxM0ptMjhVMG9iczlJeGdLOUZwbHZlUTRUcmtYRHRMejZhSUc3YURMZw?oc=5",
+      "published_at": "2026-12-21 13:38",
+      "age_hours": 7.9,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "ยอดดับพุ่ง! เอกวาดอร์เผชิญน้ำท่วม-ดินถล่มจากพิษ \"เอลนีโญ\" คร่าแล้ว 19 ศพ สูญหายอีก 1 เร่งระดมกู้ภัยช่วยผู้ประสบภัย - สยามรัฐ",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkQkpRbk9id042SXR1TS15YU9kTU5nSnZkZzBsVVdDWmowNFo1eUtlV01TQkFwekZDWDZwOW5LZDlQSnhZcmttYWJITHlQQVN0ZGtiWUVR?oc=5",
+      "published_at": "2026-12-21 10:39",
+      "age_hours": 10.8,
+      "urgency": "critical",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "นายอำเภอสุคิริน จังหวัดนราธิวาส ลงพื้นที่เยี่ยมให้กำลังใจผู้ประสบอุทกภัย พร้อมมอบถุงยังชีพช่วยเหลือเบื้องต้น หลังน้ำท่วม 10 ครัวเรือน ขณะนี้ระดับน้ำลดลงเข้าสู่ภาวะปกติแล้ว - กรมประ",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwVWFJaEgzSWMtVldJMFhvR0NVdXh2NkszXzVmMGc2M043Zkh5RWhrNkZGZzlvT21zSkM2cEhMN1Q4dUd4TGotTGhnVm5wcFg3elV6T3ZIT0REaE9NTHBCNDZUWmdyQmtNR2F0dUtoOGhhMXBNOHc?oc=5",
+      "published_at": "2026-12-21 17:19",
+      "age_hours": 4.2,
+      "urgency": "recovery",
+      "province": "นราธิวาส"
+    },
+    {
+      "title": "กรุงเทพธุรกิจ. . ปี 2570 ซูเปอร์เอลนีโญถล่มไทย ‘ร้อนทะลุ 50 องศา’ ก่อนน้ำท่วมใหญ่ | | DEEP Talk\n.\nประเทศไทยเตรียมรับมือวิกฤติสภาพอากาศสุดขั้วในปี 2570 จากอิทธิพลของปรากฏการณ์ซูเปอร",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMivgZBVV95cUxQanpTRDVTMndURVlZWmhmRzJrMXVibzU1OEdKVjNXVEJ1bm83RlpXSGNERWJnQjhBMWhGbURXcUltTjktTG5waFNSVjg2LWlBc1VHRk8wTVFGcmFRYmtVUW1kUDljQWVzQTJ6TERnTFJoaGdzTmFiY3M0cjVsZ2lDUGllRFFqRFNyX1ZZNUdRSTNCWVFLZFNaTkU3eXZCNm12T09wdnFjTFU1SVRtZm4wZXdYNmVIZnNiY3VHOFJZQlRQMS1va2VLMkdraXlJeXhZQ201VnA3SU1yRmhBSVM5N1hsRTY0alNMWjJkeEotR1hYQWlneTFDMUVwd3VqX3lqVTFGSlNiQm1pRTZrdmMzZUZmVzZlTDU3TDd0MTBfOXBvN2U0amlwUnE0Z2JCcHhXVm12SGRBOFR0UFhZYkQ1UlhIOUpMZ3BVbEFaNjFLMVNiRG5MSnJtdlh2WEJCdlUzbHhjNExmSTFZTTdJZm4wbWNJUDJsVzRVS1kyV2VFY3dsX05JNHdlUk45Mmp4d0hod2xoWW9udnNiYnZWc3UxdXY5WU1XTVhWTGcyMFI1RGl2M1RxX1E3TW9aem5RNEJTd3VPSkFZOGJMQXVoMmNYTDNWeVNLdXRnamEtRGpMdE5WWXlnS2lvSldGUnI3UnZIcnBXMG5TYndubTZYSXAzQUFyY1otWVBaVDNsSnZTUExTTVhyckZCc0JNOVh5MmlpQlFLVEhLN2JGclFrZGlkd243RzhTWjV3R1pNNlZOSFExZ0xxdWRUYmdtMW1wMzJ6MTRJTmtVYzRlTFJsTjYwZjQyVDduM3ZQVDV2ZWYzSENQdkZsb1ZpRHAxSDljOGg1cU85QXhmSHE5eXA3MUJabkxEYS1sTm5YZ0thOGZyVlI0MWJXUWpwWHZENVNxSHd0QU1ncW1FdUZfTnVnMF80eVBta3luQmxIQVpxdkRwaHp0SUp4a3puaVdkV1MteUtXVC03SzFGUVFIZU5WeERXVVMzaEdCSzhqczFyVDE0bzhsSGUtY2xrT09MTEVhSk5tVlhuNHFwUTMzQVhDSUFUSHNDUVNEcnAzZGQtN3A1RWxsRlE3ZXZyb1JVM2tSdw?oc=5",
+      "published_at": "2026-12-21 19:00",
+      "age_hours": 2.5,
+      "urgency": "critical",
+      "province": "กรุงเทพฯ"
+    },
+    {
+      "title": "รับมือน้ำทะเลหนุนสูง เตือน 6 จังหวัด-กทม. เฝ้าระวังน้ำล้นตลิ่ง - bangkokbiznews",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pcE1WZ2NreUFUTkI4aUR5cmZOeTdZdmtZdndGeHltaEtwNnVwU2QwOWY5QlhXRmlxbWZsNGJoV2dzQ0RQSFFiNkNoM0hrSmZoalUtMmhabkZ6bUEwdGlqNFlBQVBEQQ?oc=5",
+      "published_at": "2026-12-21 20:42",
+      "age_hours": 0.8,
+      "urgency": "warning",
+      "province": "กรุงเทพฯ"
+    },
+    {
+      "title": "จังหวัดนราธิวาส เร่งสำรวจความเสียหาย หลังฝนตกหนักทำให้เกิดน้ำท่วมฉับพลันและน้ำป่าไหลหลาก กระทบประชาชน 10 ครัวเรือนในพื้นที่อำเภอสุคิริน ขณะนี้ฝนหยุดตกและระดับน้ำลดลงแล้ว - กรมประชา",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6QmxZSTM4UHFIVDNQSUJ3ZEpYQnN5WjI3RzhlTXk2QXRoZmZNSklLTEg4SWlyUjRPREZ4bjg4YW5tS3Vsd3E4Z3Rmb3VWdGtiUFZlZ1R6a2V6bGtURnVyVDhCTFhzOHB0d0xocTJHRER2SGpPRUE?oc=5",
+      "published_at": "2026-12-21 17:17",
+      "age_hours": 4.2,
+      "urgency": "warning",
+      "province": "นราธิวาส"
+    },
+    {
+      "title": "**สงขลาก็ลุกขึ้นสู้! ชาวจะนะรวมพลัง 9 องค์กร ค้านโรงไฟฟ้าขยะ 500 ตันต่อวัน หวั่นกระทบชุมชนนับหมื่นชีวิต!**\n\nกระแสการคัดค้านโครงการโรงไฟฟ้าขยะยังคงเกิดขึ้นอย่างต่อเนื่องในหลายภูมิภา",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMitAdBVV95cUxQTkhqOXRkZTdrYnNIVnBPVnozeFZ6bllDMnprdXpfNUJ3YW1ZN2tCdGhvSjR1aUlyeFRuN3paU1hoUVFkVThIUm1lb3VFNEpnNkRNUWMwbDZqc01TVDZFbnp3NXpreWhSOWpraUhuaVpmdVVFYnFSdnNaVW44QXUwNGQwbk9pMXkwRkV3Uzg2OTlJSUh4X0NGVS1ralVQdkUzQlJPalZjZnREZXpxR3JtNW9wUENRcW16YkQ3cW9mZEd1RTZPVWhWNEJUeGJqN3NSUjBkRUxlTHJMcDh4MlYxQ0tSaFlKUjF6TjYyQXBtUloyM3pmTWNlVnQtZHRKRkV1QUEtUVQ4ZnJ0TVJoMjZEX1NLNW8yc05MR0RWZm1QdWV4WlhxQThGUVlkcnBFQVowRExMLWtaR1lnX0g0WVlsTWppWDFUYVhsT1JCUng0eTFGSXdXaDgtY3BqMHVEbHM3UzNDalR3cnBIbTZlQWZodHI0QV9ZMUVoVkwyZHlzUHUzSXhCSXNtX0MtMzZEaWJNTjZfdFZLWFVHbHZqMEdhRjhmdHJMcnN1dGNOU2YtamVnQ3QyVFFPWElEaENEd1Iwd3hDLVlyNjNCNlNxSUk3djJZa3NjOG5ibl9vTldONTA1eGtNZVZuX3JpTUtKaV80RDE3dFozLVBYSEI1NFdxYUJLR0dPcnlKOWppbl9ucmpnOUFWNC1PLWc5U1kyOVBIblgzaGdDZDZzZlRyMUh0cmZZS0lxdTBnTFFvVUxqY3pTZFU2LVJVNm9PaTFkSFNRRW55RnpPaTJYems3M0FXVEN1ZWxIZUFWbzNQVG0zQ0NicjNMdkVGa3A1OHh4M2JHemFzZDg4RFlfcVVnUDlUTDQtV3o3QkFnaTRsYmNpRTVvbGZHaW1qNmljc2djcTlzd09MRExrVlZ3dTNFdzZyVFRMZTF5aHVoSnVtZEFMVWVfWndfV0VRT0NsajdGY19UYllzSWluempfRzZYRUV4a1dzVmVzdlZhY3VzdXRDbERWdkJ2LUx2cDJNTnd5cTFCVG9iVGttaS12aUhDcERBdi0xdml3b3BLek92bHRLMUN2RW5SVzFjVmUyWFFvMGdYRGZ4eEpndUlOQlBfTEx5c1dkZUNjYU5TVFB2OEpJcDBYQjRCc2xpY1VmUDBQcjVhUlRaX0JzM2paQUpkNzc0N2x5VmEzTVR5VmFmZ05Eb25CSU5VMXdiS3d1QnRWSTBZd01qdWNHaHhSQTB4ZW9fVWdlMGQ?oc=5",
+      "published_at": "2026-12-21 09:00",
+      "age_hours": 12.5,
+      "urgency": "warning",
+      "province": "สงขลา"
+    },
+    {
+      "title": "'วันสร้างสุข'ยกพลศิลปิน-ดารา จิตอาสา ลงพื้นที่ฟื้นฟูน้ำท่วม ปราจีนบุรี-ฉะเชิงเทรา พร้อมมอบเงินสนับสนุนซ่อมแซม โรงเรียน, โรงพยาบาลกว่า 18 แห่ง - แนวหน้า",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PTS1pX0U1R3Z2c1pmUlJjNVVYa2gtSTA2VVpwQlAzMUp1WVNwNXR1NXdINzVhQzlRbW1EaktxS0NZMjBsQ1ktRkxJdC0wdlNyblpTNU1SUQ?oc=5",
+      "published_at": "2026-12-21 12:23",
+      "age_hours": 9.1,
+      "urgency": "recovery",
+      "province": "ปราจีนบุรี"
     },
     {
       "title": "การแจ้งเตือนคุณภาพอากาศภายในอาคาร: น้ำท่วมเอกวาดอร์ - IQAir",
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ1Vkc1JhQmNNNDJfQWVPRmxyNjQ5ODdTMVBzd3J2YjJnLXlQU0dxNmt1M1FGOUdHSnFualdnMVZWNHpSUFUxSlV1aG42RklkbnVscjRxUGM5b2ZlU3l4cmRnRUNfWklIdmhVc3FqS2d1d1p6a080ZDlVUEpEcDRKZg?oc=5",
       "published_at": "2026-12-20 17:03",
-      "age_hours": 18.4,
+      "age_hours": 28.5,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
     {
-      "title": "UPDATE: สวนดุสิตโพลชี้ 3 จุดอ่อนรัฐบาลรับมือภัยพิบัติ เยียวยาช้า-แก้ปัญหาหลังเกิดเหตุ-จัดสรรงบไม่ตรงความเสี่ยง\n\nวันนี้ (20 ธันวาคม) สวนดุสิตโพล มหาวิทยาลัยสวนดุสิต เปิดเผยผลสำรวจคว",
+      "title": "เริ่มการก่อสร้างบ้านที่ทนทานต่อพายุและน้ำท่วม พร้อมพื้นที่ส่วนกลางสำหรับทำกิจกรรมร่วมกันในเมืองเว้ - Vietnam.vn",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMisAdBVV95cUxPMVVDWXR1emJyaUNFMDNyQjJab1ZINE1CZ09XMlo5UVlOVG9hNktxY0NWLWxXNG9LTzFsemxsWlFVSnRjOXkxRjFSRHI1TWNET1ZLdjhSNE1uam5xTTYzTnNVQURxSUVjSVJiTDd6cE5HVnNMUTIzSzNZSWJGT3B5NmxMM1hGZF9kTzBEZjg0Rl9fRUhDeGl2NHNqRDJENGlUemlBSEFTaWJEdGxJekh4bXlNeWRiM3AtejFIaFdVSnVjTDNzREI1WU94cGgxT19OSDNkVV81ZFpXQ2ZSbXJYcVI4QUt3TzFtU0k0ajB6LTQzRnN6cWFPVkFfYVpFOXhJcHh4Ym9OOXU1VnV0SXBzclN3bFVmVXFJdHJyeHNUSXZrVUQ2cVpRM3A2NV9kVGRIbEJhN2FBMC10N1V2NTFIMHYwSHRDWm9YYVF1WFZOVVJvQlY0c1RKU3NtRm5adXlqU244b0M4aEpwQW4tNlg3TGpKSGYwaFRYRjNVakcxTUFqcDFQZnBFbjhBMXJrVDg2Uk9mRnlvZExtbzgwQ3Z3ZU5zUGxJUWlLcGxxLURyQmIycVp6MVdoTmJhSDdDMlplTnU0ZTlqU2VwaF9CR2hOdkxLbkUwWE1EXzc2OE52WFhaQWFvWUNZVmVWRVM2TFIwS2x2dGhZRk5KdHVhU2FqSUR3OFhKWTVoM2RvSWQzd3dKakpsWnkxWkpuWVhodUVyWDV2N0xjNnIwWHJ2cVZGa2pKLVA1aGdlbmJkUFlmRC1ZUkRkcW55TVVkOVJfOWZ5azA1cUwzWjE2N1JXSjl1WDhwdFh1N0k3VkRkaEFrUnBoNHVpWlVNQ2pDX240cHFJb2d5c1oyc2VjN01jMlRMVTM5Vmp2NTVhREgtWGE1b2ZlSFJyTVFoZm8wa3lTVjJ5b25xamhreFg0bTNfUXFFdC12eTNBVXJWOUV3WVNoMGNIUE02c3R0X1gydVYyLUFVc0NrNEllM2U2aGNSUElwZmV2RGhEVWN2WUh6b0NpaVcwbVM2MWFkeEJoV1hMUVdxd1Z4bkFuY3RtMWRRM1BEYW01V2Uwa0FtdFpZYW9OcXRMUmNwYVAtSXdHWkN6YmVzT3d2U0ZRZEtHUWdMQmhVS19KQzBVamI4SE5rOU02VEk4TlRHSENxMGlCUThpUWlhU3hJR2N4dnFKNWpkRkVhOGVHRXVOdGhFMHVaWUJQQVBPY29RNi1hcWhxS3dkVkI5WjlpSlNZMUwzNVlOMXEtSA?oc=5",
-      "published_at": "2026-12-20 09:28",
-      "age_hours": 26.0,
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONUNFZDdKVnFYcGkzd3duYVgyNHUxeVVLdkhIYTRBbUg2OFJ5ZHhFU3JZLWlWcDBLNkdRYmRERlhPWVhCMXBGc1d1X3hJc3NUQ3c3blRfbjY4Sk1LYlpqS19Yb1VPVGcxZkd6MGVFcDJwQjBna1Y1Y2RlQVBGZEJ5c1ZfS05HSlZ3ZEVTNzRqeEExREk2?oc=5",
+      "published_at": "2026-12-21 10:35",
+      "age_hours": 10.9,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
     {
-      "title": "จับตามรสุม! สทนช. เตือน ใต้ฝนหนัก 21–25 ธ.ค. เช็กน้ำในเขื่อนล่าสุด - bangkokbiznews",
+      "title": "เตือน เอลนีโญยาวกลางปี 70 วอนชะลอนาปรัง รับมือฝนตกหนักภาคใต้ - bangkokbiznews",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uNGZxdUtuZFhtbmxyNEdIaGVNQ2JrcXByR3dzc2gzczBzaDRIeHFZQUdiWGVoMmdpR2tqQVRvVElVZDBXNWdvbDNWMmJIaWlkd05uLVZCaU5wdjNILUFfTnNHTEVlUQ?oc=5",
-      "published_at": "2026-12-20 20:41",
-      "age_hours": 14.8,
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tVkNXc1RJenh1Z3FjUzU0aUo3Nml2X0hocFJ3ZHBMeHEyekJYV2NOOHhXT25LMEJrSUZtUzA2aU04R1VGYlotUUpVRGFxMWlRSmg0N3VtMGxRLTNCVU1iN0RGWUhKQQ?oc=5",
+      "published_at": "2026-12-21 19:41",
+      "age_hours": 1.8,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
     {
-      "title": "ปภ.สรุปพื้นที่อุทกภัย 38 จังหวัด ปชช.เดือนร้อนแล้วกว่า 3 ล้านคน เสียชีวิต 34 คน - Thai PBS",
-      "source": "\"อุทกภัย\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90WUNXalRMdlVZUUFsZmEzemx6VUMzY18ydTRZZEU2UEtHN3BJQTB0UHE1RXFzbXVSbEpEaEJKYW9zcGN3blFhaWZQTklfOWFTZHlYQWp5Y0E?oc=5",
-      "published_at": "2026-12-20 08:48",
-      "age_hours": 26.7,
-      "urgency": "critical",
+      "title": "น้ำท่วมได้สร้างความเสียหายอย่างร้ายแรงในหลายประเทศ - Vietnam.vn",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3N0tZSjFGWmk5VnBSVlZLODJYSWFIUWR3aGdVTzdndFd1djVObzJXY3hkVmlrTmszYUdTUnl1Nm5WdkJEczlHMDVSTUJldjFYT21wOG0xeHpENm1ucFpWYWlzX1gzTy1UYi05QXRFb0d5eGRCblc2dHd5U1RkVEU?oc=5",
+      "published_at": "2026-12-21 08:25",
+      "age_hours": 13.1,
+      "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
     {
-      "title": "ส่งต่อความช่วยเหลือให้กับผู้ประสบอุทกภัย - SCB.CO.TH",
+      "title": "สมุทรสงคราม เร่งตรวจสอบคำร้องและทบทวนสิทธิช่วยเหลือผู้ประสบอุทกภัยฤดูฝน ปี 2569 ครอบคลุม 6 ครัวเรือนในพื้นที่อัมพวา-บางคนที - สำนักงานประชาสัมพันธ์จังหวัดสมุทรสงคราม",
       "source": "\"อุทกภัย\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMzFlNEoxbEZuNi1FVGJTT29hQ3VINDBleExYdUFDUzBMcFhvLWNaVnRnOU5Dc0VVbEhQV2NCOTJSeVg2SVhHRHZXRkVXeTBZSWFkX21iMTUxRUQwMGlKLWh5b1ZMT1otQWRYdlMtQm9OdUN5U0pFRHJXUXdVOXJQTA?oc=5",
-      "published_at": "2026-12-20 10:29",
-      "age_hours": 25.0,
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVHRFOGV0UkRjSUlkWFF2UGhLVHQzVGV1VVpyRDNGbXB1eDVic3ZsdVJXQTRfV3pnSlRfN29WUGUwclBhT2FmVVoxTnpoLTFZaGxrbTBSSm9ESlNkYTlVekJreHZ6a2dNUm1IeG9GRVROcGZNZi00VGFhUkR3LVF4bjhOM2Y?oc=5",
+      "published_at": "2026-12-21 14:12",
+      "age_hours": 7.3,
+      "urgency": "recovery",
+      "province": "สมุทรสงคราม"
+    },
+    {
+      "title": "เขตดอนเมือง ร่วมประชุมติดตามความคืบหน้าการช่วยเหลือเยียวยาประชาชนผู้ประสบอุทกภัย - สยามรัฐ",
+      "source": "\"อุทกภัย\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hdWk4VlBVcGRzbHI4RmhJdnpCWXpscHpMa19iVEdtdno3V2U0ek03T3p1LWh1MkZGR19wanQyVnZ4c3c3VlhQSjhIemdYcWtKUFhXdFNR?oc=5",
+      "published_at": "2026-12-21 19:18",
+      "age_hours": 2.2,
       "urgency": "recovery",
       "province": "ภาพรวมประเทศ"
     },
     {
-      "title": "โพล ชี้ 68.15% มองรัฐเยียวยาภัยพิบัติล่าช้า-ไม่ทั่วถึง แนะป้องกันก่อนเกิดเหตุ - posttoday",
+      "title": "กทม. สั่ง 50 เขต เคลียร์คำร้องเยียวยาน้ำท่วมตกค้างใน 23 ธ.ค. นี้ - แนวหน้า",
       "source": "\"อุทกภัย\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RWVRPX0Z0MnNrVGVfSHRtb3hBcFBBZUxVenJ6X0g5SWpOTWlEb0g3dVJ5VUdscDF4eVdFclVSQ1JIXzJiNnFWQk5BUDJ4Zkd5cy1EQkxYLTk?oc=5",
-      "published_at": "2026-12-20 10:01",
-      "age_hours": 25.5,
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFByWVlpSElQSzI5VXB4N0xyMXFINF9jZzdzQ3drOVlUMUMxZzhENHVTQTk4dHdoT1RFWTRSVTllOHpPUXkyejhGeG1mNXg?oc=5",
+      "published_at": "2026-12-21 18:07",
+      "age_hours": 3.4,
       "urgency": "recovery",
-      "province": "ภาพรวมประเทศ"
+      "province": "กรุงเทพฯ"
+    },
+    {
+      "title": "กทม. สั่ง 50 เขต เคลียร์คำร้องเยียวยาน้ำท่วมตกค้าง-23 ธ.ค. นี้",
+      "source": "มติชนออนไลน์",
+      "url": "https://www.matichon.co.th/local/news_6021808",
+      "published_at": "2026-12-21 17:58",
+      "age_hours": 3.5,
+      "urgency": "recovery",
+      "province": "กรุงเทพฯ"
+    },
+    {
+      "title": "กทม. เร่งป้องกันกัดเซาะชายฝั่งบางขุนเทียน สร้างแนวคันหินถาวรยาว 5,175 เมตร พร้อมฟื้นฟูป่าชายเลน",
+      "source": "มติชนออนไลน์",
+      "url": "https://www.matichon.co.th/local/news_6021730",
+      "published_at": "2026-12-21 17:12",
+      "age_hours": 4.3,
+      "urgency": "recovery",
+      "province": "กรุงเทพฯ"
     }
   ]
 }
