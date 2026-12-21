@@ -1,7 +1,37 @@
 {
   "date": "2026-12-21",
-  "count": 6,
+  "count": 9,
   "articles": [
+    {
+      "title": "'กวีเหลวไหลแท้' แซะ 'เท้ง-ไอซ์' ดำนาหรือลุยน้ำท่วม! - ไทยโพสต์",
+      "title_clean": "กวีเหลวไหลแท้ แซะ เท้ง ไอซ์ ดำนาหรือลุยน้ำท่วม ไทยโพสต์",
+      "text_clean": "กวีเหลวไหลแท้ แซะ เท้ง ไอซ์ ดำนาหรือลุยน้ำท่วม ไทยโพสต์",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RTERVOUhjd2lGcDNBMFhlRjVnMURDVzdVcVNXNEpVeXAwcHQ0VC0tbkJwOGZQT29IWkk4UHptOFBXanZscjlrSllORWd6YjBFbFFMU29VMUo?oc=5",
+      "published_at": "2026-12-21 08:38",
+      "age_hours": 2.9,
+      "date": "2026-12-21"
+    },
+    {
+      "title": "พิษเอลนีโญ เอกวาดอร์ฝนตกหนัก-น้ำท่วมฉับพลัน คร่าชีวิต 12 ราย - springnews",
+      "title_clean": "พิษเอลนีโญ เอกวาดอร์ฝนตกหนัก น้ำท่วมฉับพลัน คร่าชีวิต ราย springnews",
+      "text_clean": "พิษเอลนีโญ เอกวาดอร์ฝนตกหนัก น้ำท่วมฉับพลัน คร่าชีวิต ราย springnews",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85ek92MV9uMzl6X21mTjZHZGQxV0VhM0dic1RnZEhDWFhUUmFLOTBTSG9URUF5MHZya2hfeEZjOVg5eGNJUElZLVh6eDlFWHFRbzZIR0swQnVqU2N3bmNvOW5TRlQyYUpRRlBrVzhvaFJZZXM?oc=5",
+      "published_at": "2026-12-21 09:17",
+      "age_hours": 2.2,
+      "date": "2026-12-21"
+    },
+    {
+      "title": "น้ำท่วมจากเอลนีโญในเอกวาดอร์คร่าชีวิตพุ่ง 19 ศพ สูญหายอีก 1 ราย - Thairath.co.th",
+      "title_clean": "น้ำท่วมจากเอลนีโญในเอกวาดอร์คร่าชีวิตพุ่ง ศพ สูญหายอีก ราย co th",
+      "text_clean": "น้ำท่วมจากเอลนีโญในเอกวาดอร์คร่าชีวิตพุ่ง ศพ สูญหายอีก ราย co th น้ำท่วมจากเอลนีโญในเอกวาดอร์คร่าชีวิตพุ่ง ศพ สูญหายอีก ราย",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55b0NHQldlbnlsa00yYUtfeFFNcjdjUHBCdWJZZHd2WnFOb3VvY2l2c2o4YllBbUItZVRETVpsWU5WSThPS0l5RDlmbnNQcEVsSTNyeHNyRXJYQ1k?oc=5",
+      "published_at": "2026-12-21 10:06",
+      "age_hours": 1.4,
+      "date": "2026-12-21"
+    },
     {
       "title": "การแจ้งเตือนคุณภาพอากาศภายในอาคาร: น้ำท่วมเอกวาดอร์ - IQAir",
       "title_clean": "การแจ้งเตือนคุณภาพอากาศภายในอาคาร น้ำท่วมเอกวาดอร์ IQAir",
@@ -9,7 +39,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ1Vkc1JhQmNNNDJfQWVPRmxyNjQ5ODdTMVBzd3J2YjJnLXlQU0dxNmt1M1FGOUdHSnFualdnMVZWNHpSUFUxSlV1aG42RklkbnVscjRxUGM5b2ZlU3l4cmRnRUNfWklIdmhVc3FqS2d1d1p6a080ZDlVUEpEcDRKZg?oc=5",
       "published_at": "2026-12-20 17:03",
-      "age_hours": 13.1,
+      "age_hours": 18.4,
       "date": "2026-12-21"
     },
     {
@@ -19,7 +49,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMisAdBVV95cUxPMVVDWXR1emJyaUNFMDNyQjJab1ZINE1CZ09XMlo5UVlOVG9hNktxY0NWLWxXNG9LTzFsemxsWlFVSnRjOXkxRjFSRHI1TWNET1ZLdjhSNE1uam5xTTYzTnNVQURxSUVjSVJiTDd6cE5HVnNMUTIzSzNZSWJGT3B5NmxMM1hGZF9kTzBEZjg0Rl9fRUhDeGl2NHNqRDJENGlUemlBSEFTaWJEdGxJekh4bXlNeWRiM3AtejFIaFdVSnVjTDNzREI1WU94cGgxT19OSDNkVV81ZFpXQ2ZSbXJYcVI4QUt3TzFtU0k0ajB6LTQzRnN6cWFPVkFfYVpFOXhJcHh4Ym9OOXU1VnV0SXBzclN3bFVmVXFJdHJyeHNUSXZrVUQ2cVpRM3A2NV9kVGRIbEJhN2FBMC10N1V2NTFIMHYwSHRDWm9YYVF1WFZOVVJvQlY0c1RKU3NtRm5adXlqU244b0M4aEpwQW4tNlg3TGpKSGYwaFRYRjNVakcxTUFqcDFQZnBFbjhBMXJrVDg2Uk9mRnlvZExtbzgwQ3Z3ZU5zUGxJUWlLcGxxLURyQmIycVp6MVdoTmJhSDdDMlplTnU0ZTlqU2VwaF9CR2hOdkxLbkUwWE1EXzc2OE52WFhaQWFvWUNZVmVWRVM2TFIwS2x2dGhZRk5KdHVhU2FqSUR3OFhKWTVoM2RvSWQzd3dKakpsWnkxWkpuWVhodUVyWDV2N0xjNnIwWHJ2cVZGa2pKLVA1aGdlbmJkUFlmRC1ZUkRkcW55TVVkOVJfOWZ5azA1cUwzWjE2N1JXSjl1WDhwdFh1N0k3VkRkaEFrUnBoNHVpWlVNQ2pDX240cHFJb2d5c1oyc2VjN01jMlRMVTM5Vmp2NTVhREgtWGE1b2ZlSFJyTVFoZm8wa3lTVjJ5b25xamhreFg0bTNfUXFFdC12eTNBVXJWOUV3WVNoMGNIUE02c3R0X1gydVYyLUFVc0NrNEllM2U2aGNSUElwZmV2RGhEVWN2WUh6b0NpaVcwbVM2MWFkeEJoV1hMUVdxd1Z4bkFuY3RtMWRRM1BEYW01V2Uwa0FtdFpZYW9OcXRMUmNwYVAtSXdHWkN6YmVzT3d2U0ZRZEtHUWdMQmhVS19KQzBVamI4SE5rOU02VEk4TlRHSENxMGlCUThpUWlhU3hJR2N4dnFKNWpkRkVhOGVHRXVOdGhFMHVaWUJQQVBPY29RNi1hcWhxS3dkVkI5WjlpSlNZMUwzNVlOMXEtSA?oc=5",
       "published_at": "2026-12-20 09:28",
-      "age_hours": 20.7,
+      "age_hours": 26.0,
       "date": "2026-12-21"
     },
     {
@@ -29,7 +59,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uNGZxdUtuZFhtbmxyNEdIaGVNQ2JrcXByR3dzc2gzczBzaDRIeHFZQUdiWGVoMmdpR2tqQVRvVElVZDBXNWdvbDNWMmJIaWlkd05uLVZCaU5wdjNILUFfTnNHTEVlUQ?oc=5",
       "published_at": "2026-12-20 20:41",
-      "age_hours": 9.5,
+      "age_hours": 14.8,
       "date": "2026-12-21"
     },
     {
@@ -39,7 +69,7 @@
       "source": "\"อุทกภัย\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90WUNXalRMdlVZUUFsZmEzemx6VUMzY18ydTRZZEU2UEtHN3BJQTB0UHE1RXFzbXVSbEpEaEJKYW9zcGN3blFhaWZQTklfOWFTZHlYQWp5Y0E?oc=5",
       "published_at": "2026-12-20 08:48",
-      "age_hours": 21.3,
+      "age_hours": 26.7,
       "date": "2026-12-21"
     },
     {
@@ -49,7 +79,7 @@
       "source": "\"อุทกภัย\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMzFlNEoxbEZuNi1FVGJTT29hQ3VINDBleExYdUFDUzBMcFhvLWNaVnRnOU5Dc0VVbEhQV2NCOTJSeVg2SVhHRHZXRkVXeTBZSWFkX21iMTUxRUQwMGlKLWh5b1ZMT1otQWRYdlMtQm9OdUN5U0pFRHJXUXdVOXJQTA?oc=5",
       "published_at": "2026-12-20 10:29",
-      "age_hours": 19.7,
+      "age_hours": 25.0,
       "date": "2026-12-21"
     },
     {
@@ -59,7 +89,7 @@
       "source": "\"อุทกภัย\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RWVRPX0Z0MnNrVGVfSHRtb3hBcFBBZUxVenJ6X0g5SWpOTWlEb0g3dVJ5VUdscDF4eVdFclVSQ1JIXzJiNnFWQk5BUDJ4Zkd5cy1EQkxYLTk?oc=5",
       "published_at": "2026-12-20 10:01",
-      "age_hours": 20.1,
+      "age_hours": 25.5,
       "date": "2026-12-21"
     }
   ]
