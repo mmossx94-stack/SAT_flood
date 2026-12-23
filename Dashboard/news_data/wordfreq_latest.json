@@ -1,164 +1,272 @@
 {
-  "date": "2026-12-23",
-  "article_count": 14,
-  "updated_at": "2026-12-23 08:40:01",
+  "date": "2026-12-24",
+  "article_count": 25,
+  "updated_at": "2026-12-23 17:04:33",
   "method": "tfidf",
   "note": "คำในข้อมูลนี้ผ่านการคัดกรองด้วย TF-IDF และเพิ่มน้ำหนักคำกลุ่มเฝ้าระวังน้ำท่วม",
   "word_categories": {
-    "หลังน้ำลด": "post_flood",
     "หลังน้ำท่วม": "post_flood",
-    "ถุงยังชีพ": "relief",
-    "ครม": "general",
-    "จังหวัดใต้": "general",
-    "ระดมจิตอาสาฟื้นฟูบ้าน": "general",
-    "ผนึกทหาร": "general",
-    "เคาะสินเชื่อ": "general",
-    "อุ้ม": "general"
+    "นราธิวาส": "general",
+    "หลังน้ำลด": "post_flood",
+    "รวมพลังจิตอาสาฟื้นฟูบ้าน": "general",
+    "พร้อมจัดทำคู่มือ": "general",
+    "ซ่อมแซมบ้าน": "general"
   },
   "word_freq": {
     "th": {
-      "หลังน้ำลด": 4,
       "หลังน้ำท่วม": 4,
-      "ถุงยังชีพ": 4,
-      "ครม": 3,
-      "จังหวัดใต้": 3,
-      "ระดมจิตอาสาฟื้นฟูบ้าน": 2,
-      "ผนึกทหาร": 2,
-      "เคาะสินเชื่อ": 2,
-      "อุ้ม": 2
+      "นราธิวาส": 2,
+      "หลังน้ำลด": 3,
+      "รวมพลังจิตอาสาฟื้นฟูบ้าน": 3,
+      "พร้อมจัดทำคู่มือ": 3,
+      "ซ่อมแซมบ้าน": 3
     },
     "en": {
-      "smes": 3,
+      "smes": 2,
+      "thansettakij": 2,
       "alert": 2
     },
     "combined": {
-      "หลังน้ำลด": 100,
       "หลังน้ำท่วม": 100,
-      "ถุงยังชีพ": 100,
-      "ครม": 75,
-      "จังหวัดใต้": 75,
-      "ระดมจิตอาสาฟื้นฟูบ้าน": 50,
-      "ผนึกทหาร": 50,
-      "เคาะสินเชื่อ": 50,
-      "อุ้ม": 50,
+      "นราธิวาส": 50,
+      "หลังน้ำลด": 75,
+      "รวมพลังจิตอาสาฟื้นฟูบ้าน": 75,
+      "พร้อมจัดทำคู่มือ": 75,
+      "ซ่อมแซมบ้าน": 75,
       "smes": 60,
-      "alert": 40
+      "thansettakij": 60,
+      "alert": 60
     }
   },
   "tfidf_scores": {
     "th": {
-      "หลังน้ำลด": 2.3218,
-      "หลังน้ำท่วม": 1.7911,
-      "ถุงยังชีพ": 1.7413,
-      "ครม": 1.1277,
-      "จังหวัดใต้": 1.1277,
-      "ระดมจิตอาสาฟื้นฟูบ้าน": 1.0438,
-      "ผนึกทหาร": 1.0438,
-      "เคาะสินเชื่อ": 0.7456,
-      "อุ้ม": 0.7456
+      "หลังน้ำท่วม": 2.5436,
+      "นราธิวาส": 2.1063,
+      "หลังน้ำลด": 1.8957,
+      "รวมพลังจิตอาสาฟื้นฟูบ้าน": 0.9478,
+      "พร้อมจัดทำคู่มือ": 0.9478,
+      "ซ่อมแซมบ้าน": 0.9478
     },
     "en": {
-      "smes": 5.8044,
-      "alert": 0.8481
+      "smes": 4.7392,
+      "thansettakij": 4.2126,
+      "alert": 1.0268
     }
   },
   "articles_preview": [
     {
-      "title": "TOA ไม่ทิ้งกัน รวมพลังจิตอาสาฟื้นฟูบ้านหลังน้ำลด ผนึกกำลังทหาร–ตำรวจ ส่งมอบถุงยังชีพกว่า 5,000 ชุด พร้อมจัดทำคู่มือซ่อมแซมบ้านหลังน้ำท่วมฟรี - banmuang.co.th",
-      "source": "\"หลังน้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XelNfdUFncW1tTzE2d0RuU2JoeVRKOXNWcHFHSlM4ZFBKaEdRaURRRnBCUlFkLUFZSDNKVWxyc3liaGZGejJRYkRSUWZMVUItUWxqcTBOT2NPLVk?oc=5",
-      "published_at": "2026-12-23 06:39",
-      "age_hours": 9.0,
-      "urgency": "recovery",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "TOA ระดมจิตอาสาฟื้นฟูบ้านหลังน้ำลด ผนึกทหาร-ตำรวจส่งถุงยังชีพ 5,000 ชุด - thansettakij",
-      "source": "\"หลังน้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMd2dqSW0xYzYyZDlMYk16WEtzLWY0NVBJVmVfZFgzQ3MxMGxyT0xMdGtFNXJ4MnJRa1B1RW1iR016bjRkeF9xakRBZkZJdTRkeGdtY1RoY1JfZw?oc=5",
-      "published_at": "2026-12-22 17:45",
-      "age_hours": 21.9,
-      "urgency": "recovery",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "ครม. เคาะสินเชื่อ 6,000 ล้าน อุ้ม SMEs 5 จังหวัดใต้ ชูดอกเบี้ยต่ำสุด 0% ฟื้นฟูสงขลาหลังน้ำท่วม - THE BETTER",
-      "source": "\"หลังน้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyNlU1TGNzZzBOUEdVeVdySVVQcndSd2MtbEVFLVVlQ0FvaHJEMVFVS3lhU3pEcmVFdkN2TGxDcmNQZm4tR0cxYkFVMVZzWWtOUDBOS1Bn?oc=5",
-      "published_at": "2026-12-22 15:20",
-      "age_hours": 24.3,
-      "urgency": "recovery",
-      "province": "สงขลา"
-    },
-    {
-      "title": "TOA ผนึกทหาร-ตำรวจ มอบถุงยังชีพกว่า 5,000 ชุด ระดมจิตอาสาฟื้นฟูบ้านหลังน้ำลด - ข่าวหุ้นธุรกิจออนไลน์",
-      "source": "\"หลังน้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8tVVFtVEZhMmUxVGFJT2lGaVpSbTJQUEpSNFJCTklIMGFYR2RwV2JLVnBvM0VqeVpvU2VtRlVxQnQ5MU1GVjZKaQ?oc=5",
-      "published_at": "2026-12-22 16:32",
-      "age_hours": 23.1,
-      "urgency": "recovery",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "ครม.เคาะสินเชื่อ 6 พันล้าน อุ้ม SMEs 5 จังหวัดใต้ ฟื้นกิจการหลังน้ำท่วม - posttoday",
-      "source": "\"หลังน้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40emdVWnFEOFRWVGJYZFBvOVhMOFFHWHZRc3NMejh1aFVrcVJmVnNjZ2tCVHZQOEQwRjBnY3dvNzY1Y3h2QmY2TlNZdEtuUGR1NVF3TQ?oc=5",
-      "published_at": "2026-12-22 16:50",
-      "age_hours": 22.8,
-      "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "Recap 2569 รอยร้าวแห่งความเชื่อมั่น : บทเรียนราคาแพงปี 2569 จากมหาอุทกภัย สู่มหันตภัย \"ขยะพิษข้ามชาติ\" ซ้ำเติมไทย - เนชั่นทีวี สถานีข่าว 24 ชั่วโมง",
-      "source": "\"อุทกภัย\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBnb2NKX2VUNUNZNkMwRlBGc0lLYnpkVU9pVlhyVnh3WHlzTHRCM3VwZktzYk9QY2tVTF9BdzlSMGVMMWZTbmFzQnFzNDN0TEhsalpZRmUtODFJS3RVSUxhYjVR?oc=5",
-      "published_at": "2026-12-23 06:00",
-      "age_hours": 9.7,
-      "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "ผู้ว่าฯ นราธิวาส ลงนามประกาศเขตภัยพิบัติน้ำท่วม 6 อำเภอ 45 หมู่บ้าน - สวพ.FM91",
-      "source": "\"อุทกภัย\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB5MjNnWmpxM01GaHFWN0E0TkpSWnNhRUNLcEN4cTY5MFBmekZ6UURUc0hVVDgzSTZFanZmMjhUT3p4Z2Q4Y2JnYUJtZFI2dw?oc=5",
-      "published_at": "2026-12-23 13:11",
-      "age_hours": 2.5,
+      "title": "ผู้ว่าฯ นราธิวาส ลงนามประกาศเขตภัยพิบัติน้ำท่วม 6 อำเภอ 45 หมู่บ้าน | สวพ.FM91 - LINE TODAY",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nb3d4bnFqdmpvSVpoc1lVV2NnS2lsZ2hzU0RvekFaS0x5bm9jOVVMUk1fZW9yQklYUlc5Tzh6SEt2ZGFMakNhYllCY0JERHgtc0tNeFdB?oc=5",
+      "published_at": "2026-12-23 13:06",
+      "age_hours": 11.0,
       "urgency": "warning",
       "province": "นราธิวาส"
     },
     {
-      "title": "ซีพี ออลล์ ส่งพลังจิตสาธารณะ ฟื้นฟูโรงเรียนสุเหร่าลำนายโส หลังประสบอุทกภัย - The Bangkok Insight",
-      "source": "\"อุทกภัย\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1YkF2bUpSVGlyb3M4YkV6NHJCZm1zbmJGSFhjN3VXRE9nTXBEaEdqd2hiajNLRkU5NFZDSGxSMTVjZEhaVjN4RkVEb1RnQkU2S0poc3A1VkVzaUNaeElVdQ?oc=5",
-      "published_at": "2026-12-22 11:45",
-      "age_hours": 27.9,
+      "title": "10 จังหวัด รับเงินเยียวยาน้ำท่วม เข้าบัญชี 23 ธ.ค. 69 ครอบคลุม 1,436 ครัวเรือน - Sanook",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1QNklUNTBiZmNlV3I3c3d0dXBZMmZ1Z201MlRRaEVmUElZc2luOVl6eVM4QUR5bnBPR3h1cV83eGxJQ0RuTXRzUTdWdDg?oc=5",
+      "published_at": "2026-12-23 17:05",
+      "age_hours": 7.0,
       "urgency": "recovery",
       "province": "ภาพรวมประเทศ"
     },
     {
-      "title": "ประกันรับโปรเจ็กต์ใหญ่ทำเท่าทุน \nจ่ายเคลมภัยพิบัติกว่า426ล้านบ. - Facebook",
-      "source": "\"อุทกภัย\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMirwZBVV95cUxQSXUxdkZtRWdwdXV5a1p3U0xrQ2hkSG9IVEFfUjVrOEJqRzFRX2pxYU5ERTNaWGtlbnhrY0hJZXpKV2ZQN1FfZmVnRDdsaWxHVUNXcm11QjVRZFJndTY2OGVrSURhOUtKaENjYWhqQ0lhajJSWl85RGo0V0JHSDgyWG5GV19DSDBXczdLNGNfcGJZWkxhN2lEUlFXeHhWN2hvOHY3dlNlbmctOERKdlJNLWY2ZW1VdTFROC1jZUVxRl82TVVQMHNvTnBHdHViLVJzNzV1TnhCLTl1Y3ZPcTl5Wl9IQWhUYUpDNTNhZE5tRGF2TGMxbm5kVjY4RW9IeldUTkxTem5sellnRHBzemprNGZpU0NUV2NaY0NKNjkxQkpCdXZ4alF6MHJreE1OMmxvbGxlZDRzeThTMnZETVJDSWh5S3FFMTk0ckFJNXJvek9DUXdJd0xCLURPVDBMMExpWWZTSUR4Vi14b3JELVpjZzFhT05uNHh3RHZCQ0wyalVITDBVakhwMEZTYkxDUnVMbEFxaEtFeU54UGRMbzR2cnFrMGFHenBVZ29vaXpTdFBLMUVXU25KcjAzRDRDaERYc3pqLXd3aTNPU0ROdTM1TjNndXM4eVBjbUNiU212b2pVbEM1V19Zb21SUVhnOXg4emRNaXZ1OVQ3TnMtMUZGaHhiNXZMclF2Y1BHY242blJlNHBLWUtva0ozcTBucmVxMWRkZkhGVENWVWJpUUI4TE5ZazZPc2lDR011bExaWmM5d3FxcnFNcXF4Z3hzdDliNV9VVXVWZG40cWNJb2pjNmVBSUo3c0tLYzRnNmc0RmJIN19XUmRONWdMNUptdW16N1dSVndzYVFrS0t1dDNXLU5MUkljYVFwN3BlR2ViSWktclQ2YUJ4Q3FDV3FCWDFQMVltN2cwTEVjTXljZ19WNDY2alBZMlJpSHBVWUpiT3VIWW5KckttQWFJQXhoa3V2X04yVlRrVnFUem12akdCeDlPQUNIUTc0eWdrd3U1VVFzZUdEanYtOW54RjNZM3V1UWhmaFV1YVZIVWNWa1B3ZlRfZy12ejJNVUVBRmU3Yw?oc=5",
-      "published_at": "2026-12-22 13:13",
-      "age_hours": 26.4,
+      "title": "TOA รวมพลังจิตอาสาฟื้นฟูบ้านหลังน้ำลด พร้อมจัดทำคู่มือซ่อมแซมบ้านหลังน้ำท่วม - ผู้จัดการออนไลน์",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GSHNlR0x6RTNEejJZLXE3bUlwMWI2RVRuaVJoV2VrV3JsS0lRV24xOHd2U0k3YVVkYklJUzI1VHBRVkl0TElsSnR3c29wYTlOV19SRTZnSEpNeWVBWVVUdQ?oc=5",
+      "published_at": "2026-12-23 09:05",
+      "age_hours": 15.0,
+      "urgency": "recovery",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "Recap 2569 รอยร้าวแห่งความเชื่อมั่น : บทเรียนราคาแพงปี 2569 จากมหาอุทกภัย สู่มหันตภัย \"ขยะพิษข้ามชาติ\" ซ้ำเติมไทย - เนชั่นทีวี สถานีข่าว 24 ชั่วโมง",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBnb2NKX2VUNUNZNkMwRlBGc0lLYnpkVU9pVlhyVnh3WHlzTHRCM3VwZktzYk9QY2tVTF9BdzlSMGVMMWZTbmFzQnFzNDN0TEhsalpZRmUtODFJS3RVSUxhYjVR?oc=5",
+      "published_at": "2026-12-23 06:00",
+      "age_hours": 18.1,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
     {
-      "title": "ครม. อัดสินเชื่อดอกเบี้ยต่ำ 6,000 ล้าน! ช่วย SMEs 5 จังหวัดใต้ ดอกเบี้ยเริ่ม 0% ฟื้นฟูหลังน้ำท่วม - สยามรัฐ",
-      "source": "\"ฟื้นฟู น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE00NC1wbWRYSjZFZ3RXU3NYV3ZuVlJPRHFkZ0JkQWpMeDZDb19CQ3pfRUhPU0FJazQ5dDhpN2ZmcEdzT3JTeVdITmtxTzRvdw?oc=5",
-      "published_at": "2026-12-22 15:11",
-      "age_hours": 24.5,
+      "title": "โลกสะเทือน! UN ผวา ‘เอลนีโญ’ พีค ม.ค. 70 แรงสุดรอบ 77 ปี แล้งระอุ-ฝนถล่ม-น้ำท่วม - springnews",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5nNzZMQ2N1Q1VETDZnUUYwZHRyOEN0Q3Z0SXZESzVhQl93SGpNclQya0JjR3Npb1k2bDY4R29ES3FhMVAxa1NHeTkxa0UwQjdpWXMyTEpGX3k3MlZrV0tiTHdUMy11UkFMS0dFREZka1lqQ1k?oc=5",
+      "published_at": "2026-12-23 15:12",
+      "age_hours": 8.9,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "วิกฤติข้าวเอเชีย ภัยแล้ง-น้ำท่วมดันราคาพุ่ง เอลนีโญจ่อซ้ำเติมถึงปี 2570 - เดลินิวส์",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1PNTlHT1dGVTJGU2phbUF3QzlSMU96U2NSdnJ0Rmxsam5ZZjBNbTVXQkh1MWJETUpOendfUTBMU3p1QWpySEhoVmZHR21WaTBkNzJR?oc=5",
+      "published_at": "2026-12-22 19:24",
+      "age_hours": 28.7,
+      "urgency": "critical",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "น้ำท่วมหนักในบราซิล หลายเมืองประกาศภาวะฉุกเฉิน | CH7ON ช่อง 7HD - ch7.com",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9oQm5IWVZMNUotNVRUNktvTHQzdExYZFFfcmdtbDJwNXA1RXFUQ0o3Ri1LaElXeFVPWHhHdXlGSk90Qnh5OUlOZVVGVQ?oc=5",
+      "published_at": "2026-12-23 14:42",
+      "age_hours": 9.4,
+      "urgency": "critical",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "เงินเข้าแล้ว! 10 จังหวัด วันนี้ ปภ. โอนเยียวยาน้ำท่วมเพิ่มอีก 9.9 ล้านบาท - The Bangkok Insight",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Cb3Atam95MWQzOElkbzJVTUs4UGw5Z01ZZEZCamhicW9pZjJyN3poWE1YVXVEbVhKbXkwYUx0NVJHdnhnZDFNZVB5RDRWanhsenhrMFRyX2p4Zk1IRnl5eE1zRXBmNFdNdDl5MDJZQ2JBaEJI?oc=5",
+      "published_at": "2026-12-23 16:56",
+      "age_hours": 7.1,
       "urgency": "recovery",
       "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "น้ำท่วม อ.สุคิริน-อ.แว้ง นราธิวาส คลี่คลายแล้ว ปภ. เร่งสำรวจเยียวยาผู้ประสบภัย - bangkokbiznews",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RRFVaREtUdExVTW5QRUlSMkcxZlBHTUU0OGlRZ3pyODl6RGZMbFY4bURzdlA1ZWJHMXoyNmxKbFZxOWtpTzRBLWlIeGFqU0xXS3dHOXpLRnpLMnJFZnlzb0h3SXlUQQ?oc=5",
+      "published_at": "2026-12-23 18:52",
+      "age_hours": 5.2,
+      "urgency": "recovery",
+      "province": "นราธิวาส"
+    },
+    {
+      "title": "ปภ.ส่งข้อความ Cell Broadcast เตือนนราธิวาส ฝนตกต่อเนื่อง ระวังน้ำท่วมฉับพลัน - thansettakij",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kNWVQTDczUGtQU0dHNzFxX25lcUUtMUd0cGhhY0pRaGF1dFhjTjdMNEVmMHVKQmozcVhRejdqVkZHVFFjT0xtZERKUms0UjFxOTQwbUJWd3dpcFFh?oc=5",
+      "published_at": "2026-12-23 10:03",
+      "age_hours": 14.0,
+      "urgency": "warning",
+      "province": "นราธิวาส"
+    },
+    {
+      "title": "ส.อ.ท. เผยยอดยานยนต์ พ.ย. 69 ผลิตพุ่ง 9.42% ขายในประเทศโต 17.08% เร่งชดเชยน้ำท่วม ขณะที่ส่งออกทรงตัวบวก 0.03% - efin.finance",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsOHowdVpjR1VheXV5S2VWdzBBRVpNbHlFaU1qVmFPa3NaaG9jY2Y0NUU2ZUFwVDRybnFWYXVjcXlLQ3QzUkV0RWZJWjcyRENycV9UdElYNm9VZE9udktWaWF3?oc=5",
+      "published_at": "2026-12-23 12:39",
+      "age_hours": 11.4,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "ยศชนัน ถือธงนำเพื่อไทย ใส่ ‘เกียร์ 5’ ลุยงาน 24 ชม.กู้ศรัทธา เผยทำงานกู้น้ำท่วมน่าน ประทับใจที่สุด - Matichon Online",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05ZDRVYVlTSlhCd2lsdGdDZ3RZZ0VhVG1QZEhuUXFFWC1TbmFuQTI0WDkzeWRDRXB0MjFuRG1KbmJhS2c1YjB1R1ZSRGE0TXJhbWthVW5sRVBvdEJ3?oc=5",
+      "published_at": "2026-12-23 16:48",
+      "age_hours": 7.3,
+      "urgency": "warning",
+      "province": "น่าน"
+    },
+    {
+      "title": "อุตฯ ยานยนต์ไทยพ.ย.ฟื้น!! ยอดผลิต-ยอดขายพุ่ง-ส่งออกกลับมาบวก หลังเร่งชดเชยน้ำท่วม - RYT9",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5FNk1sUXZnb01iNG5xb1VFUTRzdmlxLUZRcm12YjdTMDU0Wm9yZ2JqdW56UGZRXzIyYkllN0Yxb1JGYVBvUDZ4NWZn?oc=5",
+      "published_at": "2026-12-23 13:43",
+      "age_hours": 10.4,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "นักบุญทุนชาวบ้าน! “ทนายตั้ม” ฟาด “กัน” นำเงินบริจาคน้ำท่วม ไปซื้อรถให้คนสนิท - ช่อง3",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5wdnRWVFdCc1AtdW9sOVJPWUJaSVhzX2ZGZ0dYaGVOQzhRWWVGUWNZVXBzZ3FCQzd4eUVFYWlsMXpLVnhHZ095cHBwcFJqbE11WC1HV3UyNjNBN0tqd3JlLVplSQ?oc=5",
+      "published_at": "2026-12-23 13:01",
+      "age_hours": 11.0,
+      "urgency": "recovery",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "\"กันจอมพลัง\" ผนึก \"ทนายเพชร\" ร้องผู้ตรวจการแผ่นดิน เอาผิด DSI สอบสวนคดี \"มูลนิธิฯ\" ไม่เป็นธรรม ใช้คำสั่งอายัดบัญชีโดยมิชอบด้วยกม. ถาม \"กรรชัย\" มีอะไรติดใจกับผม รับโอน 5 แสน \"ป้อโก้",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBUNFVfZXZzMGVNR2FMb1pyQURwSDNMRmlOWjZrYl96SVVnVko0Z01LN0ExVG95cGQ0OWluVlNYczB1VWp1UXJKS2dINEE3Nmc?oc=5",
+      "published_at": "2026-12-23 22:29",
+      "age_hours": 1.6,
+      "urgency": "recovery",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "ดีพร้อมจัดใหญ่ “อุตสาหกรรมแฟร์” เชียงใหม่ รวมกว่า 100 ร้าน SMEs สู้วิกฤตน้ำท่วม - สยามรัฐ",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5HUGhDRTBGc2tSTlhoN1NsQm1hWUJwY3Vwd2JXTlM1dEFEdmtWTmxVVkxDcjhieFpJNWZZb0E5LVhHZ1IxWl9SSER3?oc=5",
+      "published_at": "2026-12-23 22:38",
+      "age_hours": 1.4,
+      "urgency": "critical",
+      "province": "เชียงใหม่"
+    },
+    {
+      "title": "สอท.เผย 11 เดือน ยอดผลิตรถยนต์ลดลง 2.33% โรงงานเร่งเครื่องเดือนธ.ค.ชดเชยน้ำท่วม - thansettakij",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OM0FYc195OExBVlZfcnA2SXNNLXBGdWdNc1pRRW54eW0yN0dKanNzU3pSaVI2S3NHN3I5LWdvYm91cVFEdS1jYUpRd2FSb2ZweFhqcUNiUGNsdms?oc=5",
+      "published_at": "2026-12-23 14:47",
+      "age_hours": 9.3,
+      "urgency": "recovery",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "เปิดที่สุดข่าวแห่งปี เผยคนไทยสนใจการเมืองพุ่ง-เกาะติดน้ำท่วม ดันยอดชมข่าวภัยพิบัติ 87 ล้านครั้ง - Matichon Online",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UM3ptYlZsN1MtUzVaMHBmY0hhRGVKVHcwcjc0OFpMVVZXdFVaX3FQMFd4NTkzN3lybGtWUWVXWlFYVUxmaG1XZWpDTDFJbklKc1dfNF9lOEc?oc=5",
+      "published_at": "2026-12-23 16:09",
+      "age_hours": 7.9,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "TOA ไม่ทิ้งกัน รวมพลังจิตอาสาฟื้นฟูบ้านหลังน้ำลด ผนึกกำลังทหาร–ตำรวจ ส่งมอบถุงยังชีพกว่า 5,000 ชุด พร้อมจัดทำคู่มือซ่อมแซมบ้านหลังน้ำท่วมฟรี - banmuang.co.th",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XelNfdUFncW1tTzE2d0RuU2JoeVRKOXNWcHFHSlM4ZFBKaEdRaURRRnBCUlFkLUFZSDNKVWxyc3liaGZGejJRYkRSUWZMVUItUWxqcTBOT2NPLVk?oc=5",
+      "published_at": "2026-12-23 06:39",
+      "age_hours": 17.4,
+      "urgency": "recovery",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "ซูเปอร์เอลนีโญป่วนลาตินอเมริกา! บราซิลเผชิญน้ำท่วมหนัก | Workpoint News Daily | 22 ธ.ค.69 - Workpoint TV",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9INDhYUjRaYnBiSVdwM2NNamFOZl95Nm1Ld3YzQ0JIUmk1cmNjb3d6X05HZS1CNS0wWDNXSHVLN01VenBycnlzUnJva0VqTTJYZElBV2xZWQ?oc=5",
+      "published_at": "2026-12-22 22:47",
+      "age_hours": 25.3,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "ครม. เคาะสินเชื่อ 6,000 ล้าน อุ้ม SMEs 5 จังหวัดใต้ ชูดอกเบี้ยต่ำสุด 0% ฟื้นฟูสงขลาหลังน้ำท่วม | The Better - LINE TODAY",
+      "source": "\"หลังน้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83dTdaRy1XRFEyQ2dtUERMLWpWVnEzVVpaeWtXUGNaVUREb2pBVGE0Qy1LU2ZpZVg4cGRZVlFGN0czSW9SNGF2cHNZNU4tenhqT0FtNHBB?oc=5",
+      "published_at": "2026-12-23 17:53",
+      "age_hours": 6.2,
+      "urgency": "recovery",
+      "province": "สงขลา"
+    },
+    {
+      "title": "การทดสอบการยอมรับโครงการควบคุมอุทกภัยมูลค่า 10 ล้านล้านดองในนครโฮจิมินห์ กำหนดให้ต้องลดเสียงรบกวนระหว่างการดำเนินงาน - Vietnam.vn",
+      "source": "\"อุทกภัย\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOajM1VnBIUVdwZ3hDS0tRYWlHMk9aODIzNzZoSGxWNnVTdmZzTTZMcGpWTFp2XzFhTE5JV0l6YzVBczNxSGloRC1ZNE93Qzl1WHIwVTRnTkRYZHJTUTNFV2VXMlRWbnFFNUg3Q3VnaWhiWHJPX0dJVnBYQ0NqdkZla0R1ZW9fSHFjVWpwN3V2MndKMWlGcVIzWjlRRkczWm5OajZlM0J0ZndiMVRMZjVpenE2YWQ?oc=5",
+      "published_at": "2026-12-23 20:20",
+      "age_hours": 3.7,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "ผู้ว่าราชการจังหวัดราชบุรีเป็นประธานประชุมศูนย์บัญชาการเหตุการณ์จังหวัด เตรียมพร้อมป้องกันและแก้ไขปัญหาอุทกภัย - กรมประชาสัมพันธ์",
+      "source": "\"อุทกภัย\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IQllZQW1Bdll5cDR4ekNQRGd2MDVCbGlyU2RXMm9OOXFhYklJelhXQi1faTRweFJwQTV0SHh3U0VqejdBRjdSY2dfOFJDZmxneUNCaXV3clplQ3g3bFJPSnhyeHZrSXBnT05fZ1owSHV0dUY1NEp3V1RqQi0?oc=5",
+      "published_at": "2026-12-23 20:30",
+      "age_hours": 3.6,
+      "urgency": "warning",
+      "province": "ราชบุรี"
     },
     {
       "title": "High-tide alert: Samut Prakan faces flood risk from December 23-31 - Nation Thailand",
       "source": "\"flood Thailand\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GM3hGcTl5MWY3eWMzV2R3cFdoMzE1TWswUFdCVF9aWWxCSUV1aTB0VGlpWXRKU2J4a29YczM3ZHljRS1pc1pMclAzQzhXMzE1QlpZRmVMRU0wOVpfdHhFNWhR?oc=5",
       "published_at": "2026-12-23 11:00",
-      "age_hours": 4.7,
+      "age_hours": 13.1,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
@@ -167,27 +275,9 @@
       "source": "\"flood Thailand\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GR09IbmZVdlh0UzBuMjFJWVdQMnNTLWJKN3pBT2tTSHlUMXBCNGtZU2l0QjJZaHBYT191UVdoRnNwVGYxSjkyalpHT0RvZkROTDBIS2xiOXFud2FxQmRrNktn?oc=5",
       "published_at": "2026-12-23 10:43",
-      "age_hours": 4.9,
+      "age_hours": 13.4,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "กมธ.สว. เปิด 10 ข้อเสนอ ผ่าตัดระบบการแพทย์ฉุกเฉินไทย รับมือภัยพิบัติ เพิ่มโอกาสรอดชีวิตปชช.",
-      "source": "มติชนออนไลน์",
-      "url": "https://www.matichon.co.th/politics/news_6024088",
-      "published_at": "2026-12-23 14:03",
-      "age_hours": 1.6,
-      "urgency": "critical",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "“สุชาติ” ร่วมคณะนายกฯ ลงพื้นที่ตราด ตรวจเขื่อนดักตะกอนชายแดน เร่งฟื้นฟูชายฝั่ง-หนุนความมั่นคง",
-      "source": "มติชนออนไลน์",
-      "url": "https://www.matichon.co.th/publicize/news_6024108",
-      "published_at": "2026-12-23 13:57",
-      "age_hours": 1.7,
-      "urgency": "recovery",
-      "province": "ตราด"
     }
   ]
 }
