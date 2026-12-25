@@ -1,15 +1,35 @@
 {
   "date": "2026-12-25",
-  "count": 27,
+  "count": 26,
   "articles": [
     {
-      "title": "เดินทางคริสต์มาสป่วน! สหรัฐฯ เจอ \"พายุสองขั้ว\" หิมะตกหนัก-น้ำท่วมฉับพลัน - Thai PBS",
-      "title_clean": "เดินทางคริสต์มาสป่วน สหรัฐฯ เจอ พายุสองขั้ว หิมะตกหนัก น้ำท่วมฉับพลัน Thai PBS",
-      "text_clean": "เดินทางคริสต์มาสป่วน สหรัฐฯ เจอ พายุสองขั้ว หิมะตกหนัก น้ำท่วมฉับพลัน Thai PBS",
+      "title": "จะเอลนีโญหรือลานีญาก็สู้! สำรวจแผ่นดินอีสานเติมน้ำใต้ดินลุ่มน้ำชี เปลี่ยนน้ำท่วมเป็นน้ำใช้สู้ภัยแล้ง - The Active",
+      "title_clean": "จะเอลนีโญหรือลานีญาก็สู้ สำรวจแผ่นดินอีสานเติมน้ำใต้ดินลุ่มน้ำชี เปลี่ยนน้ำท่วมเป็นน้ำใช้สู้ภัยแล้ง The Active",
+      "text_clean": "จะเอลนีโญหรือลานีญาก็สู้ สำรวจแผ่นดินอีสานเติมน้ำใต้ดินลุ่มน้ำชี เปลี่ยนน้ำท่วมเป็นน้ำใช้สู้ภัยแล้ง The Active",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04TkZhclREQlhwSUh0amprZk9DQVJkRW5ZcjZXMHBmMlBwQy1vM0llSkZiUTNyb0d2OU1idVNuN0E0MThod1o5cDdSUXlYZldDNE1GUjZkcnI?oc=5",
-      "published_at": "2026-12-24 15:29",
-      "age_hours": 21.1,
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9aMU0ySnluX1U3UmVrQ1dDZTB5cm1aeWZicEJRNUV3MWxpVDAtVWZTakF6dkpWcXEyZWsyQkVudzNoTUJOS2M5R0RPUU1tTmxpTDVZcjh6VThUSGxlMmdIanRn?oc=5",
+      "published_at": "2026-12-25 11:26",
+      "age_hours": 8.8,
+      "date": "2026-12-25"
+    },
+    {
+      "title": "7 จังหวัด รับเงินเยียวยาน้ำท่วม เข้าบัญชี 25 ธ.ค. 69 ครอบคลุม 2,744 ครัวเรือน - Sanook",
+      "title_clean": "จังหวัด รับเงินเยียวยาน้ำท่วม เข้าบัญชี ธ ค ครอบคลุม ครัวเรือน Sanook",
+      "text_clean": "จังหวัด รับเงินเยียวยาน้ำท่วม เข้าบัญชี ธ ค ครอบคลุม ครัวเรือน Sanook",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBlQ0k4UWVoTjY5eFlBejZnSDZodC1iNGpIVThWZEhRc2RZODNoRG04aW5yLXRaV2VYS1p1VVEwQ0xOblBXd1VpQl80Wk8?oc=5",
+      "published_at": "2026-12-25 16:46",
+      "age_hours": 3.5,
+      "date": "2026-12-25"
+    },
+    {
+      "title": "พายุถล่มสหรัฐฯ รับคริสต์มาส ฝนหนักเสี่ยงน้ำท่วม-หิมะตกเกิน 30 ซม. เที่ยวบินป่วน ถนนอัมพาต - Thairath",
+      "title_clean": "พายุถล่มสหรัฐฯ รับคริสต์มาส ฝนหนักเสี่ยงน้ำท่วม หิมะตกเกิน ซม เที่ยวบินป่วน ถนนอัมพาต Thairath",
+      "text_clean": "พายุถล่มสหรัฐฯ รับคริสต์มาส ฝนหนักเสี่ยงน้ำท่วม หิมะตกเกิน ซม เที่ยวบินป่วน ถนนอัมพาต Thairath",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBudTN5MmhOend6MjdIZVVIdWxab3JSclVYd3hBOFJhNEtGNlNXbWRLemtpU0hvbEZ3SlRBWGs4Rm9LS2xYSHN2TTlxN3ZiZGhXVlZVV25kX3FsUTA?oc=5",
+      "published_at": "2026-12-25 08:30",
+      "age_hours": 11.7,
       "date": "2026-12-25"
     },
     {
@@ -19,107 +39,37 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBeTlXU1JUaXpyTUlsWHJSZnNfN0RoRDM5UHRWa1BVNHRkLU9TTjFPRG1NVUFiUkdZODlEVU5iTHEzMENxUkdoMWJtbV9YUG1yRFBrbnJB?oc=5",
       "published_at": "2026-12-25 11:23",
-      "age_hours": 1.2,
+      "age_hours": 8.9,
       "date": "2026-12-25"
     },
     {
-      "title": "8 จังหวัด รับเงินเยียวยาน้ำท่วม 24 ธ.ค. 69 ครอบคลุม 3,049 ครัวเรือน - Sanook",
-      "title_clean": "จังหวัด รับเงินเยียวยาน้ำท่วม ธ ค ครอบคลุม ครัวเรือน Sanook",
-      "text_clean": "จังหวัด รับเงินเยียวยาน้ำท่วม ธ ค ครอบคลุม ครัวเรือน Sanook",
+      "title": "เหยื่อน้ำท่วมเนปาลสิ้นหวัง 3 เดือนยังไร้บ้าน เงินชดเชยไม่พอเก็บกวาด - เนชั่นทีวี สถานีข่าว 24 ชั่วโมง",
+      "title_clean": "เหยื่อน้ำท่วมเนปาลสิ้นหวัง เดือนยังไร้บ้าน เงินชดเชยไม่พอเก็บกวาด เนชั่นทีวี สถานีข่าว ชั่วโมง",
+      "text_clean": "เหยื่อน้ำท่วมเนปาลสิ้นหวัง เดือนยังไร้บ้าน เงินชดเชยไม่พอเก็บกวาด เนชั่นทีวี สถานีข่าว ชั่วโมง",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCZ1Q0d1F1d19Ubkl0Ty1Gei0ybFNXYUxtQ3lBNU95c3RiQ0tWTmsxT05NOGxxR25WdTRDUl9sS2J3NWNiNExRMW5GcC0?oc=5",
-      "published_at": "2026-12-24 14:36",
-      "age_hours": 22.0,
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5eks2bjV1d3M1bkcwMTNIRHczTndqX0h1QWgwQmZwakJQSDJ0VGVpM3BMOEkydVc4bjd4Y2FHQjhKay16c1BXYlJ2WXJqT2xoaWw2VmY0NHZIUQ?oc=5",
+      "published_at": "2026-12-25 16:30",
+      "age_hours": 3.7,
       "date": "2026-12-25"
     },
     {
-      "title": "จับตาปี 2570 ไทยเสี่ยงวิกฤตซ้อนวิกฤต ร้อนจัด-แล้ง-น้ำท่วม มลพิษรุมเร้า รัฐพร้อมรับมือแค่ไหน? - TNN Thailand",
-      "title_clean": "จับตาปี ไทยเสี่ยงวิกฤตซ้อนวิกฤต ร้อนจัด แล้ง น้ำท่วม มลพิษรุมเร้า รัฐพร้อมรับมือแค่ไหน TNN Thailand",
-      "text_clean": "จับตาปี ไทยเสี่ยงวิกฤตซ้อนวิกฤต ร้อนจัด แล้ง น้ำท่วม มลพิษรุมเร้า รัฐพร้อมรับมือแค่ไหน TNN Thailand",
+      "title": "แทค ภรัณยู ดึงสติ! แฟนคลับ กัน จอมพลัง ลั่นไม่ต้องห่วงน้ำท่วม ยังมีอีกเยอะพร้อมลุย - ข่าวสด",
+      "title_clean": "แทค ภรัณยู ดึงสติ แฟนคลับ กัน จอมพลัง ลั่นไม่ต้องห่วงน้ำท่วม ยังมีอีกเยอะพร้อมลุย ข่าวสด",
+      "text_clean": "แทค ภรัณยู ดึงสติ แฟนคลับ กัน จอมพลัง ลั่นไม่ต้องห่วงน้ำท่วม ยังมีอีกเยอะพร้อมลุย ข่าวสด",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5yai1RUVE0X29FVnVsM1VvWmRUNHpYeGU3a0s2MC02QXhqNEs2aEc4Vi0zMVppN010a3Z6dGxoUWlhVGJoR2t2T09taS1nUklmZGxn?oc=5",
-      "published_at": "2026-12-25 10:00",
-      "age_hours": 2.6,
-      "date": "2026-12-25"
-    },
-    {
-      "title": "น้ำท่วมในเมืองหลวงประเทศดีอาร์คองโก สัปดาห์เดียวคร่ากว่า 110 ชีวิต - ช่อง 7",
-      "title_clean": "น้ำท่วมในเมืองหลวงประเทศดีอาร์คองโก สัปดาห์เดียวคร่ากว่า ชีวิต ช่อง",
-      "text_clean": "น้ำท่วมในเมืองหลวงประเทศดีอาร์คองโก สัปดาห์เดียวคร่ากว่า ชีวิต ช่อง",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5nam45Sl9jcWhST2JYSWlJVUt3UkpJdWUxWWw4ckZZblJHbHZJNkpXRFVac2pVbmp2ZDNzaWVocFV0enA3X3lmVEdmYw?oc=5",
-      "published_at": "2026-12-25 10:53",
-      "age_hours": 1.7,
-      "date": "2026-12-25"
-    },
-    {
-      "title": "พายุถล่มสหรัฐฯ รับคริสต์มาส ฝนหนักเสี่ยงน้ำท่วม-หิมะตกเกิน 30 ซม. เที่ยวบินป่วน ถนนอัมพาต - Thairath.co.th",
-      "title_clean": "พายุถล่มสหรัฐฯ รับคริสต์มาส ฝนหนักเสี่ยงน้ำท่วม หิมะตกเกิน ซม เที่ยวบินป่วน ถนนอัมพาต co th",
-      "text_clean": "พายุถล่มสหรัฐฯ รับคริสต์มาส ฝนหนักเสี่ยงน้ำท่วม หิมะตกเกิน ซม เที่ยวบินป่วน ถนนอัมพาต co th พายุถล่มสหรัฐฯ รับคริสต์มาส ฝนหนักเสี่ยงน้ำท่วม หิมะตกเกิน ซม เที่ยวบินป่วน ถนนอัมพาต",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBudTN5MmhOend6MjdIZVVIdWxab3JSclVYd3hBOFJhNEtGNlNXbWRLemtpU0hvbEZ3SlRBWGs4Rm9LS2xYSHN2TTlxN3ZiZGhXVlZVV25kX3FsUTA?oc=5",
-      "published_at": "2026-12-25 08:30",
-      "age_hours": 4.1,
-      "date": "2026-12-25"
-    },
-    {
-      "title": "“ผอ.อผศ.” เยี่ยมให้กำลังใจทหารผ่านศึกประสบภัยน้ำท่วม ย้ำดูแลสิทธิ–สวัสดิการเต็มกำลัง - ข่าวสด",
-      "title_clean": "ผอ อผศ เยี่ยมให้กำลังใจทหารผ่านศึกประสบภัยน้ำท่วม ย้ำดูแลสิทธิ สวัสดิการเต็มกำลัง ข่าวสด",
-      "text_clean": "ผอ อผศ เยี่ยมให้กำลังใจทหารผ่านศึกประสบภัยน้ำท่วม ย้ำดูแลสิทธิ สวัสดิการเต็มกำลัง ข่าวสด",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3ck5lWElZM1hLbGJSRW1IS05jc3ZjWmFRTU1hSGo0TjZHb3JjRVkxYXdIYTVXNzU2OG1SM2ZkNXdpcFFRMHBIaVJEM1czSWo0X0ZMazdxWjhZWk85TVZGRVlUMnN5Zw?oc=5",
-      "published_at": "2026-12-24 17:53",
-      "age_hours": 18.7,
-      "date": "2026-12-25"
-    },
-    {
-      "title": "เอลนีโญจ่อพีก ม.ค. 70 เสี่ยงภัยแล้ง-น้ำท่วมยืดเยื้อ - เดลินิวส์",
-      "title_clean": "เอลนีโญจ่อพีก ม ค เสี่ยงภัยแล้ง น้ำท่วมยืดเยื้อ เดลินิวส์",
-      "text_clean": "เอลนีโญจ่อพีก ม ค เสี่ยงภัยแล้ง น้ำท่วมยืดเยื้อ เดลินิวส์",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJSGpUbnktaFF5XzVIQk1weUVFMzN0dWVQRG9EcXR5MEU1SzE5ajRWbWl1eGFrU0plT1Z0djEzTDZjYlhLMUwtZzRTdWUzVkxHY2g4?oc=5",
-      "published_at": "2026-12-24 16:58",
-      "age_hours": 19.6,
-      "date": "2026-12-25"
-    },
-    {
-      "title": "ทัวร์ลงสนั่น! \"นัส จุฑารัตน์\" โพสต์ถามโซเชียล \"น้ำท่วมรอบหน้า ใครจะช่วยประชาชน\" - Thaiger",
-      "title_clean": "ทัวร์ลงสนั่น นัส จุฑารัตน์ โพสต์ถามโซเชียล น้ำท่วมรอบหน้า ใครจะช่วยประชาชน Thaiger",
-      "text_clean": "ทัวร์ลงสนั่น นัส จุฑารัตน์ โพสต์ถามโซเชียล น้ำท่วมรอบหน้า ใครจะช่วยประชาชน Thaiger",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RcXN6NjhhZkVVYzZBN2VGT1dNeTJkbmc3UGxVLTNscFB4c095eUdQT2FEYmdWTXpNRU0zYms5TFZIdGZfZjBZbHoxN1VqSnA4?oc=5",
-      "published_at": "2026-12-24 15:01",
-      "age_hours": 21.6,
-      "date": "2026-12-25"
-    },
-    {
-      "title": "เงินเข้าแล้ว! 10 จังหวัด วันนี้ ปภ. โอนเยียวยาน้ำท่วมเพิ่มอีก 9.9 ล้านบาท | The Bangkok Insight - LINE TODAY",
-      "title_clean": "เงินเข้าแล้ว จังหวัด วันนี้ ปภ โอนเยียวยาน้ำท่วมเพิ่มอีก ล้านบาท The Bangkok Insight",
-      "text_clean": "เงินเข้าแล้ว จังหวัด วันนี้ ปภ โอนเยียวยาน้ำท่วมเพิ่มอีก ล้านบาท The Bangkok Insight",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DbkZtMzZRclF3amRmVkhEVWhOb0Frc1A2cDdPZlUxSl96NHl1TnUtaklrVjRiOFFSRHZPaXNGYjY3U0pkLWpGVDl3MmhHMVFha3FNdWpR?oc=5",
-      "published_at": "2026-12-25 09:13",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51Q1dFQ2NaaXBxZDhlTTd5ci1yUzFNazNyMC04dXJVN3dTYjNlUDRJWXlucTNyX1ZaMWQ4Q1lXZDVSNk44TUw4MzBFbjNpZmF5Zk1XM29ZTk9wSGNFNGl0bHl5dw?oc=5",
+      "published_at": "2026-12-25 16:50",
       "age_hours": 3.4,
       "date": "2026-12-25"
     },
     {
-      "title": "น้ำทะเลหนุนสูง ท่วมถนนสุขุมวิท สมุทรปราการ รถติดหนักทั้งขาเข้า-ออก เตือนอีกระลอก 26-28 ธ.ค. - Matichon Online",
-      "title_clean": "น้ำทะเลหนุนสูง ท่วมถนนสุขุมวิท สมุทรปราการ รถติดหนักทั้งขาเข้า ออก เตือนอีกระลอก ธ ค Matichon Online",
-      "text_clean": "น้ำทะเลหนุนสูง ท่วมถนนสุขุมวิท สมุทรปราการ รถติดหนักทั้งขาเข้า ออก เตือนอีกระลอก ธ ค Matichon Online",
+      "title": "น้ำท่วมใหญ่ถล่มคองโก! ดับอย่างน้อย 115 ราย สูญหาย 12 คน บ้านเรือนกว่า 5,600 หลังคาเรือนได้รับผลกระทบ - The Bangkok Insight",
+      "title_clean": "น้ำท่วมใหญ่ถล่มคองโก ดับอย่างน้อย ราย สูญหาย คน บ้านเรือนกว่า หลังคาเรือนได้รับผลกระทบ The Bangkok Insight",
+      "text_clean": "น้ำท่วมใหญ่ถล่มคองโก ดับอย่างน้อย ราย สูญหาย คน บ้านเรือนกว่า หลังคาเรือนได้รับผลกระทบ The Bangkok Insight",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CX0hmSmpjZ2tOWVZhR2xBdVFHcWtGWDVOX3hxNWQwSkVfLS00aVV2UDhiaGMydVA2QU9BQkttMzh4aDlPNVExWFlWV1NsS0dzRWlyMS0yTzZ4UQ?oc=5",
-      "published_at": "2026-12-25 12:03",
-      "age_hours": 0.5,
-      "date": "2026-12-25"
-    },
-    {
-      "title": "\"ผอ.อผศ.\" ลงพื้นที่ปทุมธานี เยี่ยมให้กำลังใจทหารผ่านศึกประสบภัยน้ำท่วม มอบถุงยังชีพ 350 ชุด ย้ำดูแลสิทธิ–สวัสดิการเต็มกำลัง - topnews.co.th",
-      "title_clean": "ผอ อผศ ลงพื้นที่ปทุมธานี เยี่ยมให้กำลังใจทหารผ่านศึกประสบภัยน้ำท่วม มอบถุงยังชีพ ชุด ย้ำดูแลสิทธิ สวัสดิการเต็มกำลัง co th",
-      "text_clean": "ผอ อผศ ลงพื้นที่ปทุมธานี เยี่ยมให้กำลังใจทหารผ่านศึกประสบภัยน้ำท่วม มอบถุงยังชีพ ชุด ย้ำดูแลสิทธิ สวัสดิการเต็มกำลัง co th ผอ อผศ ลงพื้นที่ปทุมธานี เยี่ยมให้กำลังใจทหารผ่านศึกประสบภัยน้ำท่วม มอบถุงยังชีพ ชุด ย้ำดูแลสิทธิ สวัสดิการเต็มกำลัง topnews co th",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11a3hRWjRJdlZWaHpab2JBcHFnbE5PUFVKaHl4NlJpLW5vRC1vTFBMOFdDbTdZenRJVG16aFNWQm9aQ1VpUkZJUlhmbzhjQzg?oc=5",
-      "published_at": "2026-12-24 23:07",
-      "age_hours": 13.5,
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81MEFmcjA0SUl4cUNsUlhkSy1pcDI1N3ZCZHRZbk9uRld4emlWLWYxa1h6R0taSk9XVjRHVlVTR0JwenRBc1ZNOW5aV1V0a015RWdvWDV2UFZmdk5xbXdQMWhNaEFjbWowZEE?oc=5",
+      "published_at": "2026-12-25 15:48",
+      "age_hours": 4.4,
       "date": "2026-12-25"
     },
     {
@@ -129,7 +79,17 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9wekxYZGhWSzJ5c1dqbk8wdFpYVWFvTzlGT0ZCWlBabGl5ZkxRQnhqeE9LckpXTk9VcUVYMmstd1d4UWkwbExJVw?oc=5",
       "published_at": "2026-12-25 12:31",
-      "age_hours": 0.1,
+      "age_hours": 7.7,
+      "date": "2026-12-25"
+    },
+    {
+      "title": "จับตาปี 2570 ไทยเสี่ยงวิกฤตซ้อนวิกฤต ร้อนจัด-แล้ง-น้ำท่วม มลพิษรุมเร้า รัฐพร้อมรับมือแค่ไหน? - TNN Thailand",
+      "title_clean": "จับตาปี ไทยเสี่ยงวิกฤตซ้อนวิกฤต ร้อนจัด แล้ง น้ำท่วม มลพิษรุมเร้า รัฐพร้อมรับมือแค่ไหน TNN Thailand",
+      "text_clean": "จับตาปี ไทยเสี่ยงวิกฤตซ้อนวิกฤต ร้อนจัด แล้ง น้ำท่วม มลพิษรุมเร้า รัฐพร้อมรับมือแค่ไหน TNN Thailand",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5yai1RUVE0X29FVnVsM1VvWmRUNHpYeGU3a0s2MC02QXhqNEs2aEc4Vi0zMVppN010a3Z6dGxoUWlhVGJoR2t2T09taS1nUklmZGxn?oc=5",
+      "published_at": "2026-12-25 10:00",
+      "age_hours": 10.2,
       "date": "2026-12-25"
     },
     {
@@ -139,7 +99,87 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBDN1VFdDJNYWhQQV9SekhwbEhhdktVczFnVVRXQS05SzNIdGFORHZWaW42eDd6andNRzdkZElQWEJILTJXaFRlc3ZfYw?oc=5",
       "published_at": "2026-12-24 14:37",
-      "age_hours": 22.0,
+      "age_hours": 29.6,
+      "date": "2026-12-25"
+    },
+    {
+      "title": "คริสต์มาสป่วน พายุถล่มสหรัฐ น้ำท่วม ไฟดับ เที่ยวบินดีเลย์ | กรุงเทพธุรกิจ_InFocus\n.\nฝันสลายรับคริสต์มาส! พายุฤดูหนาวถล่มสหรัฐ ป่วนทั้งประเทศ เที่ยวบินดีเลย์ทะลุ 6,000 เที่ยว ไฟดับกว่า 200,000 หลัง จอร์เจียอ่วม! ประกาศภาวะฉุกเฉิน-เขื่อนพังบางส่วน\n.\n#พายุฤดูหนาว #คริสต์มาส2026 #น้ำท่วมสหรัฐ #เที่ยวบินล่าช้า #กรุงเทพธุรกิจ_InFocus #กรุงเทพธุรกิจ #InsightforOpportunities - Facebook",
+      "title_clean": "คริสต์มาสป่วน พายุถล่มสหรัฐ น้ำท่วม ไฟดับ เที่ยวบินดีเลย์ กรุงเทพธุรกิจ InFocus ฝันสลายรับคริสต์มาส พายุฤดูหนาวถล่มสหรัฐ ป่วนทั้งประเทศ เที่ยวบินดีเลย์ทะลุ เที่ยว ไฟดับกว่า หลัง จอร์เจียอ่วม ประกาศภาวะฉุกเฉิน เขื่อนพังบางส่วน พายุฤดูหนาว คริสต์มาส น้ำท่วมสหรัฐ เที่ยวบินล่าช้า กรุงเทพธุรกิจ InFocus กรุงเทพธุรกิจ InsightforOpportunities Facebook",
+      "text_clean": "คริสต์มาสป่วน พายุถล่มสหรัฐ น้ำท่วม ไฟดับ เที่ยวบินดีเลย์ กรุงเทพธุรกิจ InFocus ฝันสลายรับคริสต์มาส พายุฤดูหนาวถล่มสหรัฐ ป่วนทั้งประเทศ เที่ยวบินดีเลย์ทะลุ เที่ยว ไฟดับกว่า หลัง จอร์เจียอ่วม ประกาศภาวะฉุกเฉิน เขื่อนพังบางส่วน พายุฤดูหนาว คริสต์มาส น้ำท่วมสหรัฐ เที่ยวบินล่าช้า กรุงเทพธุรกิจ InFocus กรุงเทพธุรกิจ InsightforOpportunities Facebook",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiqAdBVV95cUxNSkFSa3FnbF9QWkZRUmpmbGh6MXVZYWRoZVNzMGxaLVc2RThZWkFtZUtLekVtLU5mV29hX2M5RzI3S0VJZnEwdXlIaHI5NjZseDhzT2hwdU9Zd251alVoMVU5cURicm5Kb0h0QTRPTmdwQXdmQm1oZkwtWGRDUTRycHdaWnVDYkViZ0VvQ19WNDc1V3lHOF9iY2RQOUFQbGFZbmlOc1N3SUVIVE5vbWxTM1RBQW9mRGl0U3hSekQ0UF91MUtiMzVtUnJXNDgtVUR3elFrdzhPR3IxNlhONXlpaDNLQ0ozSzhYV1ZRU2JwaGVJeVdJMFg0Z1FMOUhQTGNoYWtOU0lYeENYcE1US1JzVTlqTzMwNHFBUzYyTlJPdlVkUFIyZVZwV3pETkNmcWlTUGJPc3I0S2lSMUMteVFJOFNxa2JLNmNRSmtDYjVyb21MaTViQjFPUlV2REFlelNNbzhaTk1wTVhsemVCRGVTZ1FWeEQwUU42V0ZBYTIxeTVYUmEzX1RKRkhERmp5bUk4ZmhOUWpiNWxZbk8xalRWTEc0UjhNNkdQTmhabFl2WVZTS1hMMUN2emFSOHpzQ2ZCT2M4RGxlQ0NzRTIydjl5ZV9iS090eW1rYTBzQXFrOGJ6RjZfTVV5N2ZhZFJicFJFdXo2RnFmbUQxN2FIRENaNTZyYVVwZFV5TzB2SG5DLWVxenpGdUNhalBUMUpNMFRQUlY5R043OFNhaEhOSXlfXzZlNWVCSHh6bGZSQWc2ckZONjBmby1XVENuQXRjS1VsS1Babkh4VmotM2Z1WHZDWGFUR2l0VjZ4NF85bHJBWXpyWG5MZlhuWUtBTTNpbUQzQjNqRTY1cHc3c29KakVQWTNMcURQdHFFRTc2cHNQUXphWXZUOGNqUTdWeVB3TmdzdS1KU0M2RWRoaFNHR0NvTmlmc0g4LXAyOHRDaXlYZkRTaTFJQUp5bEpMdFpYTk9MYzRzVHV5VzVmMV8wR0JGWDAyY21EdVJtUTJGY2RzZ1laQlRhMFF0WjlTWEdnVVRTMFY2ei1XX3NfOUhCODd3b0tFNllBNk9UVUJ5bHJ2cjBEMURpWUJGaFk5dUdMZDBTUGZEQXkwRXQyNzBpQkdUYzNJM2dMekZWRXFhTFFrWDg0MUtMcGdhQzdxX0RpZkpOM1duTlBpcllhQmd5QnhaOUk2eF9kaV9iUXl2Vk1pN2tCdDhpNUl6LTgtTC1JUDV6QnJJR2t4QWI?oc=5",
+      "published_at": "2026-12-25 19:39",
+      "age_hours": 0.6,
+      "date": "2026-12-25"
+    },
+    {
+      "title": "ข่าวดีรับคริสต์มาส ปภ.โอนเงินเยียวยาน้ำท่วมเพิ่ม 2,744 ครัวเรือน กว่า 19 ล้านบาท - มติชนออนไลน์",
+      "title_clean": "ข่าวดีรับคริสต์มาส ปภ โอนเงินเยียวยาน้ำท่วมเพิ่ม ครัวเรือน กว่า ล้านบาท มติชนออนไลน์",
+      "text_clean": "ข่าวดีรับคริสต์มาส ปภ โอนเงินเยียวยาน้ำท่วมเพิ่ม ครัวเรือน กว่า ล้านบาท มติชนออนไลน์",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhR0FUM0ZpaDF6emxHQUkxUHFLUGhoMHlMa2g0am1SRjRzeWY3SWFGcDB5WG91Q1pRYThVaUpfempXWUlNaS1lTl9hNVpYd0JIRlNxeE9ORFI?oc=5",
+      "published_at": "2026-12-25 16:00",
+      "age_hours": 4.2,
+      "date": "2026-12-25"
+    },
+    {
+      "title": "ยอดผู้เสียชีวิตจากเหตุน้ำท่วมในเมืองหลวงดีอาร์คองโก พุ่งเกินร้อยคน - ช่อง 7",
+      "title_clean": "ยอดผู้เสียชีวิตจากเหตุน้ำท่วมในเมืองหลวงดีอาร์คองโก พุ่งเกินร้อยคน ช่อง",
+      "text_clean": "ยอดผู้เสียชีวิตจากเหตุน้ำท่วมในเมืองหลวงดีอาร์คองโก พุ่งเกินร้อยคน ช่อง",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1oMEd1TjNzYTE0N0hrMlpGODNURUpxNlVxM3hKbHcxa0hHcVhPVkttR0lkRkhfZHlnb2ppbmxRLW92QldmNm5lZ3FsMA?oc=5",
+      "published_at": "2026-12-25 19:36",
+      "age_hours": 0.6,
+      "date": "2026-12-25"
+    },
+    {
+      "title": "เลี่ยงด่วน! น้ำทะเลหนุน ทะลักท่วมถนนสุขุมวิทช่วงคลองด่าน สูงสุด 50 ซม. การจราจรติดขัดหนักทั้งขาเข้า-ขาออก - สวพ.FM91",
+      "title_clean": "เลี่ยงด่วน น้ำทะเลหนุน ทะลักท่วมถนนสุขุมวิทช่วงคลองด่าน สูงสุด ซม การจราจรติดขัดหนักทั้งขาเข้า ขาออก",
+      "text_clean": "เลี่ยงด่วน น้ำทะเลหนุน ทะลักท่วมถนนสุขุมวิทช่วงคลองด่าน สูงสุด ซม การจราจรติดขัดหนักทั้งขาเข้า ขาออก   สวพ",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB5Um9CUVlnRS1uazMyNHdWQWE0LTlLamdDOHFsMkc2U1FRdzFoeHpHbjR1TVFPMzhHdXhRT3p1TEV2VlpFYkZTdHE4WDRwUQ?oc=5",
+      "published_at": "2026-12-25 12:48",
+      "age_hours": 7.4,
+      "date": "2026-12-25"
+    },
+    {
+      "title": "น้ำทะเลหนุน! ท่วมถนนสุขุมวิท-คลองด่าน อ่วม - อมรินทร์ทีวี ช่อง 34",
+      "title_clean": "น้ำทะเลหนุน ท่วมถนนสุขุมวิท คลองด่าน อ่วม อมรินทร์ทีวี ช่อง",
+      "text_clean": "น้ำทะเลหนุน ท่วมถนนสุขุมวิท คลองด่าน อ่วม อมรินทร์ทีวี ช่อง",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5obmQtZm9tZlhZV3MxRkFzc3Znb0J2dk5XSGV2ZkJab0tITXJ5TFBEa21qSGdlTzF3SnpYVnZTMlp1d04xUFdmMDdoYkJWRmVHeFVUdDNn?oc=5",
+      "published_at": "2026-12-25 13:09",
+      "age_hours": 7.1,
+      "date": "2026-12-25"
+    },
+    {
+      "title": "สุริยา เยาวสังข์ ดาราดังยุค80 วอนเร่งรัดเงินเยียวยาน้ำท่วมแฟลตคลองจั่น - ข่าวสด",
+      "title_clean": "สุริยา เยาวสังข์ ดาราดังยุค วอนเร่งรัดเงินเยียวยาน้ำท่วมแฟลตคลองจั่น ข่าวสด",
+      "text_clean": "สุริยา เยาวสังข์ ดาราดังยุค วอนเร่งรัดเงินเยียวยาน้ำท่วมแฟลตคลองจั่น ข่าวสด",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE93ZjFEZnBIeDlmSi1jVzFEd3R1N3FJemE3SG9vYm1maS1TQVNFWExaT3I0cjU2eF9JcmRaSkkyemowQndOTUswVjVFZWRRRzBFRDZsa1F3Z0E3NjdPZWhEV211UQ?oc=5",
+      "published_at": "2026-12-25 15:21",
+      "age_hours": 4.9,
+      "date": "2026-12-25"
+    },
+    {
+      "title": "PRIN ถอดบทเรียนน้ำท่วมเปิด 3 แนวทางออกแบบบ้านคิดเผื่อความเสี่ยง เพิ่มความปลอดภัยระยะยาว - banmuang.co.th",
+      "title_clean": "PRIN ถอดบทเรียนน้ำท่วมเปิด แนวทางออกแบบบ้านคิดเผื่อความเสี่ยง เพิ่มความปลอดภัยระยะยาว co th",
+      "text_clean": "PRIN ถอดบทเรียนน้ำท่วมเปิด แนวทางออกแบบบ้านคิดเผื่อความเสี่ยง เพิ่มความปลอดภัยระยะยาว co th PRIN ถอดบทเรียนน้ำท่วมเปิด แนวทางออกแบบบ้านคิดเผื่อความเสี่ยง เพิ่มความปลอดภัยระยะยาว banmuang co th",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IVXdwMGNRYmw2YzBVWFRyT2x1RXBPbnlyZDgtMjdyRVFaS00wVUtsQlQ4NVlZSTcyb0E1M3FEVkhWNjM0d0JiTFY0cW5CUWRsQTgtakdxQ3hReWs?oc=5",
+      "published_at": "2026-12-25 14:03",
+      "age_hours": 6.2,
+      "date": "2026-12-25"
+    },
+    {
+      "title": "เดินทางคริสต์มาสป่วน! สหรัฐฯ เจอ \"พายุสองขั้ว\" หิมะตกหนัก-น้ำท่วมฉับพลัน - Thai PBS",
+      "title_clean": "เดินทางคริสต์มาสป่วน สหรัฐฯ เจอ พายุสองขั้ว หิมะตกหนัก น้ำท่วมฉับพลัน Thai PBS",
+      "text_clean": "เดินทางคริสต์มาสป่วน สหรัฐฯ เจอ พายุสองขั้ว หิมะตกหนัก น้ำท่วมฉับพลัน Thai PBS",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04TkZhclREQlhwSUh0amprZk9DQVJkRW5ZcjZXMHBmMlBwQy1vM0llSkZiUTNyb0d2OU1idVNuN0E0MThod1o5cDdSUXlYZldDNE1GUjZkcnI?oc=5",
+      "published_at": "2026-12-24 15:29",
+      "age_hours": 28.8,
       "date": "2026-12-25"
     },
     {
@@ -149,7 +189,27 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xRG1TOXY5aFZRWUczNmN6REkxdThmRWs3YmxwOGlmN2tpR1pvYkJvX1kwbHlIN3F5bVB6Z1F3ZnU2TWVqSTFtcFloQ0lhY3dnOTRKTFB3?oc=5",
       "published_at": "2026-12-25 09:13",
-      "age_hours": 3.4,
+      "age_hours": 11.0,
+      "date": "2026-12-25"
+    },
+    {
+      "title": "8 จังหวัด รับเงินเยียวยาน้ำท่วม 24 ธ.ค. 69 ครอบคลุม 3,049 ครัวเรือน - Sanook",
+      "title_clean": "จังหวัด รับเงินเยียวยาน้ำท่วม ธ ค ครอบคลุม ครัวเรือน Sanook",
+      "text_clean": "จังหวัด รับเงินเยียวยาน้ำท่วม ธ ค ครอบคลุม ครัวเรือน Sanook",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCZ1Q0d1F1d19Ubkl0Ty1Gei0ybFNXYUxtQ3lBNU95c3RiQ0tWTmsxT05NOGxxR25WdTRDUl9sS2J3NWNiNExRMW5GcC0?oc=5",
+      "published_at": "2026-12-24 14:36",
+      "age_hours": 29.6,
+      "date": "2026-12-25"
+    },
+    {
+      "title": "\"ผอ.อผศ.\" ลงพื้นที่ปทุมธานี เยี่ยมให้กำลังใจทหารผ่านศึกประสบภัยน้ำท่วม มอบถุงยังชีพ 350 ชุด ย้ำดูแลสิทธิ–สวัสดิการเต็มกำลัง - topnews.co.th",
+      "title_clean": "ผอ อผศ ลงพื้นที่ปทุมธานี เยี่ยมให้กำลังใจทหารผ่านศึกประสบภัยน้ำท่วม มอบถุงยังชีพ ชุด ย้ำดูแลสิทธิ สวัสดิการเต็มกำลัง co th",
+      "text_clean": "ผอ อผศ ลงพื้นที่ปทุมธานี เยี่ยมให้กำลังใจทหารผ่านศึกประสบภัยน้ำท่วม มอบถุงยังชีพ ชุด ย้ำดูแลสิทธิ สวัสดิการเต็มกำลัง co th ผอ อผศ ลงพื้นที่ปทุมธานี เยี่ยมให้กำลังใจทหารผ่านศึกประสบภัยน้ำท่วม มอบถุงยังชีพ ชุด ย้ำดูแลสิทธิ สวัสดิการเต็มกำลัง topnews co th",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11a3hRWjRJdlZWaHpab2JBcHFnbE5PUFVKaHl4NlJpLW5vRC1vTFBMOFdDbTdZenRJVG16aFNWQm9aQ1VpUkZJUlhmbzhjQzg?oc=5",
+      "published_at": "2026-12-24 23:07",
+      "age_hours": 21.1,
       "date": "2026-12-25"
     },
     {
@@ -159,117 +219,47 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QNzduNzdMZ3ZUTWhlNVJkS2hXRDBRZUw4M25FemxqcnlweXVaOElFbEEtS1JaUnVqRG9VekVDZmdoSkxEcFhjT0RRV0lsX1Y3ZEpEOG9iUTU?oc=5",
       "published_at": "2026-12-24 21:31",
-      "age_hours": 15.1,
+      "age_hours": 22.7,
       "date": "2026-12-25"
     },
     {
-      "title": "ส่องแผนนิวยอร์ก พลิกโฉมเซ็นทรัลพาร์ก เป็น “แก้มลิง” รับมือน้ำท่วม - TNN Thailand",
-      "title_clean": "ส่องแผนนิวยอร์ก พลิกโฉมเซ็นทรัลพาร์ก เป็น แก้มลิง รับมือน้ำท่วม TNN Thailand",
-      "text_clean": "ส่องแผนนิวยอร์ก พลิกโฉมเซ็นทรัลพาร์ก เป็น แก้มลิง รับมือน้ำท่วม TNN Thailand",
+      "title": "เมืองดานังอนุมัติแผนที่ควบคุมน้ำท่วมบริเวณปลายน้ำของอ่างเก็บน้ำ 7 แห่ง - Vietnam.vn",
+      "title_clean": "เมืองดานังอนุมัติแผนที่ควบคุมน้ำท่วมบริเวณปลายน้ำของอ่างเก็บน้ำ แห่ง vn",
+      "text_clean": "เมืองดานังอนุมัติแผนที่ควบคุมน้ำท่วมบริเวณปลายน้ำของอ่างเก็บน้ำ แห่ง vn เมืองดานังอนุมัติแผนที่ควบคุมน้ำท่วมบริเวณปลายน้ำของอ่างเก็บน้ำ แห่ง Vietnam vn",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85elhyck1wSjVtU2xmcUFjc2ZGWG1JdHhMQTJkS21rSmpSNGh6a3AwNnB1eDdGMGpTX2JORzE0RGZfM1BhejgtTzdPZ0kzdXRHUTk0?oc=5",
-      "published_at": "2026-12-24 12:30",
-      "age_hours": 24.1,
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ2x1My1RUWU5SUhiYmRsS1lYV28zcjkwX1c2Q251Xy1XSHo2SDhrYUFBZUtDdzJ1SG0wSGZvb1VWRllIZXlobkdQVUtqSE9IOGZQd0pwNFdNa0lodGNaSEg3MTRrUkVxY0dySkJUeFVSblN3c2J2TTdIdjRnQ0hiSVlwNEVBLUZyT2xWM1dudU5WUQ?oc=5",
+      "published_at": "2026-12-25 17:36",
+      "age_hours": 2.6,
       "date": "2026-12-25"
     },
     {
-      "title": "คริสต์มาสสหรัฐฯ สะดุด พายุฤดูหนาว หิมะ น้ำท่วมถล่ม กระทบการเดินทาง - อมรินทร์ทีวี ช่อง 34",
-      "title_clean": "คริสต์มาสสหรัฐฯ สะดุด พายุฤดูหนาว หิมะ น้ำท่วมถล่ม กระทบการเดินทาง อมรินทร์ทีวี ช่อง",
-      "text_clean": "คริสต์มาสสหรัฐฯ สะดุด พายุฤดูหนาว หิมะ น้ำท่วมถล่ม กระทบการเดินทาง อมรินทร์ทีวี ช่อง",
+      "title": "“ผอ.อผศ.” เยี่ยมให้กำลังใจทหารผ่านศึกประสบภัยน้ำท่วม ย้ำดูแลสิทธิ–สวัสดิการเต็มกำลัง - ข่าวสด",
+      "title_clean": "ผอ อผศ เยี่ยมให้กำลังใจทหารผ่านศึกประสบภัยน้ำท่วม ย้ำดูแลสิทธิ สวัสดิการเต็มกำลัง ข่าวสด",
+      "text_clean": "ผอ อผศ เยี่ยมให้กำลังใจทหารผ่านศึกประสบภัยน้ำท่วม ย้ำดูแลสิทธิ สวัสดิการเต็มกำลัง ข่าวสด",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9udlFTRWptOVljczFzLVMtVC1vc0xpcGZOMVVIcHZJWm9TMVF5RUlTMFNtSEtpaEx2SW1Kb3ZSN18yWWMwblBEWDhwR1ZLV1V0NnZGYlRrdURFZU0?oc=5",
-      "published_at": "2026-12-24 10:40",
-      "age_hours": 25.9,
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3ck5lWElZM1hLbGJSRW1IS05jc3ZjWmFRTU1hSGo0TjZHb3JjRVkxYXdIYTVXNzU2OG1SM2ZkNXdpcFFRMHBIaVJEM1czSWo0X0ZMazdxWjhZWk85TVZGRVlUMnN5Zw?oc=5",
+      "published_at": "2026-12-24 17:53",
+      "age_hours": 26.4,
       "date": "2026-12-25"
     },
     {
-      "title": "‘ปภ.-ออมสิน’ โอนเยียวยาน้ำท่วมแล้วกว่า 2 ล้านครัวเรือน! วันนี้โอนเพิ่ม 8 จังหวัด รวม 27 ล้าน - เดลินิวส์",
-      "title_clean": "ปภ ออมสิน โอนเยียวยาน้ำท่วมแล้วกว่า ล้านครัวเรือน วันนี้โอนเพิ่ม จังหวัด รวม ล้าน เดลินิวส์",
-      "text_clean": "ปภ ออมสิน โอนเยียวยาน้ำท่วมแล้วกว่า ล้านครัวเรือน วันนี้โอนเพิ่ม จังหวัด รวม ล้าน เดลินิวส์",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE91YlRrb0FVMk9Vbi1HY0EzeU1UQ20yaEJjZnlROHdKOG9VMGJoRHNuLWEwZnJMcEZucUhlQ0NIcmx4ejdBZEE1djAyWF9ZQ1VHQmN3?oc=5",
-      "published_at": "2026-12-24 13:32",
-      "age_hours": 23.1,
-      "date": "2026-12-25"
-    },
-    {
-      "title": "สหรัฐประกาศภาวะฉุกเฉินที่รัฐนิวเจอร์ซีรับพายุฤดูหนาว - www.topnews.co.th",
-      "title_clean": "สหรัฐประกาศภาวะฉุกเฉินที่รัฐนิวเจอร์ซีรับพายุฤดูหนาว topnews co th",
-      "text_clean": "สหรัฐประกาศภาวะฉุกเฉินที่รัฐนิวเจอร์ซีรับพายุฤดูหนาว topnews co th สหรัฐประกาศภาวะฉุกเฉินที่รัฐนิวเจอร์ซีรับพายุฤดูหนาว www topnews co th",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56dDhpamhNb1FOcVZvVlIzS056QVZuYTlFUnhpNTZlZkU5RGFJUE9KZFpWZ21YM3A4MDFUSnlaWmFwYXpnYnVGdS13QmcxV2M?oc=5",
-      "published_at": "2026-12-24 19:21",
-      "age_hours": 17.2,
-      "date": "2026-12-25"
-    },
-    {
-      "title": "พายุฤดูหนาวกระทบการเดินทางช่วงเทศกาลในสหรัฐ ฝั่งตะวันออกเตรียมรับมือน้ำท่วม - เดลินิวส์",
-      "title_clean": "พายุฤดูหนาวกระทบการเดินทางช่วงเทศกาลในสหรัฐ ฝั่งตะวันออกเตรียมรับมือน้ำท่วม เดลินิวส์",
-      "text_clean": "พายุฤดูหนาวกระทบการเดินทางช่วงเทศกาลในสหรัฐ ฝั่งตะวันออกเตรียมรับมือน้ำท่วม เดลินิวส์",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpR0JVTW51c0tjeGtFQVhITElKNDI2MUoyblhObUtOTDVSTS1DTE1NaFN2Zk1DbDlXdVI2RmVTQnJacWJXY052dWpyWG1XRDR6R0lv?oc=5",
-      "published_at": "2026-12-24 12:57",
-      "age_hours": 23.6,
-      "date": "2026-12-25"
-    },
-    {
-      "title": "กรมชลฯ เร่งพัฒนาแก้มลิงแก่งน้ำต้อน ขอนแก่น เพิ่มความจุน้ำ 4.7 เท่า รับมือน้ำท่วม–ภัยแล้ง - สยามรัฐ",
-      "title_clean": "กรมชลฯ เร่งพัฒนาแก้มลิงแก่งน้ำต้อน ขอนแก่น เพิ่มความจุน้ำ เท่า รับมือน้ำท่วม ภัยแล้ง สยามรัฐ",
-      "text_clean": "กรมชลฯ เร่งพัฒนาแก้มลิงแก่งน้ำต้อน ขอนแก่น เพิ่มความจุน้ำ เท่า รับมือน้ำท่วม ภัยแล้ง สยามรัฐ",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE80LXg5SUVWMlhIWkktSlVEVlJmQ3pjQWdNQ1kxNmRha2xUMzhtRDh6SkNsZVdmUC1CTE4zRzVEellDRDBsazlidm1WS00tOWFSNm9N?oc=5",
-      "published_at": "2026-12-24 15:57",
-      "age_hours": 20.6,
-      "date": "2026-12-25"
-    },
-    {
-      "title": "มหากาพย์ผันน้ำเมืองน่าน 14 ปีไม่จบ! สว.จี้ตรวจสอบปมสัญญาจ้างก่อนขออนุญาตพื้นที่ สร้างเสร็จแต่ประตูน้ำใช้ไม่ได้ ชาวบ้านยังเผชิญน้ำท่วมซ้ำซาก รอของบอีก 149 ล้าน - ทอล์คนิวส์ ออนไลน์",
-      "title_clean": "มหากาพย์ผันน้ำเมืองน่าน ปีไม่จบ สว จี้ตรวจสอบปมสัญญาจ้างก่อนขออนุญาตพื้นที่ สร้างเสร็จแต่ประตูน้ำใช้ไม่ได้ ชาวบ้านยังเผชิญน้ำท่วมซ้ำซาก รอของบอีก ล้าน ทอล์คนิวส์ ออนไลน์",
-      "text_clean": "มหากาพย์ผันน้ำเมืองน่าน ปีไม่จบ สว จี้ตรวจสอบปมสัญญาจ้างก่อนขออนุญาตพื้นที่ สร้างเสร็จแต่ประตูน้ำใช้ไม่ได้ ชาวบ้านยังเผชิญน้ำท่วมซ้ำซาก รอของบอีก ล้าน ทอล์คนิวส์ ออนไลน์",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80czBvM0tTeC1wRmQxOVgybEw1WDVNdFVGc0ZJVU00ejdsMlkxVmVFcXZQVDhxVVMwTUdSdUVXRHNpZDBFYnMzaVRpNXNHSU5mWlJ5Zw?oc=5",
-      "published_at": "2026-12-25 01:25",
-      "age_hours": 11.2,
-      "date": "2026-12-25"
-    },
-    {
-      "title": "น้ำท่วมคร่าชีวิตผู้คน 115 รายในสาธารณรัฐประชาธิปไตยคองโก - Vietnam.vn",
-      "title_clean": "น้ำท่วมคร่าชีวิตผู้คน รายในสาธารณรัฐประชาธิปไตยคองโก vn",
-      "text_clean": "น้ำท่วมคร่าชีวิตผู้คน รายในสาธารณรัฐประชาธิปไตยคองโก vn น้ำท่วมคร่าชีวิตผู้คน รายในสาธารณรัฐประชาธิปไตยคองโก Vietnam vn",
+      "title": "ครม. เคาะสินเชื่อ 6,000 ล้าน อุ้ม SMEs 5 จังหวัดใต้ ชูดอกเบี้ยต่ำสุด 0% ฟื้นฟูสงขลาหลังน้ำท่วม | The Better - LINE TODAY",
+      "title_clean": "ครม เคาะสินเชื่อ ล้าน อุ้ม SMEs จังหวัดใต้ ชูดอกเบี้ยต่ำสุด ฟื้นฟูสงขลาหลังน้ำท่วม The Better",
+      "text_clean": "ครม เคาะสินเชื่อ ล้าน อุ้ม SMEs จังหวัดใต้ ชูดอกเบี้ยต่ำสุด ฟื้นฟูสงขลาหลังน้ำท่วม The Better",
       "source": "\"หลังน้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMHBISDFTc1dCak5YSkhUYjJkcG94SW1GY21vTjVIRzNHeE9NUFJDTFh5emxraHU4NDFLS0dIb19rNlctM0ZKLWVldDVjN0JMS1RPMktJWDVVSGxUNFowWWw5SHA0NFQwZ3dTTktYbUJ6czFVaDl4RlAxbVM3a3JmS0ZoUE1BTDc2UDU5Mg?oc=5",
-      "published_at": "2026-12-25 09:12",
-      "age_hours": 3.4,
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83dTdaRy1XRFEyQ2dtUERMLWpWVnEzVVpaeWtXUGNaVUREb2pBVGE0Qy1LU2ZpZVg4cGRZVlFGN0czSW9SNGF2cHNZNU4tenhqT0FtNHBB?oc=5",
+      "published_at": "2026-12-25 14:30",
+      "age_hours": 5.7,
       "date": "2026-12-25"
     },
     {
-      "title": "บอร์ด กยท. เคาะ 2 นวัตกรรมยางพารา รับมืออุทกภัย–ฟื้นฟูชายฝั่ง - Matichon Online",
-      "title_clean": "บอร์ด กยท เคาะ นวัตกรรมยางพารา รับมืออุทกภัย ฟื้นฟูชายฝั่ง Matichon Online",
-      "text_clean": "บอร์ด กยท เคาะ นวัตกรรมยางพารา รับมืออุทกภัย ฟื้นฟูชายฝั่ง Matichon Online",
-      "source": "\"อุทกภัย\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FSGljYmZucTVYTVVTQ25PZURzaUF2THpJMW43bjg3Wnp3NmVPT3ZneEdhS1BPb2xWUE95S3EzeGhBdTY0X2V1Z1ZSSFRsQmFrSWhzRmNVdlJCdk0?oc=5",
-      "published_at": "2026-12-24 14:14",
-      "age_hours": 22.4,
-      "date": "2026-12-25"
-    },
-    {
-      "title": "PRIN ถอดบทเรียนน้ำท่วม เปิดแนวคิดเผื่อความเสี่ยง-เพิ่มความปลอดภัย - Hoonsmart",
-      "title_clean": "PRIN ถอดบทเรียนน้ำท่วม เปิดแนวคิดเผื่อความเสี่ยง เพิ่มความปลอดภัย Hoonsmart",
-      "text_clean": "PRIN ถอดบทเรียนน้ำท่วม เปิดแนวคิดเผื่อความเสี่ยง เพิ่มความปลอดภัย Hoonsmart",
-      "source": "\"อุทกภัย\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qNDNpWk1WME1jaEVqUWZkdlcwNFBUdmw0S0ZZU2NDU0U4SzJEcmRVMVB4RE5PVE15ZmQ1dkg2Z1ZTLXdKZ1ZGSlBNQW92QQ?oc=5",
-      "published_at": "2026-12-25 12:14",
-      "age_hours": 0.4,
-      "date": "2026-12-25"
-    },
-    {
-      "title": "How El Niño and La Niña affect floods and drought in Thailand - Nation Thailand",
-      "title_clean": "How El Ni o and La Ni a affect floods and drought in Thailand Nation Thailand",
-      "text_clean": "How El Ni o and La Ni a affect floods and drought in Thailand Nation Thailand",
+      "title": "From wildfires to flash floods: disasters that shaped 2026 | The Disclosed Ep. 36 - Nation Thailand",
+      "title_clean": "From wildfires to flash floods disasters that shaped The Disclosed Ep Nation Thailand",
+      "text_clean": "From wildfires to flash floods disasters that shaped The Disclosed Ep Nation Thailand",
       "source": "\"flood Thailand\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IemN5bGl4MWFpcmR3bXNoaHF6TVVZYnBqbWFlaWlDY21SWnhac05FV29BeGV3UVNtUmhfclBDNTlNWE1IQ2QxOHgzY2RtR0lRbFRWRHBRbE5YeC0xbE1CbkJB?oc=5",
-      "published_at": "2026-12-24 13:12",
-      "age_hours": 23.4,
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ULTRQZW5kOExDQldLWVNRRnFkVkRSS0czaHQzZ29WMFkwaXhwUEFEMDVrb0ItN2paUFc0dVBjandXeDVQOHZjWGZJZGgyWDdfMnJicGJBd29Ob3pVUWI3ZXp0WG9KU29m?oc=5",
+      "published_at": "2026-12-24 14:38",
+      "age_hours": 29.6,
       "date": "2026-12-25"
     }
   ]
