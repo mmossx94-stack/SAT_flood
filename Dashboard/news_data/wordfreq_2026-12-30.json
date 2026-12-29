@@ -1,0 +1,305 @@
+{
+  "date": "2026-12-30",
+  "article_count": 26,
+  "updated_at": "2026-12-29 17:45:42",
+  "method": "tfidf",
+  "note": "คำในข้อมูลนี้ผ่านการคัดกรองด้วย TF-IDF และเพิ่มน้ำหนักคำกลุ่มเฝ้าระวังน้ำท่วม",
+  "word_categories": {
+    "เจ้าพระยา": "monitoring",
+    "หลังน้ำท่วม": "post_flood",
+    "ครม": "general",
+    "ลุ้นลิ้นจี่แม่กลองปี": "general",
+    "ดินถล่ม": "general",
+    "อภัยภูเบศร": "general",
+    "ป้องกันน้ำท่วม": "general",
+    "แก้น้ำท่วม": "general",
+    "นำร่องเชียงใหม่": "general",
+    "เชียงราย": "location"
+  },
+  "word_freq": {
+    "th": {
+      "เจ้าพระยา": 2,
+      "หลังน้ำท่วม": 3,
+      "ครม": 6,
+      "ลุ้นลิ้นจี่แม่กลองปี": 3,
+      "ดินถล่ม": 4,
+      "อภัยภูเบศร": 2,
+      "ป้องกันน้ำท่วม": 4,
+      "แก้น้ำท่วม": 2,
+      "นำร่องเชียงใหม่": 3,
+      "เชียงราย": 3
+    },
+    "en": {
+      "topnews": 3,
+      "iqair": 2
+    },
+    "combined": {
+      "เจ้าพระยา": 33,
+      "หลังน้ำท่วม": 50,
+      "ครม": 100,
+      "ลุ้นลิ้นจี่แม่กลองปี": 50,
+      "ดินถล่ม": 67,
+      "อภัยภูเบศร": 33,
+      "ป้องกันน้ำท่วม": 67,
+      "แก้น้ำท่วม": 33,
+      "นำร่องเชียงใหม่": 50,
+      "เชียงราย": 50,
+      "topnews": 60,
+      "iqair": 40
+    }
+  },
+  "tfidf_scores": {
+    "th": {
+      "เจ้าพระยา": 3.1972,
+      "หลังน้ำท่วม": 1.827,
+      "ครม": 1.6417,
+      "ลุ้นลิ้นจี่แม่กลองปี": 1.5225,
+      "ดินถล่ม": 1.2931,
+      "อภัยภูเบศร": 1.2789,
+      "ป้องกันน้ำท่วม": 1.0657,
+      "แก้น้ำท่วม": 0.8881,
+      "นำร่องเชียงใหม่": 0.8881,
+      "เชียงราย": 0.8881
+    },
+    "en": {
+      "topnews": 6.3944,
+      "iqair": 3.8367
+    }
+  },
+  "articles_preview": [
+    {
+      "title": "PRIN ถอดบทเรียนน้ำท่วม เปิด 3 แนวทางออกแบบบ้านคิดเผื่อความเสี่ยง - เดลินิวส์",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kWXlvN2RRdEVTdGVOTk1Vc3gwNUd4bjFFWXU3Nkhhek9RSXdDd1Ytb2xBVGRObmlnNzIxQURIeHByZGNBSkZyMzZhMkgtRzF5M3dN?oc=5",
+      "published_at": "2026-12-29 11:40",
+      "age_hours": 13.1,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "หลังน้ำลด: วางยุทธศาสตร์ “จากลุ่มน้ำถึงอ่าว” เพื่อรับมือความเสี่ยงน้ำท่วมของกรุงเทพฯ - ข่าวสด",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9JRDloS1BuQWZuUzUwRms5QnI2bjVCRU5mYXkxTTYweHc1VnVhbUZKN0NNZEMtak5MaVQ0VDVlU0pSdC1sanlpZU45OGhmWVFIY1k5UnNfdmVwRlg3dy10QTQ1a3NRSnAyYkd1TUlsTGFOMXpiMHhmTjln?oc=5",
+      "published_at": "2026-12-29 17:36",
+      "age_hours": 7.1,
+      "urgency": "warning",
+      "province": "กรุงเทพฯ"
+    },
+    {
+      "title": "ไอแบงก์ปล่อยสินเชื่อวงเงินรวม 3 หมื่นล้าน ช่วยผู้ประกอบการประสบภัยน้ำท่วมปี 69 ยื่นขอได้ถึง 30 มิ.ย. 70 - LINE TODAY",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mTGFaazNUVktINk5mU01aaXlHMUd4LXRaZDcxYkNaOURQRmhwdmdGV1NlRGhaTl81TVFMSUlpS0VIQXpweU9DY0l3bGg1ZjZVODdicjFn?oc=5",
+      "published_at": "2026-12-29 17:23",
+      "age_hours": 7.4,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "“ดร.สนธิ” ชี้โจทย์สิ่งแวดล้อมปี 2570 ไทยเผชิญภัยแล้ง–น้ำท่วม–PM2.5 จี้รัฐเร่งปรับกฎหมาย รับมือมลพิษและเสียงประชาชน - ผู้จัดการออนไลน์",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wVi1ueVc2WnZZeGI1eVBnTk13OWk4SUtCRmZzOXBXWk91ZW1ZNEFRLUpwWXdTOFJ4RGV1WEh6WWFDYkJWeTY0dGY3TzB0ckpEcGlkUXRpUUVDV1pK?oc=5",
+      "published_at": "2026-12-29 08:59",
+      "age_hours": 15.8,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "รพ.เจ้าพระยาอภัยภูเบศร เปิดตึกประวัติศาสตร์หลังบูรณะจากอุทกภัย ชวนเรียนแพทย์แผนไทย 4 สาขา - เดลินิวส์",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wZHEzQWl1QWlWeUhUWGZIQjBSNzRhQURvY1J4UXYzem5rUmFIZXc0S1dnb25leTRMXy1Vc2wtOTZaU3dqanNzc09PMWY1Wnpld3VV?oc=5",
+      "published_at": "2026-12-29 14:41",
+      "age_hours": 10.1,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "ครม. ไฟเขียวแผนฟื้นฟูป่าต้นน้ำ แก้น้ำท่วม-ดินถล่ม 17 จ.ภาคเหนือ วงเงิน 6,528.30 ลบ. นำร่องเชียงใหม่-เชียงราย - สำนักข่าวอินโฟเควสท์",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0ybHBQNDY2emFUMjVpbHFob1pGaHpjc0FMVU55NUVESkFFaDE3MG5RZTdwTnJaelE3NVM5N3R6QldMNzR6dXRjRHc3OGFoeFNL?oc=5",
+      "published_at": "2026-12-29 15:30",
+      "age_hours": 9.3,
+      "urgency": "critical",
+      "province": "เชียงใหม่"
+    },
+    {
+      "title": "ครม. ไฟเขียว 6,528 ล้านบาท ป้องกันน้ำท่วม-ดินถล่ม 17 จังหวัดภาคเหนือ - Thaipost.net",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53NFA3dHExaW1uazh4Qndtb29PZ052UFY2V3pNLXlXRTdrckVrQWZ2TWtPRV94d2E0c3NFdzduNE9FTzJfbXBSSFdFUjJycmMyNFJRRlo5M2dvZw?oc=5",
+      "published_at": "2026-12-29 16:17",
+      "age_hours": 8.5,
+      "urgency": "critical",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "สมุทรสงคราม ลุ้นลิ้นจี่แม่กลองปี 70 หลังน้ำท่วมยาวนาน รออากาศหนาวเย็นกระตุ้นออกดอก ชี้พื้นที่ปลูกกว่า 5 พันไร่ยังมีความหวัง - topnews.co.th",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NZDlNSUg2QXhkaDNEQjRZakNHbF9tYUZNamhveTFvanktU1BNb3EtMEtkS3lOekROYnlkU090ZWVVYlplMkd4UGNDSDQtaEk?oc=5",
+      "published_at": "2026-12-29 22:31",
+      "age_hours": 2.2,
+      "urgency": "warning",
+      "province": "สมุทรสงคราม"
+    },
+    {
+      "title": "ครม.เคาะงบ 6.5 พันล้าน ดันแผนฟื้นฟูป่า แก้น้ำท่วม–ดินถล่ม - thansettakij",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TV0tBQy1zZF9KX05UWl9XZ2FOMDh2NVNNWl9kZEhDRl9lU1k2dWR1MEhhYXNLRmMwekNvN1RHRWltRk5OaXdYd0g1TGFxYlhTY19nekZB?oc=5",
+      "published_at": "2026-12-29 15:55",
+      "age_hours": 8.8,
+      "urgency": "critical",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "น้ำท่วมซัดเอกวาดอร์ เรือล่มดับ 6 ราย | Workpoint News Daily | 28 ธ.ค.69 - Workpoint TV",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBPQUZwR1c0SGJZam4zQU5vWnhrSlBvLTFMNnNZQmJlb0djMzA2Nl9MYWJVWmlzRWUybzQ1cnk3eUVfTGdLdVE3ZlBCMS1XV0t1Yk5PYUlSZw?oc=5",
+      "published_at": "2026-12-28 19:50",
+      "age_hours": 28.9,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "‘แด๊กซ์’ เคยโอน 1.5 แสนช่วยน้ำท่วม ลั่น อย่าบอกนะว่าถือหุ้นตู้คีบตุ๊กตา | The Bangkok Insight - LINE TODAY",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nRFNRdHJ1cV95UHc1QlhESTBvZE96dzFlWDEzSnZCZTBrTmxWUmtGRlJVOWhpcldNeW1JYVlNbkE5RDBZc3BUSkFKdS1ja1hDQVJFX01B?oc=5",
+      "published_at": "2026-12-29 09:58",
+      "age_hours": 14.8,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "ลุ้นลิ้นจี่แม่กลองปี 70! เกษตรกรรอดูอากาศหนาว หลังสวนผลไม้ผ่านวิกฤตน้ำท่วม - ผู้จัดการออนไลน์",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pYUpRZ3piOHlKSzdQR1dQUmIzVjF0ellXMzVSdy1ES1o5VFlxRE1qbzczcnowaTh3VzRza25GOFBERlpCXzRpc3dYT0Rmc0VMNEpuazlZMUl6ejZm?oc=5",
+      "published_at": "2026-12-29 15:58",
+      "age_hours": 8.8,
+      "urgency": "critical",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "พายุข้ามปีจ่อถล่มสหรัฐฯ จับตา “แคลิฟอร์เนีย” เตรียมรับมือพายุ 3 ระลอก หิมะท่วมสูง 4 เมตร! - TNN Thailand",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqOE5lREJKMW84ZDdqa0FYejU3YW9COElXWmc5dnVxeE1iSzFSa1ltYWxrbDJjMHAxazFxU2dfYVBETTgydGJJNDEyY0ZSdUFrSXRR?oc=5",
+      "published_at": "2026-12-29 12:30",
+      "age_hours": 12.3,
+      "urgency": "critical",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "เปรูอ่วม! ฝนหนักทำทางหลวงพัง น้ำทะลักท่วมบ้านเรือนกว่า 30 หลัง | Workpoint News Daily | 28 ธ.ค. 69 - Workpoint TV",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAwb3pIUVNNeDlWRU5WUGdGZWM0bHduTUFOd3RGbENvZERiS2lKZUtfdXpNTkdQWk9qU3BrRWlJamNKQUJkaGoxMElxSGdCMjZuSE9fOFBodw?oc=5",
+      "published_at": "2026-12-28 19:46",
+      "age_hours": 29.0,
+      "urgency": "critical",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "ตึกเจ้าพระยาอภัยภูเบศร กลับมาเปิดบ้านต้อนรับปีใหม่ 2570 หลังบูรณะจากอุทกภัย - THE BETTER",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTRFlXTlllZWR2eDJ0MTRkclBPWVZBbjJvMW9iWHE0UDRsbE82eUJpRG5aZUV5dWFsbDI4T2R6b2tJRnprbnFNZUs3LW0yZ1VmWXFNQTV3?oc=5",
+      "published_at": "2026-12-29 14:02",
+      "age_hours": 10.7,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "เสริมมงคลปีใหม่ 2570 ไหว้ 5 โบราณวัตถุศักดิ์สิทธิ์ พช.ปราจีนฯ ต้อนรับการกลับมาอีกครั้งหลังน้ำท่วมใหญ่ - ผู้จัดการออนไลน์",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYb3EyZ2dYdGtXWm16NUhFaENONlYyczZsWUhmelpscGpfdDlBbWNXaFF5MGU0eDItLVJnV3BPV09vRnBpMk1LWWl6Yy1KZmNiREFDTTlHOURYd1lUbkE?oc=5",
+      "published_at": "2026-12-29 21:13",
+      "age_hours": 3.5,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "การแจ้งเตือนคุณภาพอากาศภายในอาคาร: น้ำท่วมปารากวัย - IQAir",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOck0wdzhXNW52YkQzMktseHFjVzdxaUZqV1I4WUVyOW5Zck9OTUpObkMtQ2hENmxVb0lDU2tGdEZQUlc0TXd3TVk2cWUtSjQ4cUI2YlNzOGxGSTNPblJhWGRUamItTjNQTkRyUFJ1M2t5ckh4REtfTXNfSHRVX19oQURn?oc=5",
+      "published_at": "2026-12-29 00:01",
+      "age_hours": 24.7,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "ชลประทานน่านผนึก รพ.น่าน-มทบ.38 ออกแบบระบบป้องกันน้ำท่วมสถานพยาบาลยั่งยืน - www.topnews.co.th",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WNzl5LVFKTEV3dmZtei1jeFdCak5DX21rZl9kb2dHSG1XTmN3T0VkQ0pnOHhFVUdtaG5rcWdzdHVjLXBvcDFGQzZwZGg0UG8?oc=5",
+      "published_at": "2026-12-28 21:32",
+      "age_hours": 27.2,
+      "urgency": "warning",
+      "province": "น่าน"
+    },
+    {
+      "title": "ภัยพิบัติถาโถม ชุมชนชายฝั่ง เสี่ยงสูญเสียบ้านและอนาคต - TNN Thailand",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lSzliRzBSRlZaZy0zYzlaLXZDNGlFX2VnWS1LLXBOY0IwZWNJVU5ZY0hURWZHeDUwMzhVWlBDQ0xkRFFBdlVIZDhBOWFlWFNXYWpV?oc=5",
+      "published_at": "2026-12-29 10:30",
+      "age_hours": 14.3,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "กรมอาเซียน มอบห้องสมุดอาเซียนแห่งที่ 34 ที่พัทลุง ฟื้นฟูหลังน้ำท่วม ยกระดับการเรียนรู้เยาวชน - 77 ข่าวเด็ด",
+      "source": "\"หลังน้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiZ2w4d0Z6UVBsOG9GQXdWVWZYcWgwcEtDLTRxaTB3MC1IYXM3azRCcFlxQU1aVWVpYzBYWkV2bnRSNWNFSkZyOEFGNnF3a0xTbzREMjZYNFN1VUZqaFRGUWVoZ3I?oc=5",
+      "published_at": "2026-12-28 21:02",
+      "age_hours": 27.7,
+      "urgency": "recovery",
+      "province": "พัทลุง"
+    },
+    {
+      "title": "ข่าวดีส่งท้ายปี! ผู้ว่าฯ นราธิวาส เผยอุทกภัยและวาตภัยทั้ง 5 อำเภอที่เกิดขึ้นในห้วงนี้คลี่คลายแล้ว เดินหน้าเร่งฟื้นฟูและช่วยเหลือประชาชน - กรมประชาสัมพันธ์",
+      "source": "\"อุทกภัย\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yWFRPZmM5RGF1Q0VlOEg2ZDhoeTZTdWtSSEhKVkhvcm1HaDFyRHJzVW96Y01URW1KcFhBVUxfNHBzOERqSzhHbHJRakpIQmVUNUVEYmdlcEVqVDBGSVFjRlNwYTE5NXlBM2JnUkYxMDc1clNuVkE?oc=5",
+      "published_at": "2026-12-29 13:48",
+      "age_hours": 10.9,
+      "urgency": "recovery",
+      "province": "นราธิวาส"
+    },
+    {
+      "title": "\"ไอแบงก์\" สนับสนุนสินเชื่ออัตรากำไรต่ำ ช่วย SME หลังอุทกภัย ปี 2569 - สำนักข่าวบางกอกทูเดย์",
+      "source": "\"อุทกภัย\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNY1JXZnhCdHJFR1dXbUtKQnI5TWptQWVKak0xamowMGZwNERwRzZSLS1vRkkzak92Tkx1ZnR4QjA5SmhqQjhuX1IxdGVEWGs3WlotdUhJNjFzamdNRC1pLUR2bnJ3T3FhVnZNUjhEMkN6ZHlvZl9vMEM2SEZkVE40X1NqU3JKcl9kNXF5YzRBMUp6M1dzZDlvVjBOMHk3LUpVQXluS2FhTE5BcnY2UlBaMHJNbXJiLW1TaWxGYlAyRGlBQlJVRFJlWkI3QjBVRHNQZzdlX1BWYVJTRWJEOHp4RE5XUm96ODdVQ1BCYkpYS3hzTGpEbUljeFdMcEU1SlEwajFyeEY1Ym1rb0c1SmlGYVhubm9Nc1VsVnNha09xOFNXQUllUTlQbVdKOFUwUWJhMWNzM25aa2ctNWJYSEE?oc=5",
+      "published_at": "2026-12-29 18:31",
+      "age_hours": 6.2,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "เพชรบุรียกระดับรับมืออุทกภัย เปิดปัจฉิมนิเทศโครงการฯ พัฒนาระบบสารสนเทศเชิงพื้นที่คาดการณ์และบริหารจัดการน้ำท่วมลุ่มน้ำเพชรบุรี (ตอนล่าง) - NBT CONNEXT",
+      "source": "\"อุทกภัย\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3cE8wSGowWVhVYzc1THY0a3RfOURIS3FPb00wSHRIRk5SUnZ6SnZjc01VTUxMVVNqRHBTN2NBMU1YYnRsWko0dmlBcVRYeGppZDhHZHNKRm5PUFc4eXFSeDd0OHctNHZOZzJZNA?oc=5",
+      "published_at": "2026-12-29 08:26",
+      "age_hours": 16.3,
+      "urgency": "warning",
+      "province": "เพชรบุรี"
+    },
+    {
+      "title": "ครม. เห็นชอบแผนฟื้นฟูป่าต้นน้ำ ป้องกันน้ำท่วม–ดินถล่มอย่างยั่งยืน นำร่องเชียงใหม่–เชียงราย - thairath.co.th",
+      "source": "\"อุทกภัย\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPUVl1SVhRb2dsRXpVcUZsNm5mU2lIN1BmUjF4dTJxVHl1YjRiR1R3NHotallyWE4zRUp6YzJlWFJRenVtaU1JcEJ0bUlpaExROHFWUU90MTg0MzA?oc=5",
+      "published_at": "2026-12-29 15:47",
+      "age_hours": 9.0,
+      "urgency": "critical",
+      "province": "เชียงใหม่"
+    },
+    {
+      "title": "Frost grips northern villages as rising seas flood the South - Bangkok Post",
+      "source": "\"flood Thailand\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1RCY2hvYWZNWnhUUm1zVjJvS2tjTzdVYkhrRTl6bGFCLVVBT3B4OVRxdlZNWUZRcjNkUk5IYXZUaWNPYzIxbHZXRWV5ZFFEbEZzU2xEcU5JaTJ4Uzh4U2p3cnpYNzJaSDFjZHpDWHRiZ1JGY1o5LWR5M1U5elN5MG1tRHFUTFdLUzRzTnYwd0UyRG00YVl4em5aY0FsYWY4Q2ZXVG9iaXQ4b2tSSDRMLTNLdw?oc=5",
+      "published_at": "2026-12-29 04:56",
+      "age_hours": 19.8,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "Indoor Air Quality Alert: Paraguay Flooding - IQAir",
+      "source": "\"flood Thailand\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNamh2NUJuaFI2T21PQlZVcDJ1Nkt3WUthS0hwZHVkaW5HTEVMMkl1RjBHanVMZnJmNnVUVHRIclFiZXJmb0FCSHRMQUFUXzlaMmxzb1IxeXBtemU0OFZTc3RITDhud205a3kzdjladHNtbTRNUl9ZazhINVBIYmctOGdTaUVpZw?oc=5",
+      "published_at": "2026-12-29 00:01",
+      "age_hours": 24.7,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    }
+  ]
+}
