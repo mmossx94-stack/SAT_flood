@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "count": 21,
+  "count": 24,
   "articles": [
     {
       "title": "ครม. เห็นชอบแผนฟื้นฟูป่าต้นน้ำ ป้องกันน้ำท่วม–ดินถล่มอย่างยั่งยืน นำร่องเชียงใหม่–เชียงราย - thairath.co.th",
@@ -9,7 +9,17 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPUVl1SVhRb2dsRXpVcUZsNm5mU2lIN1BmUjF4dTJxVHl1YjRiR1R3NHotallyWE4zRUp6YzJlWFJRenVtaU1JcEJ0bUlpaExROHFWUU90MTg0MzA?oc=5",
       "published_at": "2026-12-29 15:47",
-      "age_hours": 14.4,
+      "age_hours": 20.6,
+      "date": "2026-12-30"
+    },
+    {
+      "title": "ที่สุดแห่งปี 2569 ถอดบทเรียนวิกฤตน้ำท่วมกรุงเทพฯ รับมือเรนบอมบ์ - TNN Thailand",
+      "title_clean": "ที่สุดแห่งปี ถอดบทเรียนวิกฤตน้ำท่วมกรุงเทพฯ รับมือเรนบอมบ์ TNN Thailand",
+      "text_clean": "ที่สุดแห่งปี ถอดบทเรียนวิกฤตน้ำท่วมกรุงเทพฯ รับมือเรนบอมบ์ TNN Thailand",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zdkE0bm40QVBEYjVfUUk4eXgxbXlubHNUdjhLVFFMdUw5cDI2NHhLemZIR19RdkxuWklLaVBkTmRPem1rd09xTW9XSm95UlJwWHo4Tzg4c1FRMVgx?oc=5",
+      "published_at": "2026-12-30 08:19",
+      "age_hours": 4.1,
       "date": "2026-12-30"
     },
     {
@@ -19,17 +29,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kWXlvN2RRdEVTdGVOTk1Vc3gwNUd4bjFFWXU3Nkhhek9RSXdDd1Ytb2xBVGRObmlnNzIxQURIeHByZGNBSkZyMzZhMkgtRzF5M3dN?oc=5",
       "published_at": "2026-12-29 11:40",
-      "age_hours": 18.5,
-      "date": "2026-12-30"
-    },
-    {
-      "title": "หลังน้ำลด: วางยุทธศาสตร์ “จากลุ่มน้ำถึงอ่าว” เพื่อรับมือความเสี่ยงน้ำท่วมของกรุงเทพฯ - ข่าวสด",
-      "title_clean": "หลังน้ำลด วางยุทธศาสตร์ จากลุ่มน้ำถึงอ่าว เพื่อรับมือความเสี่ยงน้ำท่วมของกรุงเทพฯ ข่าวสด",
-      "text_clean": "หลังน้ำลด วางยุทธศาสตร์ จากลุ่มน้ำถึงอ่าว เพื่อรับมือความเสี่ยงน้ำท่วมของกรุงเทพฯ ข่าวสด",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9JRDloS1BuQWZuUzUwRms5QnI2bjVCRU5mYXkxTTYweHc1VnVhbUZKN0NNZEMtak5MaVQ0VDVlU0pSdC1sanlpZU45OGhmWVFIY1k5UnNfdmVwRlg3dy10QTQ1a3NRSnAyYkd1TUlsTGFOMXpiMHhmTjln?oc=5",
-      "published_at": "2026-12-29 17:36",
-      "age_hours": 12.6,
+      "age_hours": 24.7,
       "date": "2026-12-30"
     },
     {
@@ -39,7 +39,17 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mTGFaazNUVktINk5mU01aaXlHMUd4LXRaZDcxYkNaOURQRmhwdmdGV1NlRGhaTl81TVFMSUlpS0VIQXpweU9DY0l3bGg1ZjZVODdicjFn?oc=5",
       "published_at": "2026-12-29 17:23",
-      "age_hours": 12.8,
+      "age_hours": 19.0,
+      "date": "2026-12-30"
+    },
+    {
+      "title": "หลังน้ำลด: วางยุทธศาสตร์ “จากลุ่มน้ำถึงอ่าว” เพื่อรับมือความเสี่ยงน้ำท่วมของกรุงเทพฯ - ข่าวสด",
+      "title_clean": "หลังน้ำลด วางยุทธศาสตร์ จากลุ่มน้ำถึงอ่าว เพื่อรับมือความเสี่ยงน้ำท่วมของกรุงเทพฯ ข่าวสด",
+      "text_clean": "หลังน้ำลด วางยุทธศาสตร์ จากลุ่มน้ำถึงอ่าว เพื่อรับมือความเสี่ยงน้ำท่วมของกรุงเทพฯ ข่าวสด",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9JRDloS1BuQWZuUzUwRms5QnI2bjVCRU5mYXkxTTYweHc1VnVhbUZKN0NNZEMtak5MaVQ0VDVlU0pSdC1sanlpZU45OGhmWVFIY1k5UnNfdmVwRlg3dy10QTQ1a3NRSnAyYkd1TUlsTGFOMXpiMHhmTjln?oc=5",
+      "published_at": "2026-12-29 17:36",
+      "age_hours": 18.8,
       "date": "2026-12-30"
     },
     {
@@ -49,7 +59,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wVi1ueVc2WnZZeGI1eVBnTk13OWk4SUtCRmZzOXBXWk91ZW1ZNEFRLUpwWXdTOFJ4RGV1WEh6WWFDYkJWeTY0dGY3TzB0ckpEcGlkUXRpUUVDV1pK?oc=5",
       "published_at": "2026-12-29 08:59",
-      "age_hours": 21.2,
+      "age_hours": 27.4,
       "date": "2026-12-30"
     },
     {
@@ -59,17 +69,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wZHEzQWl1QWlWeUhUWGZIQjBSNzRhQURvY1J4UXYzem5rUmFIZXc0S1dnb25leTRMXy1Vc2wtOTZaU3dqanNzc09PMWY1Wnpld3VV?oc=5",
       "published_at": "2026-12-29 14:41",
-      "age_hours": 15.5,
-      "date": "2026-12-30"
-    },
-    {
-      "title": "ครม. ไฟเขียวแผนฟื้นฟูป่าต้นน้ำ แก้น้ำท่วม-ดินถล่ม 17 จ.ภาคเหนือ วงเงิน 6,528.30 ลบ. นำร่องเชียงใหม่-เชียงราย - สำนักข่าวอินโฟเควสท์",
-      "title_clean": "ครม ไฟเขียวแผนฟื้นฟูป่าต้นน้ำ แก้น้ำท่วม ดินถล่ม จ ภาคเหนือ วงเงิน ลบ นำร่องเชียงใหม่ เชียงราย สำนักข่าวอินโฟเควสท์",
-      "text_clean": "ครม ไฟเขียวแผนฟื้นฟูป่าต้นน้ำ แก้น้ำท่วม ดินถล่ม จ ภาคเหนือ วงเงิน ลบ นำร่องเชียงใหม่ เชียงราย สำนักข่าวอินโฟเควสท์",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0ybHBQNDY2emFUMjVpbHFob1pGaHpjc0FMVU55NUVESkFFaDE3MG5RZTdwTnJaelE3NVM5N3R6QldMNzR6dXRjRHc3OGFoeFNL?oc=5",
-      "published_at": "2026-12-29 15:29",
-      "age_hours": 14.7,
+      "age_hours": 21.7,
       "date": "2026-12-30"
     },
     {
@@ -79,7 +79,37 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53NFA3dHExaW1uazh4Qndtb29PZ052UFY2V3pNLXlXRTdrckVrQWZ2TWtPRV94d2E0c3NFdzduNE9FTzJfbXBSSFdFUjJycmMyNFJRRlo5M2dvZw?oc=5",
       "published_at": "2026-12-29 16:17",
-      "age_hours": 13.9,
+      "age_hours": 20.1,
+      "date": "2026-12-30"
+    },
+    {
+      "title": "ครม. ไฟเขียวแผนฟื้นฟูป่าต้นน้ำ แก้น้ำท่วม-ดินถล่ม 17 จ.ภาคเหนือ วงเงิน 6,528.30 ลบ. นำร่องเชียงใหม่-เชียงราย - สำนักข่าวอินโฟเควสท์",
+      "title_clean": "ครม ไฟเขียวแผนฟื้นฟูป่าต้นน้ำ แก้น้ำท่วม ดินถล่ม จ ภาคเหนือ วงเงิน ลบ นำร่องเชียงใหม่ เชียงราย สำนักข่าวอินโฟเควสท์",
+      "text_clean": "ครม ไฟเขียวแผนฟื้นฟูป่าต้นน้ำ แก้น้ำท่วม ดินถล่ม จ ภาคเหนือ วงเงิน ลบ นำร่องเชียงใหม่ เชียงราย สำนักข่าวอินโฟเควสท์",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0ybHBQNDY2emFUMjVpbHFob1pGaHpjc0FMVU55NUVESkFFaDE3MG5RZTdwTnJaelE3NVM5N3R6QldMNzR6dXRjRHc3OGFoeFNL?oc=5",
+      "published_at": "2026-12-29 15:29",
+      "age_hours": 20.9,
+      "date": "2026-12-30"
+    },
+    {
+      "title": "RDD Car Center เผยผลโครงการ “ช่วยน้ำท่วม เคียงข้างทุกคน” ได้รับการตอบรับเป็นอย่างดี - banmuang.co.th",
+      "title_clean": "RDD Car Center เผยผลโครงการ ช่วยน้ำท่วม เคียงข้างทุกคน ได้รับการตอบรับเป็นอย่างดี co th",
+      "text_clean": "RDD Car Center เผยผลโครงการ ช่วยน้ำท่วม เคียงข้างทุกคน ได้รับการตอบรับเป็นอย่างดี co th RDD Car Center เผยผลโครงการ ช่วยน้ำท่วม เคียงข้างทุกคน ได้รับการตอบรับเป็นอย่างดี banmuang co th",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tbzA5RllOVzBMbTMydlByajVxcTFRblNuUzl4RFFmQW1JaF92MHVPMG5oSGtEX1BSRlM3TkdmbmRVMWhKWmR5dzctOU9lYTVRTm1yQ0htdHV4aF9BYi1tQWwtVnY?oc=5",
+      "published_at": "2026-12-30 08:57",
+      "age_hours": 3.4,
+      "date": "2026-12-30"
+    },
+    {
+      "title": "ถอดบทเรียนก่อนกรุงเทพฯ จมน้ำ! เปิดยุทธศาสตร์รับมือภัยพิบัติจากลุ่มน้ำถึงอ่าวไทย - posttoday",
+      "title_clean": "ถอดบทเรียนก่อนกรุงเทพฯ จมน้ำ เปิดยุทธศาสตร์รับมือภัยพิบัติจากลุ่มน้ำถึงอ่าวไทย posttoday",
+      "text_clean": "ถอดบทเรียนก่อนกรุงเทพฯ จมน้ำ เปิดยุทธศาสตร์รับมือภัยพิบัติจากลุ่มน้ำถึงอ่าวไทย posttoday",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiay13SHJCckczUnBIYjNHbkJnbV8wVzVtYUd4bFAyS0xyU1lYUFNNTWJuQUpOSTZEc3VMSVFtZlJINURjZlpVNFZBQXZqZkpjZXMwU3BR?oc=5",
+      "published_at": "2026-12-30 09:00",
+      "age_hours": 3.4,
       "date": "2026-12-30"
     },
     {
@@ -89,7 +119,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NZDlNSUg2QXhkaDNEQjRZakNHbF9tYUZNamhveTFvanktU1BNb3EtMEtkS3lOekROYnlkU090ZWVVYlplMkd4UGNDSDQtaEk?oc=5",
       "published_at": "2026-12-29 22:31",
-      "age_hours": 7.7,
+      "age_hours": 13.9,
       "date": "2026-12-30"
     },
     {
@@ -99,17 +129,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TV0tBQy1zZF9KX05UWl9XZ2FOMDh2NVNNWl9kZEhDRl9lU1k2dWR1MEhhYXNLRmMwekNvN1RHRWltRk5OaXdYd0g1TGFxYlhTY19nekZB?oc=5",
       "published_at": "2026-12-29 15:55",
-      "age_hours": 14.3,
-      "date": "2026-12-30"
-    },
-    {
-      "title": "‘แด๊กซ์’ เคยโอน 1.5 แสนช่วยน้ำท่วม ลั่น อย่าบอกนะว่าถือหุ้นตู้คีบตุ๊กตา | The Bangkok Insight - LINE TODAY",
-      "title_clean": "แด๊กซ์ เคยโอน แสนช่วยน้ำท่วม ลั่น อย่าบอกนะว่าถือหุ้นตู้คีบตุ๊กตา The Bangkok Insight",
-      "text_clean": "แด๊กซ์ เคยโอน แสนช่วยน้ำท่วม ลั่น อย่าบอกนะว่าถือหุ้นตู้คีบตุ๊กตา The Bangkok Insight",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nRFNRdHJ1cV95UHc1QlhESTBvZE96dzFlWDEzSnZCZTBrTmxWUmtGRlJVOWhpcldNeW1JYVlNbkE5RDBZc3BUSkFKdS1ja1hDQVJFX01B?oc=5",
-      "published_at": "2026-12-29 09:58",
-      "age_hours": 20.2,
+      "age_hours": 20.5,
       "date": "2026-12-30"
     },
     {
@@ -119,7 +139,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYb3EyZ2dYdGtXWm16NUhFaENONlYyczZsWUhmelpscGpfdDlBbWNXaFF5MGU0eDItLVJnV3BPV09vRnBpMk1LWWl6Yy1KZmNiREFDTTlHOURYd1lUbkE?oc=5",
       "published_at": "2026-12-29 21:13",
-      "age_hours": 9.0,
+      "age_hours": 15.2,
       "date": "2026-12-30"
     },
     {
@@ -129,17 +149,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pYUpRZ3piOHlKSzdQR1dQUmIzVjF0ellXMzVSdy1ES1o5VFlxRE1qbzczcnowaTh3VzRza25GOFBERlpCXzRpc3dYT0Rmc0VMNEpuazlZMUl6ejZm?oc=5",
       "published_at": "2026-12-29 15:58",
-      "age_hours": 14.2,
-      "date": "2026-12-30"
-    },
-    {
-      "title": "พายุข้ามปีจ่อถล่มสหรัฐฯ จับตา “แคลิฟอร์เนีย” เตรียมรับมือพายุ 3 ระลอก หิมะท่วมสูง 4 เมตร! - TNN Thailand",
-      "title_clean": "พายุข้ามปีจ่อถล่มสหรัฐฯ จับตา แคลิฟอร์เนีย เตรียมรับมือพายุ ระลอก หิมะท่วมสูง เมตร TNN Thailand",
-      "text_clean": "พายุข้ามปีจ่อถล่มสหรัฐฯ จับตา แคลิฟอร์เนีย เตรียมรับมือพายุ ระลอก หิมะท่วมสูง เมตร TNN Thailand",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqOE5lREJKMW84ZDdqa0FYejU3YW9COElXWmc5dnVxeE1iSzFSa1ltYWxrbDJjMHAxazFxU2dfYVBETTgydGJJNDEyY0ZSdUFrSXRR?oc=5",
-      "published_at": "2026-12-29 12:30",
-      "age_hours": 17.7,
+      "age_hours": 20.4,
       "date": "2026-12-30"
     },
     {
@@ -149,17 +159,27 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTRFlXTlllZWR2eDJ0MTRkclBPWVZBbjJvMW9iWHE0UDRsbE82eUJpRG5aZUV5dWFsbDI4T2R6b2tJRnprbnFNZUs3LW0yZ1VmWXFNQTV3?oc=5",
       "published_at": "2026-12-29 14:02",
-      "age_hours": 16.2,
+      "age_hours": 22.4,
       "date": "2026-12-30"
     },
     {
-      "title": "ภัยพิบัติถาโถม ชุมชนชายฝั่ง เสี่ยงสูญเสียบ้านและอนาคต - TNN Thailand",
-      "title_clean": "ภัยพิบัติถาโถม ชุมชนชายฝั่ง เสี่ยงสูญเสียบ้านและอนาคต TNN Thailand",
-      "text_clean": "ภัยพิบัติถาโถม ชุมชนชายฝั่ง เสี่ยงสูญเสียบ้านและอนาคต TNN Thailand",
+      "title": "พายุข้ามปีจ่อถล่มสหรัฐฯ จับตา “แคลิฟอร์เนีย” เตรียมรับมือพายุ 3 ระลอก หิมะท่วมสูง 4 เมตร! - TNN Thailand",
+      "title_clean": "พายุข้ามปีจ่อถล่มสหรัฐฯ จับตา แคลิฟอร์เนีย เตรียมรับมือพายุ ระลอก หิมะท่วมสูง เมตร TNN Thailand",
+      "text_clean": "พายุข้ามปีจ่อถล่มสหรัฐฯ จับตา แคลิฟอร์เนีย เตรียมรับมือพายุ ระลอก หิมะท่วมสูง เมตร TNN Thailand",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lSzliRzBSRlZaZy0zYzlaLXZDNGlFX2VnWS1LLXBOY0IwZWNJVU5ZY0hURWZHeDUwMzhVWlBDQ0xkRFFBdlVIZDhBOWFlWFNXYWpV?oc=5",
-      "published_at": "2026-12-29 10:30",
-      "age_hours": 19.7,
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqOE5lREJKMW84ZDdqa0FYejU3YW9COElXWmc5dnVxeE1iSzFSa1ltYWxrbDJjMHAxazFxU2dfYVBETTgydGJJNDEyY0ZSdUFrSXRR?oc=5",
+      "published_at": "2026-12-29 12:30",
+      "age_hours": 23.9,
+      "date": "2026-12-30"
+    },
+    {
+      "title": "กยท. เคาะ 2 นวัตกรรมยางพารา รับมืออุทกภัย–ฟื้นฟูชายฝั่ง - springnews",
+      "title_clean": "กยท เคาะ นวัตกรรมยางพารา รับมืออุทกภัย ฟื้นฟูชายฝั่ง springnews",
+      "text_clean": "กยท เคาะ นวัตกรรมยางพารา รับมืออุทกภัย ฟื้นฟูชายฝั่ง springnews",
+      "source": "\"อุทกภัย\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9idGtXWkVCX3dJZHhud2p3UDVCUF85UTlqMTd3TXgtMnlHRTVrbDk2dGEwWEhIZjlxSElxb01JbXA2MDI5X3d1SXMzb1dJV1JLaG9KSjJmZHFoVWpX?oc=5",
+      "published_at": "2026-12-30 11:06",
+      "age_hours": 1.3,
       "date": "2026-12-30"
     },
     {
@@ -169,17 +189,7 @@
       "source": "\"อุทกภัย\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yWFRPZmM5RGF1Q0VlOEg2ZDhoeTZTdWtSSEhKVkhvcm1HaDFyRHJzVW96Y01URW1KcFhBVUxfNHBzOERqSzhHbHJRakpIQmVUNUVEYmdlcEVqVDBGSVFjRlNwYTE5NXlBM2JnUkYxMDc1clNuVkE?oc=5",
       "published_at": "2026-12-29 13:48",
-      "age_hours": 16.4,
-      "date": "2026-12-30"
-    },
-    {
-      "title": "\"ไอแบงก์\" สนับสนุนสินเชื่ออัตรากำไรต่ำ ช่วย SME หลังอุทกภัย ปี 2569 - สำนักข่าวบางกอกทูเดย์",
-      "title_clean": "ไอแบงก์ สนับสนุนสินเชื่ออัตรากำไรต่ำ ช่วย SME หลังอุทกภัย ปี สำนักข่าวบางกอกทูเดย์",
-      "text_clean": "ไอแบงก์ สนับสนุนสินเชื่ออัตรากำไรต่ำ ช่วย SME หลังอุทกภัย ปี สำนักข่าวบางกอกทูเดย์",
-      "source": "\"อุทกภัย\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNY1JXZnhCdHJFR1dXbUtKQnI5TWptQWVKak0xamowMGZwNERwRzZSLS1vRkkzak92Tkx1ZnR4QjA5SmhqQjhuX1IxdGVEWGs3WlotdUhJNjFzamdNRC1pLUR2bnJ3T3FhVnZNUjhEMkN6ZHlvZl9vMEM2SEZkVE40X1NqU3JKcl9kNXF5YzRBMUp6M1dzZDlvVjBOMHk3LUpVQXluS2FhTE5BcnY2UlBaMHJNbXJiLW1TaWxGYlAyRGlBQlJVRFJlWkI3QjBVRHNQZzdlX1BWYVJTRWJEOHp4RE5XUm96ODdVQ1BCYkpYS3hzTGpEbUljeFdMcEU1SlEwajFyeEY1Ym1rb0c1SmlGYVhubm9Nc1VsVnNha09xOFNXQUllUTlQbVdKOFUwUWJhMWNzM25aa2ctNWJYSEE?oc=5",
-      "published_at": "2026-12-29 18:31",
-      "age_hours": 11.7,
+      "age_hours": 22.6,
       "date": "2026-12-30"
     },
     {
@@ -189,27 +199,47 @@
       "source": "\"อุทกภัย\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3cE8wSGowWVhVYzc1THY0a3RfOURIS3FPb00wSHRIRk5SUnZ6SnZjc01VTUxMVVNqRHBTN2NBMU1YYnRsWko0dmlBcVRYeGppZDhHZHNKRm5PUFc4eXFSeDd0OHctNHZOZzJZNA?oc=5",
       "published_at": "2026-12-29 08:26",
-      "age_hours": 21.8,
+      "age_hours": 27.9,
       "date": "2026-12-30"
     },
     {
-      "title": "การฝึกซ้อมอพยพผู้บาดเจ็บจำนวนมากในสถานการณ์ภัยพิบัติซ้ำซ้อน - Vietnam.vn",
-      "title_clean": "การฝึกซ้อมอพยพผู้บาดเจ็บจำนวนมากในสถานการณ์ภัยพิบัติซ้ำซ้อน vn",
-      "text_clean": "การฝึกซ้อมอพยพผู้บาดเจ็บจำนวนมากในสถานการณ์ภัยพิบัติซ้ำซ้อน vn การฝึกซ้อมอพยพผู้บาดเจ็บจำนวนมากในสถานการณ์ภัยพิบัติซ้ำซ้อน Vietnam vn",
+      "title": "\"ไอแบงก์\" สนับสนุนสินเชื่ออัตรากำไรต่ำ ช่วย SME หลังอุทกภัย ปี 2569 - สำนักข่าวบางกอกทูเดย์",
+      "title_clean": "ไอแบงก์ สนับสนุนสินเชื่ออัตรากำไรต่ำ ช่วย SME หลังอุทกภัย ปี สำนักข่าวบางกอกทูเดย์",
+      "text_clean": "ไอแบงก์ สนับสนุนสินเชื่ออัตรากำไรต่ำ ช่วย SME หลังอุทกภัย ปี สำนักข่าวบางกอกทูเดย์",
       "source": "\"อุทกภัย\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTTBKbHIzUnFWa1IxbkFhdjhsa0pXWGl3T2l4VEFPa29ZdUk0eE5mcmNiNlZKOHpVYkhlZG5ENjhEVnBkbUlham1odFhPQV9YWV9ORjhNT0lFVHNtQjZ1RHotM1NlaGdxMnhYM0tzenNEV2JhdGVhVEhDUUx4bUZ1M2lkWHE5SkhaVmc?oc=5",
-      "published_at": "2026-12-29 23:48",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNY1JXZnhCdHJFR1dXbUtKQnI5TWptQWVKak0xamowMGZwNERwRzZSLS1vRkkzak92Tkx1ZnR4QjA5SmhqQjhuX1IxdGVEWGs3WlotdUhJNjFzamdNRC1pLUR2bnJ3T3FhVnZNUjhEMkN6ZHlvZl9vMEM2SEZkVE40X1NqU3JKcl9kNXF5YzRBMUp6M1dzZDlvVjBOMHk3LUpVQXluS2FhTE5BcnY2UlBaMHJNbXJiLW1TaWxGYlAyRGlBQlJVRFJlWkI3QjBVRHNQZzdlX1BWYVJTRWJEOHp4RE5XUm96ODdVQ1BCYkpYS3hzTGpEbUljeFdMcEU1SlEwajFyeEY1Ym1rb0c1SmlGYVhubm9Nc1VsVnNha09xOFNXQUllUTlQbVdKOFUwUWJhMWNzM25aa2ctNWJYSEE?oc=5",
+      "published_at": "2026-12-29 18:31",
+      "age_hours": 17.9,
+      "date": "2026-12-30"
+    },
+    {
+      "title": "เกษตรกรในพื้นที่เสี่ยงน้ำท่วมใช้เงินหลายพันล้านดองในการสร้างกรงที่ทนทานต่ออุทกภัยเพื่อเลี้ยงชะมด - Vietnam.vn",
+      "title_clean": "เกษตรกรในพื้นที่เสี่ยงน้ำท่วมใช้เงินหลายพันล้านดองในการสร้างกรงที่ทนทานต่ออุทกภัยเพื่อเลี้ยงชะมด vn",
+      "text_clean": "เกษตรกรในพื้นที่เสี่ยงน้ำท่วมใช้เงินหลายพันล้านดองในการสร้างกรงที่ทนทานต่ออุทกภัยเพื่อเลี้ยงชะมด vn เกษตรกรในพื้นที่เสี่ยงน้ำท่วมใช้เงินหลายพันล้านดองในการสร้างกรงที่ทนทานต่ออุทกภัยเพื่อเลี้ยงชะมด Vietnam vn",
+      "source": "\"อุทกภัย\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORENCakxrVUFPa3NScUZnLUFNRXNnVms2UE1MOVlWaFpWN1JGWHZlaWVwaGdSWUVuVnJmQUpJTkxiRHJzb2dVY0tnNk5ISmI4R3J1WEpEbEtUcHJ0Z043Zjdoa3FxWlpTdHpIX1gxSHFaNmVlQkplOW9IYlpkVHAtVTFSbUtWSXM3dFZiMkxOQjhRV1dsTjNjQTd0NXhURlU?oc=5",
+      "published_at": "2026-12-30 08:43",
+      "age_hours": 3.7,
+      "date": "2026-12-30"
+    },
+    {
+      "title": "Thailand’s 2026 floods cripple Bangkok and hit millions nationwide - Nation Thailand",
+      "title_clean": "Thailand s floods cripple Bangkok and hit millions nationwide Nation Thailand",
+      "text_clean": "Thailand s floods cripple Bangkok and hit millions nationwide Nation Thailand",
+      "source": "\"flood Thailand\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZZTVDS0JOX29pQW56dG1PZk5tOTRUN0dvWmNjc1pqVTN2aW9ZZFJVWnZsb1Y5RG13TnpjMGM1ck44TW15a3JrTzlfMktQcUd2VlNZM3BxX3B4Yms1QUJubjJ3?oc=5",
+      "published_at": "2026-12-30 06:00",
       "age_hours": 6.4,
       "date": "2026-12-30"
     },
     {
-      "title": "Frost grips northern villages as rising seas flood the South - Bangkok Post",
-      "title_clean": "Frost grips northern villages as rising seas flood the South Bangkok Post",
-      "text_clean": "Frost grips northern villages as rising seas flood the South Bangkok Post",
+      "title": "How three flood risks could overwhelm Bangkok’s defences - Nation Thailand",
+      "title_clean": "How three flood risks could overwhelm Bangkok s defences Nation Thailand",
+      "text_clean": "How three flood risks could overwhelm Bangkok s defences Nation Thailand",
       "source": "\"flood Thailand\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1RCY2hvYWZNWnhUUm1zVjJvS2tjTzdVYkhrRTl6bGFCLVVBT3B4OVRxdlZNWUZRcjNkUk5IYXZUaWNPYzIxbHZXRWV5ZFFEbEZzU2xEcU5JaTJ4Uzh4U2p3cnpYNzJaSDFjZHpDWHRiZ1JGY1o5LWR5M1U5elN5MG1tRHFUTFdLUzRzTnYwd0UyRG00YVl4em5aY0FsYWY4Q2ZXVG9iaXQ4b2tSSDRMLTNLdw?oc=5",
-      "published_at": "2026-12-29 04:56",
-      "age_hours": 25.3,
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ISGRmaFNKM1MzdDBIUjFqSGR6bWZUYWR2RlU5RVBRV2Z5NmhBbW9fLWMxRldRMWxYQ0xtakgzd2VZZHVLY1h4N2otY09jMXpQcVBIUC1CeUdnZVotVGFZMVdR?oc=5",
+      "published_at": "2026-12-30 11:05",
+      "age_hours": 1.3,
       "date": "2026-12-30"
     }
   ]
