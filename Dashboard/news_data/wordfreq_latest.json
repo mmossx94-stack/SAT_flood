@@ -1,99 +1,79 @@
 {
-  "date": "2026-12-30",
-  "article_count": 26,
-  "updated_at": "2026-12-30 13:48:09",
+  "date": "2026-12-31",
+  "article_count": 19,
+  "updated_at": "2026-12-30 20:35:48",
   "method": "tfidf",
   "note": "คำในข้อมูลนี้ผ่านการคัดกรองด้วย TF-IDF และเพิ่มน้ำหนักคำกลุ่มเฝ้าระวังน้ำท่วม",
   "word_categories": {
     "หลังน้ำท่วม": "post_flood",
-    "ครม": "general",
-    "ดินถล่ม": "general",
-    "ลุ้นลิ้นจี่แม่กลองปี": "general",
-    "ป้องกันน้ำท่วม": "general",
     "รองปาล์ม": "general",
-    "จังหวัดภาคเหนือ": "general",
-    "เห็นชอบแผนฟื้นฟูป่าต้นน้ำ": "general",
     "ข่าวดัง": "general",
     "นายกฯสมัย": "general",
     "น้ำท่วมกรุง": "general",
     "บุ๋ม": "general",
     "ปนัดดา": "general",
-    "แก้น้ำท่วม": "general",
-    "นำร่องเชียงใหม่": "general",
-    "เชียงราย": "location"
+    "ครม": "general",
+    "เห็นชอบแผนฟื้นฟูป่าต้นน้ำ": "general",
+    "จังหวัดภาคเหนือ": "general"
   },
   "word_freq": {
     "th": {
-      "หลังน้ำท่วม": 6,
-      "ครม": 7,
-      "ดินถล่ม": 5,
-      "ลุ้นลิ้นจี่แม่กลองปี": 3,
-      "ป้องกันน้ำท่วม": 5,
+      "หลังน้ำท่วม": 3,
       "รองปาล์ม": 3,
-      "จังหวัดภาคเหนือ": 3,
-      "เห็นชอบแผนฟื้นฟูป่าต้นน้ำ": 3,
       "ข่าวดัง": 2,
       "นายกฯสมัย": 2,
       "น้ำท่วมกรุง": 2,
       "บุ๋ม": 2,
       "ปนัดดา": 2,
-      "แก้น้ำท่วม": 2,
-      "นำร่องเชียงใหม่": 3,
-      "เชียงราย": 3
+      "ครม": 3,
+      "เห็นชอบแผนฟื้นฟูป่าต้นน้ำ": 2,
+      "จังหวัดภาคเหนือ": 2
     },
-    "en": {
-      "banmuang": 2
-    },
+    "en": {},
     "combined": {
-      "หลังน้ำท่วม": 86,
+      "หลังน้ำท่วม": 100,
+      "รองปาล์ม": 100,
+      "ข่าวดัง": 67,
+      "นายกฯสมัย": 67,
+      "น้ำท่วมกรุง": 67,
+      "บุ๋ม": 67,
+      "ปนัดดา": 67,
       "ครม": 100,
-      "ดินถล่ม": 71,
-      "ลุ้นลิ้นจี่แม่กลองปี": 43,
-      "ป้องกันน้ำท่วม": 71,
-      "รองปาล์ม": 43,
-      "จังหวัดภาคเหนือ": 43,
-      "เห็นชอบแผนฟื้นฟูป่าต้นน้ำ": 43,
-      "ข่าวดัง": 29,
-      "นายกฯสมัย": 29,
-      "น้ำท่วมกรุง": 29,
-      "บุ๋ม": 29,
-      "ปนัดดา": 29,
-      "แก้น้ำท่วม": 29,
-      "นำร่องเชียงใหม่": 43,
-      "เชียงราย": 43,
-      "banmuang": 60
+      "เห็นชอบแผนฟื้นฟูป่าต้นน้ำ": 67,
+      "จังหวัดภาคเหนือ": 67
     }
   },
   "tfidf_scores": {
     "th": {
-      "หลังน้ำท่วม": 3.7738,
-      "ครม": 1.9476,
-      "ดินถล่ม": 1.6417,
-      "ลุ้นลิ้นจี่แม่กลองปี": 1.5986,
-      "ป้องกันน้ำท่วม": 1.4548,
-      "รองปาล์ม": 1.2561,
-      "จังหวัดภาคเหนือ": 1.0657,
-      "เห็นชอบแผนฟื้นฟูป่าต้นน้ำ": 1.0657,
-      "ข่าวดัง": 0.9592,
-      "นายกฯสมัย": 0.9592,
-      "น้ำท่วมกรุง": 0.9592,
-      "บุ๋ม": 0.9592,
-      "ปนัดดา": 0.9592,
-      "แก้น้ำท่วม": 0.8881,
-      "นำร่องเชียงใหม่": 0.8881,
-      "เชียงราย": 0.8881
+      "หลังน้ำท่วม": 2.2763,
+      "รองปาล์ม": 1.1382,
+      "ข่าวดัง": 0.8691,
+      "นายกฯสมัย": 0.8691,
+      "น้ำท่วมกรุง": 0.8691,
+      "บุ๋ม": 0.8691,
+      "ปนัดดา": 0.8691,
+      "ครม": 0.6438,
+      "เห็นชอบแผนฟื้นฟูป่าต้นน้ำ": 0.5633,
+      "จังหวัดภาคเหนือ": 0.5633
     },
-    "en": {
-      "banmuang": 4.263
-    }
+    "en": {}
   },
   "articles_preview": [
+    {
+      "title": "“รองปาล์ม” เปิดใจหลังนั่งรองนายกเทศมนตรีนครหาดใหญ่ ชูโจทย์ใหญ่เร่งฟื้นเมืองหลังน้ำท่วม - ผู้จัดการออนไลน์",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jUVFwYjdsR3lReFVXa0tLa0NqaXRpNlZxWmV4SzlJQmc2OFE3a2I5V1ZSU1U2cTUtOVV2QnVnNTU5cFZROU85SnBSTU1OVHloVWc1alFkRE1lVFE5?oc=5",
+      "published_at": "2026-12-30 13:11",
+      "age_hours": 14.4,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
     {
       "title": "ถอดบทเรียน ‘น้ำท่วมกรุงเทพฯ 2569’ ปีหน้าจะท่วมอีกไหม ต้องปรับตัวอย่างไร? - springnews",
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xSnB3RU1uTDJsMy1JZ3YtaG9DMjVJQVJGSWVXcXMxV3dUYnpfUVZ4Z0d1ZHVfdmF6elZKQ0NQeDJjZjQxZGg4MFdWOGNLeUE4ckN0YllXV2RkUXJTRl9LTFlGWFZka2RUV2twSHl2SHhoVjQ?oc=5",
       "published_at": "2026-12-30 18:38",
-      "age_hours": 2.2,
+      "age_hours": 9.0,
       "urgency": "warning",
       "province": "กรุงเทพฯ"
     },
@@ -102,7 +82,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5maFdhY2VWUVQzT2xpTFVqbng3S1U3S0xod2VBYTk1bkUyakVYSXNaOThzTEVvOURkT2M5YmFLVWUwV0tJTlFqRnNRWHVZWURvdUFJ?oc=5",
       "published_at": "2026-12-30 14:30",
-      "age_hours": 6.3,
+      "age_hours": 13.1,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
@@ -111,43 +91,25 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxWEJYMlpaZTZlT3d6ZEdBSnZjZ080VVJqNlZmVnBYT0VUX2RJb1Y3a1BEZmZ3c29WOG5kUWE4QUstSkhRNTdJWkJpMA?oc=5",
       "published_at": "2026-12-30 14:24",
-      "age_hours": 6.4,
+      "age_hours": 13.2,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
     {
-      "title": "ไอแบงก์ปล่อยสินเชื่อวงเงินรวม 3 หมื่นล้าน ช่วยผู้ประกอบการประสบภัยน้ำท่วมปี 69 ยื่นขอได้ถึง 30 มิ.ย. 70 - LINE TODAY",
+      "title": "ถอดบทเรียนก่อนกรุงเทพฯ จมน้ำ! เปิดยุทธศาสตร์รับมือภัยพิบัติจากลุ่มน้ำถึงอ่าวไทย - posttoday",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mTGFaazNUVktINk5mU01aaXlHMUd4LXRaZDcxYkNaOURQRmhwdmdGV1NlRGhaTl81TVFMSUlpS0VIQXpweU9DY0l3bGg1ZjZVODdicjFn?oc=5",
-      "published_at": "2026-12-29 17:23",
-      "age_hours": 27.4,
-      "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "หลังน้ำลด: วางยุทธศาสตร์ “จากลุ่มน้ำถึงอ่าว” เพื่อรับมือความเสี่ยงน้ำท่วมของกรุงเทพฯ - ข่าวสด",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9JRDloS1BuQWZuUzUwRms5QnI2bjVCRU5mYXkxTTYweHc1VnVhbUZKN0NNZEMtak5MaVQ0VDVlU0pSdC1sanlpZU45OGhmWVFIY1k5UnNfdmVwRlg3dy10QTQ1a3NRSnAyYkd1TUlsTGFOMXpiMHhmTjln?oc=5",
-      "published_at": "2026-12-29 17:36",
-      "age_hours": 27.2,
-      "urgency": "warning",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiay13SHJCckczUnBIYjNHbkJnbV8wVzVtYUd4bFAyS0xyU1lYUFNNTWJuQUpOSTZEc3VMSVFtZlJINURjZlpVNFZBQXZqZkpjZXMwU3BR?oc=5",
+      "published_at": "2026-12-30 09:00",
+      "age_hours": 18.6,
+      "urgency": "critical",
       "province": "กรุงเทพฯ"
-    },
-    {
-      "title": "“รองปาล์ม” เปิดใจหลังนั่งรองนายกเทศมนตรีนครหาดใหญ่ ชูโจทย์ใหญ่เร่งฟื้นเมืองหลังน้ำท่วม - ผู้จัดการออนไลน์",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jUVFwYjdsR3lReFVXa0tLa0NqaXRpNlZxWmV4SzlJQmc2OFE3a2I5V1ZSU1U2cTUtOVV2QnVnNTU5cFZROU85SnBSTU1OVHloVWc1alFkRE1lVFE5?oc=5",
-      "published_at": "2026-12-30 13:11",
-      "age_hours": 7.6,
-      "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
     },
     {
       "title": "5 ข่าวดัง ปี 69 \"อนุทิน นายกฯสมัย2-น้ำท่วมกรุง-บุ๋ม ปนัดดา\" - INN News",
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ydVZVdzRxOGlxVGpWalgta3V5R1UwYkdCZXBOU3VGRkNqVmtOSGFoUWJoa3lQWDU4WjJRa2FwY1VwWm5jLXViYzFYbmpXd3ZzRzBxNDRRazQ?oc=5",
       "published_at": "2026-12-30 14:00",
-      "age_hours": 6.8,
+      "age_hours": 13.6,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
@@ -156,7 +118,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lWWhjWEh3YlJ3YXpFYldyQ3kzOHd6aUFhdXN0eWNzSUhnMWp0ZUp4dHBsNUxSMXJGbWVFb0Y0ZW1OejlkT05NYzExZGlQeEE?oc=5",
       "published_at": "2026-12-30 18:27",
-      "age_hours": 2.3,
+      "age_hours": 9.1,
       "urgency": "warning",
       "province": "ระยอง"
     },
@@ -165,8 +127,26 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxaEw2TmFOaWo3TF95U1JOSjBONFV5dUNmaXlkZWRDOXNyd0dvQzUzR055V0VKN2xCYy1fd2xNMUE2dEMzN185WHZKa0pRUnFCNkE?oc=5",
       "published_at": "2026-12-30 14:00",
-      "age_hours": 6.8,
+      "age_hours": 13.6,
       "urgency": "critical",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "ครม. เห็นชอบแผนฟื้นฟูป่าต้นน้ำ 6,528.30 ล้านบาท ครอบคลุม 17 จังหวัดภาคเหนือ มุ่งป้องกันน้ำท่วม–ดินถล่มอย่างยั่งยืน \n.\nครม. (29 ธ.ค.69) มีมติเห็นชอบข้อเสนอการพัฒนาศักยภาพพื้นที่ป่าไ",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMilAdBVV95cUxORk5GTmtZUHF1NzFUVWw2SXdiaTZCYTEzcF9RWmtnRTRLSXhmUENsNlpGWHkyeDJhNlMtLWstRk1OY3ZsWkthQ0pQNWpRSVU5Z2JPcmpHV0pZV182LThfcFZ1QUZNMXphT21PeE1Jcm9DSkpDc1lMMHZ5elRfbUlBbmFxMFR6ak1ZaUZLX0ZWVlJWX1k0TkFxRnd0NUFMdTJwcFdLU2RkX0ExREhQNm9yNGg0MHYzc3gxTUlLcDZzVVhKa2dMQ3QtLXRuRjB0XzVPU3dqWDVfeVduZjU3SmJ4UnJ5Q3hqSHRYZmtKME1HVmJ1MDFvUzNRcVYtVzlGUGlMRFg5a05aaGd2YU1lRDNsdjdBcjRKM2R6a1JqelNYNWsyTXJQQ1hScU9LXzNfVnZPWEFfam05b3V4bG5FbThRaFp0OHctTEhIZW9MdlVGTHNvVC1jb1RfOTFzRk1XU1pxVEFJTWFUWk9sakpDX0hqTV9qZWdPRHNJXzh3cVg0S3BYbFVmYi1zcm1ad1AtY2ZFLXlwX1lCV3F6TlY0S0h0ZTZ0MUp5RTR6RWx0eGdtMkItd1h2LVZqT1VXZXdSd3NoSlQzSENUUWZFeDRna3Z1Y0F2OGViNXFjYWZQS1NYZXdIUkNrYkVsTzNkaUx6TjZ2cFNURElNLS1HRkZEQTVrMzhPelBuOFU1eG4ydnhEandMeWV3c3Q1a2hyeFg0X25WUVJyNmduaXNBTkgxbnRKTXdKZ0lRMTZRWUswc0xSR294eE1GTHBySTRSZzYtSFlTS1l5UklLbkwxaUcteUMzc19nUkVtZktzdzVnR1B5OEc1WWNsY3BCeEVnUmdSVkFubjVaYzl1a3lFTERQblhwZHZWd1JFX0VwV1RLWDJHemtuU0dBUUl2UnBrSXhyNUI2TFlzdWMteEtTbk13cF81YmstaDRRWmF5Q29hZzV4aXc2UDhPVHpaem1rRk1UMFZ6NjdBenR4ci1pRmg1ZGs1VEdtY3Q3RVRQNWM4NzNDWUJRaE1VS1d5SXdVZnF6b2g0NGViSi1WdnhDRFBNbW00VmVBbmpuMnBZUGkwTFljaFZmQmJ5QWxEM3B5MmRoTDZSMlJYYWEwakM3UjE4ZldCNFlkdVBMVWFzejFaZHUtOTc2cHBxQUl3ZmlmczYzcGFDdVJtQ1oxczZKejE0NmhWTGptTkt6djRLLVFmdmFsTjJoc0Fr?oc=5",
+      "published_at": "2026-12-30 15:00",
+      "age_hours": 12.6,
+      "urgency": "critical",
+      "province": "เชียงใหม่"
+    },
+    {
+      "title": "ไอแบงก์ปล่อยสินเชื่อวงเงินรวม 3 หมื่นล้าน ช่วยผู้ประกอบการประสบภัยน้ำท่วมปี 69 ยื่นขอได้ถึง 30 มิ.ย. 70 - LINE TODAY",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mTGFaazNUVktINk5mU01aaXlHMUd4LXRaZDcxYkNaOURQRmhwdmdGV1NlRGhaTl81TVFMSUlpS0VIQXpweU9DY0l3bGg1ZjZVODdicjFn?oc=5",
+      "published_at": "2026-12-30 22:17",
+      "age_hours": 5.3,
+      "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
     {
@@ -174,52 +154,34 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMixwVBVV95cUxOeTNUREh4VTRVa1hMd1BkODBKMktUVTBSZGhCNk00TndiYzFsUFBOM29yTDdpdExlLXJzUE5Ic191VUlBczQ2cFBCYXB1UUdMQllmUGtpTFFMc0tscGUwT2kzRllKZmZZSGZCQkNSajJzYnczX1lXZkxzdFowUElGVG54XzhHNWh6OUZGRFl1cUNqZ2NKalVzTGVwNjVLa04zVzd2SDRDUjN6d1phVGg4VkNrS2FmaG5WQldzNkRmRWRuYzhidm9uY0NvX29Oa1VlUXVrcUNGcUNoRzNKLW0zUll3OUhkY3JjNlBaa0xUNWVFd2x4MjVYZWtlaTVER3NZNC1uZkprbFA2emptSlFFcEpseVBzRm9WY3ZfQUdhakU2U1hqc0Q1NE5KY01SNFdENTRFdnRVREs1SUpjS2U3Y0pUYWUzbGlhUXAyNW1vZmNwRzFYa2lfTzAyQlR6ZGVhRzl1VkRUZmxxcGpMeURYSDlpWGtjTFgwbzJYZkxmN18xX0NhbWRwRVhUeG1FS21pek9hN0JWQjZnenNONzhvT3NmdDZMLWtFYkhfc1BETXUzUTZUcnczc21hU185bmxQenltQkpTQ3FOQlZoUkc5WXhlbWI3Ym10QUJ0WXZQbXpxTFZ2S0wzMWl5MnBGRXZOV3V6NVkwM0hadk5YQkdiQ2NZSVNmYlBKbzhCZGp5TndtU21sRzlLM1hBTHdNbmxYcC1wNlo0SDVTbDFqX3QzYmVaMzd1MW5ISGgyanR1ZE9hNXlpblRvUnhEZGZrSU1TbEJHUUFuQTdYS19qTUN0bE5VS0J6RG0xOXFPN2J5d1U1Z0lfWHllMG53TnhiQ2lJY0g1enBFbldHc05FOGwxeWg1MGhTeGhuZEZnalA2SHVwNHJOQVVLU2xRQW1nU0RJNFVUYzdtTUtZUlpMQ3NHUktXdFJUWlE?oc=5",
       "published_at": "2026-12-30 14:00",
-      "age_hours": 6.8,
+      "age_hours": 13.6,
       "urgency": "warning",
       "province": "กรุงเทพฯ"
     },
     {
-      "title": "ครม. ไฟเขียวแผนฟื้นฟูป่าต้นน้ำ แก้น้ำท่วม-ดินถล่ม 17 จ.ภาคเหนือ วงเงิน 6,528.30 ลบ. นำร่องเชียงใหม่-เชียงราย - สำนักข่าวอินโฟเควสท์",
+      "title": "ที่สุดแห่งปี 2569 ถอดบทเรียนวิกฤตน้ำท่วมกรุงเทพฯ รับมือเรนบอมบ์ - TNN Thailand",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0ybHBQNDY2emFUMjVpbHFob1pGaHpjc0FMVU55NUVESkFFaDE3MG5RZTdwTnJaelE3NVM5N3R6QldMNzR6dXRjRHc3OGFoeFNL?oc=5",
-      "published_at": "2026-12-29 15:29",
-      "age_hours": 29.3,
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zdkE0bm40QVBEYjVfUUk4eXgxbXlubHNUdjhLVFFMdUw5cDI2NHhLemZIR19RdkxuWklLaVBkTmRPem1rd09xTW9XSm95UlJwWHo4Tzg4c1FRMVgx?oc=5",
+      "published_at": "2026-12-30 08:19",
+      "age_hours": 19.3,
       "urgency": "critical",
-      "province": "เชียงใหม่"
-    },
-    {
-      "title": "ครม. ไฟเขียว 6,528 ล้านบาท ป้องกันน้ำท่วม-ดินถล่ม 17 จังหวัดภาคเหนือ - Thaipost.net",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53NFA3dHExaW1uazh4Qndtb29PZ052UFY2V3pNLXlXRTdrckVrQWZ2TWtPRV94d2E0c3NFdzduNE9FTzJfbXBSSFdFUjJycmMyNFJRRlo5M2dvZw?oc=5",
-      "published_at": "2026-12-29 16:17",
-      "age_hours": 28.5,
-      "urgency": "critical",
-      "province": "ภาพรวมประเทศ"
+      "province": "กรุงเทพฯ"
     },
     {
       "title": "ครม. เห็นชอบแผนฟื้นฟูป่าต้นน้ำ ป้องกันน้ำท่วม–ดินถล่ม 17 จังหวัดภาคเหนือ - กรมประชาสัมพันธ์",
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBXUDNKOG9NTklZTVg2M2pmeHVRalE1aE9DODNoLXRtZkwwRkNYdzZlcjl0NmRQeU1Ya1ZIQUpDdERDc0xxN3BkVnVVamlsU0loWlp2dEZZNUlFOXlVREdpbjV4VjV2bWFOTE50WUc5clh3bVB1bDlWdldCSU0?oc=5",
       "published_at": "2026-12-30 14:47",
-      "age_hours": 6.0,
+      "age_hours": 12.8,
       "urgency": "critical",
       "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "ถอดบทเรียนก่อนกรุงเทพฯ จมน้ำ! เปิดยุทธศาสตร์รับมือภัยพิบัติจากลุ่มน้ำถึงอ่าวไทย - posttoday",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiay13SHJCckczUnBIYjNHbkJnbV8wVzVtYUd4bFAyS0xyU1lYUFNNTWJuQUpOSTZEc3VMSVFtZlJINURjZlpVNFZBQXZqZkpjZXMwU3BR?oc=5",
-      "published_at": "2026-12-30 09:00",
-      "age_hours": 11.8,
-      "urgency": "critical",
-      "province": "กรุงเทพฯ"
     },
     {
       "title": "RDD Car Center เผยผลโครงการ “ช่วยน้ำท่วม เคียงข้างทุกคน” ได้รับการตอบรับเป็นอย่างดี - banmuang.co.th",
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWWmlCS2dKN29NUWdlWlZkcGp6eEFEOU9mYkRrUGl0NDVtR3MwbnIycmpwcVFNZzJ6THJYZkVTTU82NWRXOV9WQklxQU82MkpQb0ExMFFVbk1iNUE?oc=5",
       "published_at": "2026-12-30 08:57",
-      "age_hours": 11.9,
+      "age_hours": 18.6,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
@@ -228,52 +190,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1NbGx1Uzd3YmI4WmdDYUx0LUluNW9nZ0thdThZS1VEQUJzWDlXT0k2RGRybnhWM3JxcW1COVFwWDd0eDItMHFqWDA2b0Fsdjg?oc=5",
       "published_at": "2026-12-30 17:38",
-      "age_hours": 3.2,
-      "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "ที่สุดแห่งปี 2569 ถอดบทเรียนวิกฤตน้ำท่วมกรุงเทพฯ รับมือเรนบอมบ์ - TNN Thailand",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zdkE0bm40QVBEYjVfUUk4eXgxbXlubHNUdjhLVFFMdUw5cDI2NHhLemZIR19RdkxuWklLaVBkTmRPem1rd09xTW9XSm95UlJwWHo4Tzg4c1FRMVgx?oc=5",
-      "published_at": "2026-12-30 08:19",
-      "age_hours": 12.5,
-      "urgency": "critical",
-      "province": "กรุงเทพฯ"
-    },
-    {
-      "title": "ครม.เคาะงบ 6.5 พันล้าน ดันแผนฟื้นฟูป่า แก้น้ำท่วม–ดินถล่ม - thansettakij",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TV0tBQy1zZF9KX05UWl9XZ2FOMDh2NVNNWl9kZEhDRl9lU1k2dWR1MEhhYXNLRmMwekNvN1RHRWltRk5OaXdYd0g1TGFxYlhTY19nekZB?oc=5",
-      "published_at": "2026-12-29 15:55",
-      "age_hours": 28.9,
-      "urgency": "critical",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "ลุ้นลิ้นจี่แม่กลองปี 70 หลังน้ำท่วมยาวนาน รออากาศหนาวเย็นกระตุ้นออกดอก ชี้พื้นที่ปลูกกว่า 5 พันไร่ยังมีความหวัง - banmuang.co.th",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oX2E4Vm9jQlRjLUVyTDdCei1VUEl1X3BfVFR2ZEwzNDRGRFlSMjNLbkNmWGFJV2VNd3h5LWZScm1penBQakp1cnRMUVNoQV83dHpnanNyRFI?oc=5",
-      "published_at": "2026-12-29 19:09",
-      "age_hours": 25.7,
-      "urgency": "warning",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "ลุ้นลิ้นจี่แม่กลองปี 70! เกษตรกรรอดูอากาศหนาว หลังสวนผลไม้ผ่านวิกฤตน้ำท่วม - ผู้จัดการออนไลน์",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pYUpRZ3piOHlKSzdQR1dQUmIzVjF0ellXMzVSdy1ES1o5VFlxRE1qbzczcnowaTh3VzRza25GOFBERlpCXzRpc3dYT0Rmc0VMNEpuazlZMUl6ejZm?oc=5",
-      "published_at": "2026-12-29 15:58",
-      "age_hours": 28.8,
-      "urgency": "critical",
-      "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "เสริมมงคลปีใหม่ 2570 ไหว้ 5 โบราณวัตถุศักดิ์สิทธิ์ พช.ปราจีนฯ ต้อนรับการกลับมาอีกครั้งหลังน้ำท่วมใหญ่ - ผู้จัดการออนไลน์",
-      "source": "\"หลังน้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYb3EyZ2dYdGtXWm16NUhFaENONlYyczZsWUhmelpscGpfdDlBbWNXaFF5MGU0eDItLVJnV3BPV09vRnBpMk1LWWl6Yy1KZmNiREFDTTlHOURYd1lUbkE?oc=5",
-      "published_at": "2026-12-29 21:13",
-      "age_hours": 23.6,
+      "age_hours": 9.9,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
@@ -282,34 +199,25 @@
       "source": "\"อุทกภัย\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1tZk0zVERZWE1ZWU5pU2tLcjdXTk5SV1djWjlhb2lnVnRXamMtYS1mbFJkWDRMM09wdFIzcGp1YnJUSk11NU82bklUX2xvMmc2Tm5ucEhWR3FGQ0Z3SjBMX2JZT0llUDdKYTJQeTdNRTg2ZnlHUDgwbEdn?oc=5",
       "published_at": "2026-12-30 13:02",
-      "age_hours": 7.8,
+      "age_hours": 14.6,
       "urgency": "recovery",
       "province": "ภาพรวมประเทศ"
     },
     {
-      "title": "\"ไอแบงก์\" สนับสนุนสินเชื่ออัตรากำไรต่ำ ช่วย SME หลังอุทกภัย ปี 2569 - สำนักข่าวบางกอกทูเดย์",
+      "title": "จังหวัดลำดงมุ่งเน้นหาแนวทางแก้ไขปัญหาอุทกภัยในพื้นที่เมืองดาลัด - Vietnam.vn",
       "source": "\"อุทกภัย\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNY1JXZnhCdHJFR1dXbUtKQnI5TWptQWVKak0xamowMGZwNERwRzZSLS1vRkkzak92Tkx1ZnR4QjA5SmhqQjhuX1IxdGVEWGs3WlotdUhJNjFzamdNRC1pLUR2bnJ3T3FhVnZNUjhEMkN6ZHlvZl9vMEM2SEZkVE40X1NqU3JKcl9kNXF5YzRBMUp6M1dzZDlvVjBOMHk3LUpVQXluS2FhTE5BcnY2UlBaMHJNbXJiLW1TaWxGYlAyRGlBQlJVRFJlWkI3QjBVRHNQZzdlX1BWYVJTRWJEOHp4RE5XUm96ODdVQ1BCYkpYS3hzTGpEbUljeFdMcEU1SlEwajFyeEY1Ym1rb0c1SmlGYVhubm9Nc1VsVnNha09xOFNXQUllUTlQbVdKOFUwUWJhMWNzM25aa2ctNWJYSEE?oc=5",
-      "published_at": "2026-12-29 18:31",
-      "age_hours": 26.3,
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdXBfVWl3LS0zMHByaDdBc2FkOFZrNXZxVzRpc0U1TW1yRlF5cFJabEF5VkZBLXNTUU5PVDdmWXFwejJKSHMzV01QbFhiMDUzZVppX3lFRmlWbENQWW1HNktQeTQ3NmRBMkU4SjU5WTZzSmZaRkxUaHQ1Y3NaV0h0SzgwWndHX2hCaWJyNQ?oc=5",
+      "published_at": "2026-12-31 00:08",
+      "age_hours": 3.4,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
-    },
-    {
-      "title": "ครม. เห็นชอบแผนฟื้นฟูป่าต้นน้ำ ป้องกันน้ำท่วม–ดินถล่มอย่างยั่งยืน นำร่องเชียงใหม่–เชียงราย - Thairath.co.th",
-      "source": "\"อุทกภัย\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPUVl1SVhRb2dsRXpVcUZsNm5mU2lIN1BmUjF4dTJxVHl1YjRiR1R3NHotallyWE4zRUp6YzJlWFJRenVtaU1JcEJ0bUlpaExROHFWUU90MTg0MzA?oc=5",
-      "published_at": "2026-12-29 15:47",
-      "age_hours": 29.0,
-      "urgency": "critical",
-      "province": "เชียงใหม่"
     },
     {
       "title": "Thailand’s 2026 floods cripple Bangkok and hit millions nationwide - Nation Thailand",
       "source": "\"flood Thailand\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZZTVDS0JOX29pQW56dG1PZk5tOTRUN0dvWmNjc1pqVTN2aW9ZZFJVWnZsb1Y5RG13TnpjMGM1ck44TW15a3JrTzlfMktQcUd2VlNZM3BxX3B4Yms1QUJubjJ3?oc=5",
       "published_at": "2026-12-30 06:00",
-      "age_hours": 14.8,
+      "age_hours": 21.6,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     },
@@ -318,7 +226,7 @@
       "source": "\"flood Thailand\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ISGRmaFNKM1MzdDBIUjFqSGR6bWZUYWR2RlU5RVBRV2Z5NmhBbW9fLWMxRldRMWxYQ0xtakgzd2VZZHVLY1h4N2otY09jMXpQcVBIUC1CeUdnZVotVGFZMVdR?oc=5",
       "published_at": "2026-12-30 11:05",
-      "age_hours": 9.7,
+      "age_hours": 16.5,
       "urgency": "warning",
       "province": "ภาพรวมประเทศ"
     }
