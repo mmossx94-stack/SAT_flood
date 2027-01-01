@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "count": 18,
+  "count": 17,
   "articles": [
     {
       "title": "เตือนน้ำทะเลหนุนสูงต้นปี 2570 บทวิเคราะห์วิกฤตน้ำท่วมซ้ำซาก - TrueID",
@@ -9,37 +9,17 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90eE94aEQyRVRQTk1WUjR0YlZGeFRnTEVra0tiekd0bGNyVE5KTU8xRDU5cDAtb3hzNW1pVG5GMmxsbmt3UzJBNTRXOXRHMEJNMk5sanh3?oc=5",
       "published_at": "2026-12-31 11:35",
-      "age_hours": 15.2,
+      "age_hours": 20.7,
       "date": "2027-01-01"
     },
     {
-      "title": "พายุกระหน่ำ เกิดน้ำท่วมและไฟฟ้าดับในรัฐแคลิฟอร์เนีย - ช่อง 7",
-      "title_clean": "พายุกระหน่ำ เกิดน้ำท่วมและไฟฟ้าดับในรัฐแคลิฟอร์เนีย ช่อง",
-      "text_clean": "พายุกระหน่ำ เกิดน้ำท่วมและไฟฟ้าดับในรัฐแคลิฟอร์เนีย ช่อง",
+      "title": "พายุกระหน่ำ เกิดน้ำท่วมและไฟฟ้าดับในรัฐแคลิฟอร์เนีย - www.ch7.com",
+      "title_clean": "พายุกระหน่ำ เกิดน้ำท่วมและไฟฟ้าดับในรัฐแคลิฟอร์เนีย ch com",
+      "text_clean": "พายุกระหน่ำ เกิดน้ำท่วมและไฟฟ้าดับในรัฐแคลิฟอร์เนีย ch com พายุกระหน่ำ เกิดน้ำท่วมและไฟฟ้าดับในรัฐแคลิฟอร์เนีย www ch com",
       "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fa2FkdDdVRVM3VDJYVk1PN21VMU81cW1tN0VpTG8zYzJwU2h3THV1Z2ZBTGxIb1YxVGpqT1JNYm1meDF6WXFxa1JWSQ?oc=5",
-      "published_at": "2026-12-31 15:26",
-      "age_hours": 11.3,
-      "date": "2027-01-01"
-    },
-    {
-      "title": "จับตาน้ำทะเลหนุนสูง นาน 13 วัน 7 จังหวัดเสี่ยงน้ำท่วม เอ่อล้นตลิ่ง - bangkokbiznews",
-      "title_clean": "จับตาน้ำทะเลหนุนสูง นาน วัน จังหวัดเสี่ยงน้ำท่วม เอ่อล้นตลิ่ง bangkokbiznews",
-      "text_clean": "จับตาน้ำทะเลหนุนสูง นาน วัน จังหวัดเสี่ยงน้ำท่วม เอ่อล้นตลิ่ง bangkokbiznews",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jdWtZSXhMVUlaS04tZ2pydWtiZHNDcjhJQ1dRZjZBYzhzdnlKV1g1MEh3VzluWE50TzNMSXozVHQ2cDBOdDlIWGsyN05NeXBHRVdhdTE0MDR6WVdSLWlJSzg5RDRwZw?oc=5",
-      "published_at": "2026-12-31 12:05",
-      "age_hours": 14.7,
-      "date": "2027-01-01"
-    },
-    {
-      "title": "พายุถล่มสหรัฐฯ ส่งท้ายปี LA ยกเลิกงานฉลองปีใหม่ เฝ้าระวังฝนหนัก น้ำท่วม พายุหิมะ - TNN Thailand",
-      "title_clean": "พายุถล่มสหรัฐฯ ส่งท้ายปี LA ยกเลิกงานฉลองปีใหม่ เฝ้าระวังฝนหนัก น้ำท่วม พายุหิมะ TNN Thailand",
-      "text_clean": "พายุถล่มสหรัฐฯ ส่งท้ายปี LA ยกเลิกงานฉลองปีใหม่ เฝ้าระวังฝนหนัก น้ำท่วม พายุหิมะ TNN Thailand",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nVnE4N09sNEdXMzBPSEpybUdoSlN5aEtybkY2ZTRvTG4zelNudnZJQkRod3Y0Z1g3VWE0TkMzbkRqV2kyVkR1V3pEcVZFM2x0N1Rn?oc=5",
-      "published_at": "2026-12-31 13:30",
-      "age_hours": 13.3,
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5wMVdWTXA3eGdDSi1XaFVJUEU1Qk5IUU1RSUhoWHIyVUlDM2diOGExWHJHamduc0pkUlZMbWZuR2NCcVVncW1v?oc=5",
+      "published_at": "2026-12-31 15:27",
+      "age_hours": 16.8,
       "date": "2027-01-01"
     },
     {
@@ -49,7 +29,37 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQeDNwQnpsa1VTSnIwSzFUN3RRdi1hZjBxdFptSU5pTlFtbU5PM3ZWb0IwRExSTUlFOWJsbmlyMnpadWt3UVFUVUtXQWw1M0dxMTJj?oc=5",
       "published_at": "2026-12-31 13:53",
-      "age_hours": 12.9,
+      "age_hours": 18.4,
+      "date": "2027-01-01"
+    },
+    {
+      "title": "จับตาน้ำทะเลหนุนสูง นาน 13 วัน 7 จังหวัดเสี่ยงน้ำท่วม เอ่อล้นตลิ่ง - bangkokbiznews",
+      "title_clean": "จับตาน้ำทะเลหนุนสูง นาน วัน จังหวัดเสี่ยงน้ำท่วม เอ่อล้นตลิ่ง bangkokbiznews",
+      "text_clean": "จับตาน้ำทะเลหนุนสูง นาน วัน จังหวัดเสี่ยงน้ำท่วม เอ่อล้นตลิ่ง bangkokbiznews",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jdWtZSXhMVUlaS04tZ2pydWtiZHNDcjhJQ1dRZjZBYzhzdnlKV1g1MEh3VzluWE50TzNMSXozVHQ2cDBOdDlIWGsyN05NeXBHRVdhdTE0MDR6WVdSLWlJSzg5RDRwZw?oc=5",
+      "published_at": "2026-12-31 12:05",
+      "age_hours": 20.2,
+      "date": "2027-01-01"
+    },
+    {
+      "title": "พายุถล่มสหรัฐฯ ส่งท้ายปี LA ยกเลิกงานฉลองปีใหม่ เฝ้าระวังฝนหนัก น้ำท่วม พายุหิมะ - TNN Thailand",
+      "title_clean": "พายุถล่มสหรัฐฯ ส่งท้ายปี LA ยกเลิกงานฉลองปีใหม่ เฝ้าระวังฝนหนัก น้ำท่วม พายุหิมะ TNN Thailand",
+      "text_clean": "พายุถล่มสหรัฐฯ ส่งท้ายปี LA ยกเลิกงานฉลองปีใหม่ เฝ้าระวังฝนหนัก น้ำท่วม พายุหิมะ TNN Thailand",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nVnE4N09sNEdXMzBPSEpybUdoSlN5aEtybkY2ZTRvTG4zelNudnZJQkRod3Y0Z1g3VWE0TkMzbkRqV2kyVkR1V3pEcVZFM2x0N1Rn?oc=5",
+      "published_at": "2026-12-31 13:30",
+      "age_hours": 18.7,
+      "date": "2027-01-01"
+    },
+    {
+      "title": "แกะรอยขยะพิษมาจากไหน? น้ำท่วมกากอุตสาหกรรมผุด แก้ต่อยาว ๆ ปี 70 - thansettakij",
+      "title_clean": "แกะรอยขยะพิษมาจากไหน น้ำท่วมกากอุตสาหกรรมผุด แก้ต่อยาว ๆ ปี thansettakij",
+      "text_clean": "แกะรอยขยะพิษมาจากไหน น้ำท่วมกากอุตสาหกรรมผุด แก้ต่อยาว ๆ ปี thansettakij",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vMDZvOUlWN1JwYThjVmctSGYzeXJtSmpRRzlJS1JVb1RiSmItRjh4dTRYTm9YemFlTWc0UTVKMllNck5MZVdGVmp5RkY3enJYeHBDaFBB?oc=5",
+      "published_at": "2027-01-01 08:00",
+      "age_hours": 0.2,
       "date": "2027-01-01"
     },
     {
@@ -59,7 +69,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VZTFNaEF6OWtSVGdGbnY1WUpBdGtma0dvWkNVSDZlMmh3US04UUpVb1NWVlAtRlhKOWFLbkI3RVpiSnlQaVNCSnZGYkZKQm9wVmVn?oc=5",
       "published_at": "2026-12-31 23:26",
-      "age_hours": 3.3,
+      "age_hours": 8.8,
       "date": "2027-01-01"
     },
     {
@@ -69,7 +79,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE93NWs3Tm50LXVKOEp0YTVuN0MxTlRHa3JtbXNWVlVWT1Q4MEtVSm9JUHdrVHQ3dW4yR29tY3JCTnA4VTdoYkZOVURhOGRZMDJ4UjR5eUhibw?oc=5",
       "published_at": "2026-12-31 18:14",
-      "age_hours": 8.5,
+      "age_hours": 14.0,
       "date": "2027-01-01"
     },
     {
@@ -79,7 +89,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMivwdBVV95cUxOMm1XSEV5TmlNSEVwbW5LbkFnVGo0WDFtWmtjbTVxQV9qNVAtZVpsRWd1cjFFVXNvVlNIVXFkWTlPV0JxSmFPUUtUQWNjWl9YS0ZmeXFRUFBBT01hNkc1eU9scURPZ0xidWhBSHdEWkNwazZlOTYwRkVpZzVxYUxfNGJCTFYwLWJhVVlhcXBNY3JmREhFNG5aeFJMSzlKZDlod1VrZmU2eFZhOC1KQXhjTzUySVNIZkpneVZhdUtnMmMzcm1NZW80TEFHZmJBRVBfaDBNcU5IMHl2RUh6REFuSHcyR3VJNlAtcUJxbEg0cTVYLXg5elBEQWFlWFJ1aWVSc3dKaFpuTjBlckJkWVMwanR3Rkl3cDVWS0ZzalMzb0RlSnpFZ0UyTWhvcW94OFlENllXOUR0S1RtejQ4YmY3LVNOb1Vxb0l2M2FaQjczVF91dXExNUpWMzJXTHYxdGZZdUlHZWtoQ0NyNWFpNjB1emwwWEM1ZFRpSElSVmt3X19oQlNJZ1JpdThCbHBOSFZkcVBnNTIwbmJjM212MUZDckd1VzM0UDZkVkk5YmVUUF9UOHlMUzF0SVRCZkF5b1FGbnB3Yy02ZUhVX3h1UXBzdmlqVGh2M1BKX3VWMHh6WWFxTjBVdkpJVnRtVE1ncUZxUWs3RTVpX0Q5bktQSGxTQWwxTnpHYVJNVkl3UEpfTXBpbGhiR0FXY0tjSlhzaVFqLVpmN2ViSDNRZ1BvOTRWSTFIWUhzOU5nLXROMXhmdGVlemgzclM2eDZDS1dFdTN5RnM1UmZ0QU9NcF9LRFAwbVJ5TWdDSnI4MmNTT3R6WnMtQ2Zhb1g5Yzk3OWhNeFA4aklrbW9CLS03QlpPOUZQcW5YSnVkYjhWdzUzWXh0NnhBSUlCb1ROdmlxS1VEY2labTJyb1YybjRPSHJBa1ltSUNOYTBmUGFvc3R3OXBBNncyV1d1ODVOUzAzZUJseEhscWVucklEa1l0OFNZUFN4UU5mZWRUeFVYbTZPb0dLX3NwalVqRzYtS3gtR01aeElJYkw2ZWFYVHlvY2l5Uzk1T0JHTmRJbEhaTVdVVUtsNFp6QXhXRDJMVGhaeEF5MVhONlU2YzFvTHNSS0lxVlB6NDhvUmNLT3NNSXNEXzB1enY0eGRVdGNOU1ZWRV8zUDR5MmpLcy10Q0lqRUVhejF3MEdKNTdOcERBSlB1MldrVHh1c2EtZTZaQzRnNXBWZzVXaTE4d3pFOWFXMl9keHc0dkZsYjRvbUlNV1JuaHlrbw?oc=5",
       "published_at": "2026-12-31 10:00",
-      "age_hours": 16.7,
+      "age_hours": 22.2,
       "date": "2027-01-01"
     },
     {
@@ -89,7 +99,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VdHR3bXR2N2pqUzR5MDlERzZpdEtQQVJVelRHcW9CLWVQUHNuY3ZTUERLd2FaRUlJb2l0aVozRVo1RlJ1a25HUHdabU9GMUZHT2RSSElLMA?oc=5",
       "published_at": "2026-12-31 10:25",
-      "age_hours": 16.3,
+      "age_hours": 21.8,
       "date": "2027-01-01"
     },
     {
@@ -99,17 +109,7 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PTHYxSUdlV2NfNWw3VjZEaFpJQkZQSUNvMTNrTWdUSzJaOVVpRldXanhLdXFneUZiS18waEpXWC1VLThSVExIUWdXV0hNSEQ5d1hYZG9FV0NndWRPZFhQX0I4NkZPS1Q1RWJXdTFuelRsMGUzOHc?oc=5",
       "published_at": "2026-12-31 15:30",
-      "age_hours": 11.2,
-      "date": "2027-01-01"
-    },
-    {
-      "title": "ไอแบงก์ปล่อยสินเชื่อวงเงินรวม 3 หมื่นล้าน ช่วยผู้ประกอบการประสบภัยน้ำท่วมปี 69 ยื่นขอได้ถึง 30 มิ.ย. 70 - LINE TODAY",
-      "title_clean": "ไอแบงก์ปล่อยสินเชื่อวงเงินรวม หมื่นล้าน ช่วยผู้ประกอบการประสบภัยน้ำท่วมปี ยื่นขอได้ถึง มิ ย",
-      "text_clean": "ไอแบงก์ปล่อยสินเชื่อวงเงินรวม หมื่นล้าน ช่วยผู้ประกอบการประสบภัยน้ำท่วมปี ยื่นขอได้ถึง มิ ย",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mTGFaazNUVktINk5mU01aaXlHMUd4LXRaZDcxYkNaOURQRmhwdmdGV1NlRGhaTl81TVFMSUlpS0VIQXpweU9DY0l3bGg1ZjZVODdicjFn?oc=5",
-      "published_at": "2026-12-31 21:22",
-      "age_hours": 5.4,
+      "age_hours": 16.7,
       "date": "2027-01-01"
     },
     {
@@ -119,7 +119,27 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NUWc4Wlp0SXVwUk5ESllOSThkbjRBWlhSb0pvUHA3VFVNekp4TE1TZjA0VmRuYVZ5akptRUJLV2x6MUp4QV9tbHl3ckk4cDVtRy1ZaHlibnd0QkI4cmNZYw?oc=5",
       "published_at": "2026-12-31 18:43",
-      "age_hours": 8.0,
+      "age_hours": 13.5,
+      "date": "2027-01-01"
+    },
+    {
+      "title": "พายุกระหน่ำ เกิดน้ำท่วมและไฟฟ้าดับในรัฐแคลิฟอร์เนีย - ช่อง 7",
+      "title_clean": "พายุกระหน่ำ เกิดน้ำท่วมและไฟฟ้าดับในรัฐแคลิฟอร์เนีย ช่อง",
+      "text_clean": "พายุกระหน่ำ เกิดน้ำท่วมและไฟฟ้าดับในรัฐแคลิฟอร์เนีย ช่อง",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fa2FkdDdVRVM3VDJYVk1PN21VMU81cW1tN0VpTG8zYzJwU2h3THV1Z2ZBTGxIb1YxVGpqT1JNYm1meDF6WXFxa1JWSQ?oc=5",
+      "published_at": "2026-12-31 15:26",
+      "age_hours": 16.8,
+      "date": "2027-01-01"
+    },
+    {
+      "title": "ไอแบงก์ปล่อยสินเชื่อวงเงินรวม 3 หมื่นล้าน ช่วยผู้ประกอบการประสบภัยน้ำท่วมปี 69 ยื่นขอได้ถึง 30 มิ.ย. 70 - LINE TODAY",
+      "title_clean": "ไอแบงก์ปล่อยสินเชื่อวงเงินรวม หมื่นล้าน ช่วยผู้ประกอบการประสบภัยน้ำท่วมปี ยื่นขอได้ถึง มิ ย",
+      "text_clean": "ไอแบงก์ปล่อยสินเชื่อวงเงินรวม หมื่นล้าน ช่วยผู้ประกอบการประสบภัยน้ำท่วมปี ยื่นขอได้ถึง มิ ย",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mTGFaazNUVktINk5mU01aaXlHMUd4LXRaZDcxYkNaOURQRmhwdmdGV1NlRGhaTl81TVFMSUlpS0VIQXpweU9DY0l3bGg1ZjZVODdicjFn?oc=5",
+      "published_at": "2026-12-31 21:22",
+      "age_hours": 10.9,
       "date": "2027-01-01"
     },
     {
@@ -129,27 +149,17 @@
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMivAZBVV95cUxQMjFfLXRUNTVvNkRBQ1Jlci1HdXBBN0JCR04tZ3g0aE5rQkVEaF9WRmtGSVg1MUk2OEtJbmc0OU5aOEtYamZUVUtFWVpYa3pPSXlmSExuWWozWFQ1MzBuWHhyMFN6a1RMUi1FVXlPZGFpR21RMTRoTjc5Z09MWC1YdWRQR2tLRXk4SUJ4dm5qUnN2bm9NdUdkZ0FjUlFFbkQ1cmpfa0xoY3JQUDBOWFVmYXdmZWRScnExNDAxY1FlbUdKRTNiblFQYncxLTRFejNZd0prdi1oQjdBdjZoWHRqVHJXNldoaVF1RHZpUlRxRFRVRlU5RDVLcDgtUnk4LVpwWUs0blZOWFQzM0pIa1RqVmpTamZfQ0xFdVhQaHRFZk5XR3ZrbEFtQTZQRldsSDZLa3hxSl9xVm9XSDJFQ1JfSGl3dFdwRnRkWElMcy1aODdQNk16Ql9XNUU4ZXBtS01yWFRmMUVUd0U1RkN5YUlIajluY01wQ09vUVJWWDdyVExlQ05xZDAzN3JjeC1uUkd1ajNKemk5ekFIa2wzRURHSzROcmE4Y0pJbnI1S3ZKX1YzUWc0TWFsaS1rNjVpV2FNUV9jUFU5cVQzSXNaaVRGYnVtNEJuLVdyV0dqejN3OVNnVlF4ZlZyMzA5TV9uOTNKS29EcjRidmpJQWw0dm9rdkQyZ1phN3lheGJLWTMtT2duOU9uOU9FLWpOdlc2ZE9ndDhaLWIxYVlXN09PSFpyUnMwS1ByeW56XzB4U2NlcTZyZUJ4OW1naWNrRkF5TTBycWpDTUYyTnF2RERWdzFnSlh0cGV3U083Z3FUV1JnOEZYME42bWNVZkV3Qzd4ajJSMFlROXJBUFNFd1dwcHg0OUUxOEJqTUhpU2ZCSnJSQUNTbjJDWjRWYVNhblVlUUpiMEpKOVZ6YzF3RFdiSWFpdVo0TFgybkFOY3Awcm9Ga0c2ODhyQUJSOFNxUlRWZzBHaVM2YmF5OE9zX2JodXljdk1CekhvalJTOVR0N2xaRVV5T1JQeWU0azZJRzJnV3BDZzJZajhFdkd3V3pqVjJJSGRIaVZyNVBKWDFfSW05OFdRYXF5cEhKcmI3VEY?oc=5",
       "published_at": "2026-12-31 14:00",
-      "age_hours": 12.7,
+      "age_hours": 18.2,
       "date": "2027-01-01"
     },
     {
-      "title": "ปภ. เตือน 6 จังหวัดภาคกลาง น้ำทะเลหนุนสูง 5 ม.ค-17 ม.ค.70 เฝ้าระวังน้ำท่วม-ล้นตลิ่ง - มติชนออนไลน์",
-      "title_clean": "ปภ เตือน จังหวัดภาคกลาง น้ำทะเลหนุนสูง ม ค ม ค เฝ้าระวังน้ำท่วม ล้นตลิ่ง มติชนออนไลน์",
-      "text_clean": "ปภ เตือน จังหวัดภาคกลาง น้ำทะเลหนุนสูง ม ค ม ค เฝ้าระวังน้ำท่วม ล้นตลิ่ง มติชนออนไลน์",
+      "title": "ปภ. เตือน 6 จังหวัดภาคกลาง น้ำทะเลหนุนสูง 5 ม.ค-17 ม.ค.70 เฝ้าระวังน้ำท่วม-ล้นตลิ่ง - Matichon Online",
+      "title_clean": "ปภ เตือน จังหวัดภาคกลาง น้ำทะเลหนุนสูง ม ค ม ค เฝ้าระวังน้ำท่วม ล้นตลิ่ง Matichon Online",
+      "text_clean": "ปภ เตือน จังหวัดภาคกลาง น้ำทะเลหนุนสูง ม ค ม ค เฝ้าระวังน้ำท่วม ล้นตลิ่ง Matichon Online",
       "source": "\"น้ำท่วม\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQRVY0YlV4Vjl3Y3pJUGpxVXNsZDVKdEgwaml3SWg5NFg4LUl0R0hLZ05wQV8wUjNodzllMTlodWpQb3RmTkpyRURYWExLWVl6c0lqSkZWYnc?oc=5",
       "published_at": "2026-12-31 10:12",
-      "age_hours": 16.5,
-      "date": "2027-01-01"
-    },
-    {
-      "title": "การแจ้งเตือนคุณภาพอากาศภายในอาคาร: น้ำท่วมในแคลิฟอร์เนีย - IQAir",
-      "title_clean": "การแจ้งเตือนคุณภาพอากาศภายในอาคาร น้ำท่วมในแคลิฟอร์เนีย IQAir",
-      "text_clean": "การแจ้งเตือนคุณภาพอากาศภายในอาคาร น้ำท่วมในแคลิฟอร์เนีย IQAir",
-      "source": "\"น้ำท่วม\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNzM5NElaZ3REdnE2Mmc0UTNtMjlVbzVsdzBHNXNiNGFOSm9ldU9JcU9wZFRoVGpUMEUyLTRfLWp5Nk43QmJtUWRucDl1MUFUbXpEYjd0VmxpSXBnYmxVTDRvcEdFS0c1NjdwWVZEMW5EbHJfbk5iZm1fSEJRR1BKcXFKMURpNWVLRmZ0dGlWa1hPNUVjY19WVQ?oc=5",
-      "published_at": "2026-12-31 01:04",
-      "age_hours": 25.7,
+      "age_hours": 22.0,
       "date": "2027-01-01"
     },
     {
@@ -159,27 +169,7 @@
       "source": "\"อุทกภัย\" - Google News",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAycWNDR09WT2VjUU1YNWwzRDZmc1VMTWhrbEJ3MWdLcW9rUXFQbFZKNGk2Q3NWejh3dEV1Tm1fWHBWMEtUdkU4ZFFfM293cDBueDl5OTdxQjZGSzd0YXdNdmFBRVRKOEl1a1Z2MQ?oc=5",
       "published_at": "2026-12-31 09:44",
-      "age_hours": 17.0,
-      "date": "2027-01-01"
-    },
-    {
-      "title": "ซอนลา: ตั้งรกรากในพื้นที่เสี่ยงน้ำท่วมของจังหวัดเชียงโซ - Vietnam.vn",
-      "title_clean": "ซอนลา ตั้งรกรากในพื้นที่เสี่ยงน้ำท่วมของจังหวัดเชียงโซ vn",
-      "text_clean": "ซอนลา ตั้งรกรากในพื้นที่เสี่ยงน้ำท่วมของจังหวัดเชียงโซ vn ซอนลา ตั้งรกรากในพื้นที่เสี่ยงน้ำท่วมของจังหวัดเชียงโซ Vietnam vn",
-      "source": "\"อุทกภัย\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CM3FPdy1KTWZ1Q1RPYUp5ZG1jS284T21FRl9FQXRtX3dybWdibnFoQ1FIdTRMNG9vUVlSS3NPeHNVT3YwZGRtaDIzUFU3bDBXMkV3aEY3QU9oSXV6NUVhMzVKY0JDUTBQWDlrdw?oc=5",
-      "published_at": "2026-12-31 10:15",
-      "age_hours": 16.5,
-      "date": "2027-01-01"
-    },
-    {
-      "title": "Indoor Air Quality Alert: California Flooding - IQAir",
-      "title_clean": "Indoor Air Quality Alert California Flooding IQAir",
-      "text_clean": "Indoor Air Quality Alert California Flooding IQAir",
-      "source": "\"flood Thailand\" - Google News",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeTI0Uno1WlBzNXZCTmtfd2hIQXpYNmdGYzF6NDM5c0xXa2tSdWJKY0pUMEUwYzh5djI2U1FvSml2cWMza1VONWlGUkdwTTk1akxETW5Eb0lmckl2X3dreGJtMHpFeU1BVkRrT2FYVlctMkRyQ0RiQV9KSFBiUzcxUkJhU1F6S3NJbnZfOHItMkM2WjhzTHJaTFQ0X1M?oc=5",
-      "published_at": "2026-12-31 01:04",
-      "age_hours": 25.7,
+      "age_hours": 22.5,
       "date": "2027-01-01"
     }
   ]
