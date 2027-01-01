@@ -1,0 +1,91 @@
+{
+  "date": "2027-01-02",
+  "article_count": 8,
+  "updated_at": "2027-01-01 17:58:19",
+  "method": "tfidf",
+  "note": "คำในข้อมูลนี้ผ่านการคัดกรองด้วย TF-IDF และเพิ่มน้ำหนักคำกลุ่มเฝ้าระวังน้ำท่วม",
+  "word_categories": {},
+  "word_freq": {
+    "th": {},
+    "en": {},
+    "combined": {}
+  },
+  "tfidf_scores": {
+    "th": {},
+    "en": {}
+  },
+  "articles_preview": [
+    {
+      "title": "สกู๊ปพิเศษ : วิกฤตซ้ำซาก น้ำท่วมกรุงเทพฯ ไร้ทางออก? - อมรินทร์ทีวี ช่อง 34",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTnVsSVVWeUNzRF9IZWJXQlVVNzg5ZWgwcGVpSUNwNXUzSDJxWFg2eXM3Rm9FYzlHb2J6S2dnM1FyRi1TZURTcmo1M0g2el91WDQyMXo2eVV6czdQbzJJenNXX1pDdm9mUkg5bzBGNGNIdWJja0Y3MnpBcTQ5WGJRcmNMc0FaWGVhcENuSHdoZmRKVHhUZzZvUXg4MHcycXZ1bnBoSldSeEVlZGRqaUJJUGFXd1ZmQml2T0dGeWl3blU3UjhRZlg1ZDVTNjA4NFJYZDRaSFc4aXVIZw?oc=5",
+      "published_at": "2027-01-01 22:32",
+      "age_hours": 2.4,
+      "urgency": "critical",
+      "province": "กรุงเทพฯ"
+    },
+    {
+      "title": "น้ำป่าไหลหลากซัดท่วมเกาะสุลาเวสี อินโดนีเซีย ดับอย่างน้อย 4 ศพ สูญหายอีก 13 ราย - Thairath.co.th",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WSG14YkhYbVNVX3BlUU5GQjNQdlE1c0g2VEFmMm1iOWVhdjd1eGJmYmVBWlBLMWNMejA5aDIzSWlIalVTLXVKTUxiZTh6YWtFR2VlRnR3TktGS0U?oc=5",
+      "published_at": "2027-01-01 22:47",
+      "age_hours": 2.2,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "สหรัฐฯ เตือนฝนหนัก น้ำท่วมรับปีใหม่ ชาว LA ต้องเคาท์ดาวน์อยู่ในบ้าน - TNN Thailand",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xVmx4ZjJpZ25RR2JwTV93c3dpX1hkQVlzcVBhQ2ZUU20xc2xUaWVJdHFUNFRmQ0JsbkhvYWFwSmV1TlRpU0ZOTUlJbzNDQUxqaENB?oc=5",
+      "published_at": "2027-01-01 12:30",
+      "age_hours": 12.5,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "TEI เผยผลสำรวจปี 2569 น้ำท่วม-สารพิษ-PM2.5 ขึ้นแท่น 3 วิกฤติใหญ่ คนไทยผวาสูงสุด - bangkokbiznews",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1scTl4eVduS3hsQTQxUk1WUjRNTkNxeW9tNzdTRF9nYUNtSkVSRHJqbUFYM0ZpWjRKMjVOTzZmem04eDVSUUZZelBFUFQwU0VYQ180VklSczFHUEVxb19lUTYwRQ?oc=5",
+      "published_at": "2026-12-31 20:18",
+      "age_hours": 28.7,
+      "urgency": "critical",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "แกะรอยขยะพิษมาจากไหน? น้ำท่วมกากอุตสาหกรรมผุด แก้ต่อยาว ๆ ปี 70 - thansettakij",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vMDZvOUlWN1JwYThjVmctSGYzeXJtSmpRRzlJS1JVb1RiSmItRjh4dTRYTm9YemFlTWc0UTVKMllNck5MZVdGVmp5RkY3enJYeHBDaFBB?oc=5",
+      "published_at": "2027-01-01 08:00",
+      "age_hours": 17.0,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "PHOTO OF THE YEAR: เดอะรีพอร์ตเตอร์ชวนย้อนรอย 2569 ผ่านภาพข่าวแห่งปี เจาะลึกเหตุการณ์สำคัญตลอดไตรมาสที่ 4 (ต.ค.-ธ.ค.)\n\nปิดฉากปี 2569 ด้วยไตรมาสสุดท้ายที่เต็มไปด้วยเหตุการณ์สำคัญทาง",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMipwZBVV95cUxNalhHUjRHZFJlbnlIa1dKR1QxYk9aU3hUYkQzSTc3N05TNFFHNW40YzdhcXZDUmt0bUZsZE02LTBGdTNpdEg4aktiLVVuZmRfQ1cycjlWeVRQRWg3dkNOMnZsWE9zOXExR25aZU9mUUN2UWlCbUF1RlpFX3F3STJwX2tOMER0QjA2LWFBZGdmMWpvMG1KQ3B1eFRDZlJlQjVialVZVE42QzJDeVh5YWJhYi1OWkhUWHdHQ1dOV3drX1pkU1ZpUXJGNHcwZlNUX1dyR2NkYk1wcUxJYm1kX2I0SDRJOUlCMVExcVUtWVBXbndrQnhQUkxDejFDWnZELUE2WUJscVZuSGhzREdBYnJtV3BKaXJJWHFBNUNpemZnWkk1UFBSN1JpeWlUVm8tSDZqZDBKOHVfQjRqZjAtd0dTdk4tT01NVU5seDNMQV9yU29pNTZYUkpyT0sxV0x3cVlMQTViV3oxRFRUMHFycmF3NXdfU2MyM1RJY28wT3pKd2w3OTRHNm1EdmhQZF9SSFRoYzhEOFctd3NTRHNkRC1tVVhiYXBVT0pFSEZsLXR2VXF1Z2tSazFDZGl2Smp3ME0zUzhUMHNvQjlXZE9ReVlic0p1Y0dneGVPd3hfLWI5TGZaRDZtTmJ5Y3RVMGNDT0lTT0xnRUFkUDIySWFJRDV2MG9FVkUyWE9QMEpYRXFmQnR0MlI5X1FMVEJjZDVnRUFwcVNpVHJzTmdwb2RLcXBCcW1sZ2FlQzQxcHF1V2pkV1hfSWZjS3hBR3VSemxrN2dTNG5tcklTZW5FWmQtY3NudUhrekRid1RuXy1IaDM3cC1RV3c1Y2g5ZjZ3T1VSdFFkQmJ5YndhYjNscVktNVVzMlU4QUJkTENuVEVucm1TRXRvZ25KYTNJWlV3YjhTd2xDUDZWZnV3dzVGYVNTMndQa3NBSUM5VXdOQ2hiOWEySkt0a2V6b0tGSk9ELW1ibjUzRk5ma2wzYno5N3ZuaXROcUp2ZlJlbnMyVGw2LTRpeGpjMlFNMElhdzJ2VjJndXVIY3BTVzF1QWFhSUluNk5ndnNRbmRsNGM?oc=5",
+      "published_at": "2027-01-01 12:00",
+      "age_hours": 13.0,
+      "urgency": "warning",
+      "province": "กรุงเทพฯ"
+    },
+    {
+      "title": "ไอแบงก์ปล่อยสินเชื่อวงเงินรวม 3 หมื่นล้าน ช่วยผู้ประกอบการประสบภัยน้ำท่วมปี 69 ยื่นขอได้ถึง 30 มิ.ย. 70 - LINE TODAY",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mTGFaazNUVktINk5mU01aaXlHMUd4LXRaZDcxYkNaOURQRmhwdmdGV1NlRGhaTl81TVFMSUlpS0VIQXpweU9DY0l3bGg1ZjZVODdicjFn?oc=5",
+      "published_at": "2026-12-31 21:22",
+      "age_hours": 27.6,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    },
+    {
+      "title": "ผลสำรวจสิ่งแวดล้อมไทย 2569 ประชาชนกังวลน้ำท่วมมากสุด - newswit",
+      "source": "\"น้ำท่วม\" - Google News",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQU9oMncwbnN5bk1mY2ZVVUd3LTd6c3ZuRDJYVE1BYTVvNW9mbVpfRlhUZk5jdkt1QUQyMnRaM1hFdXVFWm9acHpkRUJja3VERkRFTXdxQ0RkQzVJUVdtVVpGcjB2RWFQaWt6MDRWdklYV3hDUXoycFRxSUlhSG4tcWhqRQ?oc=5",
+      "published_at": "2027-01-01 11:41",
+      "age_hours": 13.3,
+      "urgency": "warning",
+      "province": "ภาพรวมประเทศ"
+    }
+  ]
+}
