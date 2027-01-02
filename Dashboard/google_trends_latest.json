@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updated_at": "2027-01-02 06:28:02",
+  "updated_at": "2027-01-02 12:13:35",
   "geo": "TH",
   "keywords": [
     "น้ำท่วม",
@@ -12,62 +12,62 @@
   "rising_queries": [
     {
       "query": "เช็ค สถานะ น้ำ ท่วม ออนไลน์ www flood67 disaster go th",
-      "value": "4750",
-      "growth": "+4750%",
+      "value": "5250",
+      "growth": "+5250%",
       "keyword": "น้ำท่วม"
     },
     {
-      "query": "คลอง ด่าน น้ำ ท่วม ไหม",
-      "value": "350",
-      "growth": "+350%",
+      "query": "น้ำ ท่วม แม่ กลอง",
+      "value": "650",
+      "growth": "+650%",
       "keyword": "น้ำท่วม"
     },
     {
       "query": "ชะอำ น้ำ ท่วม",
-      "value": "350",
-      "growth": "+350%",
-      "keyword": "น้ำท่วม"
-    },
-    {
-      "query": "น้ำ ท่วม ส มุ ย",
-      "value": "300",
-      "growth": "+300%",
+      "value": "450",
+      "growth": "+450%",
       "keyword": "น้ำท่วม"
     },
     {
       "query": "บาง แสน น้ำ ท่วม",
-      "value": "300",
-      "growth": "+300%",
+      "value": "190",
+      "growth": "+190%",
+      "keyword": "น้ำท่วม"
+    },
+    {
+      "query": "คลอง ด่าน น้ำ ท่วม ไหม",
+      "value": "160",
+      "growth": "+160%",
       "keyword": "น้ำท่วม"
     },
     {
       "query": "คลอง ด่าน น้ำ ท่วม",
-      "value": "250",
-      "growth": "+250%",
+      "value": "160",
+      "growth": "+160%",
       "keyword": "น้ำท่วม"
     },
     {
-      "query": "น้ำ ท่วม วัน นี้",
+      "query": "ลง ทะเบียน น้ำ ท่วม ออนไลน์ www flood68 disaster go th",
       "value": "130",
       "growth": "+130%",
       "keyword": "น้ำท่วม"
     },
     {
       "query": "น้ำ ท่วม นคร",
+      "value": "110",
+      "growth": "+110%",
+      "keyword": "น้ำท่วม"
+    },
+    {
+      "query": "สมุทรปราการ น้ำ ท่วม",
       "value": "100",
       "growth": "+100%",
       "keyword": "น้ำท่วม"
     },
     {
-      "query": "ลง ทะเบียน น้ำ ท่วม ออนไลน์ www flood68 disaster go th",
+      "query": "น้ำ ท่วม วัน นี้",
       "value": "90",
       "growth": "+90%",
-      "keyword": "น้ำท่วม"
-    },
-    {
-      "query": "น้ำ ท่วม ปอด อันตราย ไหม",
-      "value": "70",
-      "growth": "+70%",
       "keyword": "น้ำท่วม"
     }
   ],
@@ -78,13 +78,13 @@
       "keyword": "น้ำท่วม"
     },
     {
-      "query": "น้ำ ท่วม ปอด",
+      "query": "ฝัน ว่า น้ำ ท่วม",
       "score": 8,
       "keyword": "น้ำท่วม"
     },
     {
-      "query": "ฝัน ว่า น้ำ ท่วม",
-      "score": 7,
+      "query": "น้ำ ท่วม ปอด",
+      "score": 8,
       "keyword": "น้ำท่วม"
     },
     {
@@ -93,12 +93,17 @@
       "keyword": "น้ำท่วม"
     },
     {
+      "query": "รถ น้ำ ท่วม",
+      "score": 6,
+      "keyword": "น้ำท่วม"
+    },
+    {
       "query": "น้ำ ท่วม วัน นี้",
       "score": 4,
       "keyword": "น้ำท่วม"
     },
     {
-      "query": "เช็ค น้ำ ท่วม",
+      "query": "ฝัน เห็น น้ำ ท่วม",
       "score": 3,
       "keyword": "น้ำท่วม"
     },
@@ -108,17 +113,12 @@
       "keyword": "น้ำท่วม"
     },
     {
-      "query": "ฝัน เห็น น้ำ ท่วม",
+      "query": "เช็ค น้ำ ท่วม",
       "score": 3,
       "keyword": "น้ำท่วม"
     },
     {
       "query": "น้ำ ท่วม หาดใหญ่",
-      "score": 3,
-      "keyword": "น้ำท่วม"
-    },
-    {
-      "query": "เคลม น้ำ ท่วม",
       "score": 2,
       "keyword": "น้ำท่วม"
     }
@@ -189,8 +189,8 @@
     "financial": [
       {
         "query": "เช็ค สถานะ น้ำ ท่วม ออนไลน์ www flood67 disaster go th",
-        "value": "4750",
-        "growth": "+4750%",
+        "value": "5250",
+        "growth": "+5250%",
         "keyword": "น้ำท่วม"
       },
       {
@@ -213,14 +213,14 @@
     "surveillance": [
       {
         "query": "คลอง ด่าน น้ำ ท่วม ไหม",
-        "value": "350",
-        "growth": "+350%",
+        "value": "160",
+        "growth": "+160%",
         "keyword": "น้ำท่วม"
       },
       {
         "query": "คลอง ด่าน น้ำ ท่วม",
-        "value": "250",
-        "growth": "+250%",
+        "value": "160",
+        "growth": "+160%",
         "keyword": "น้ำท่วม"
       },
       {
@@ -239,8 +239,8 @@
     "relief_traffic": [
       {
         "query": "ลง ทะเบียน น้ำ ท่วม ออนไลน์ www flood68 disaster go th",
-        "value": "90",
-        "growth": "+90%",
+        "value": "130",
+        "growth": "+130%",
         "keyword": "น้ำท่วม"
       },
       {
@@ -445,20 +445,20 @@
       "queries": [
         {
           "query": "เช็ค สถานะ น้ำ ท่วม ออนไลน์ www flood67 disaster go th",
-          "value": "4750",
-          "growth": "+4750%",
+          "value": "5250",
+          "growth": "+5250%",
           "keyword": "น้ำท่วม"
         },
         {
           "query": "คลอง ด่าน น้ำ ท่วม ไหม",
-          "value": "350",
-          "growth": "+350%",
+          "value": "160",
+          "growth": "+160%",
           "keyword": "น้ำท่วม"
         },
         {
           "query": "คลอง ด่าน น้ำ ท่วม",
-          "value": "250",
-          "growth": "+250%",
+          "value": "160",
+          "growth": "+160%",
           "keyword": "น้ำท่วม"
         },
         {
